@@ -6,7 +6,6 @@
 
 🧑‍🚒 De 14 a 17 años → Escuela de Cadetes
 👨‍🚒 Más de 18 años → Aspirante a bombero
-💪 ¿Sos mujer y querés ser bombero? No la pienses tanto: acá todos hacemos lo mismo.
 
 Ser bombero voluntario es aprender, capacitarte, trabajar en equipo y tener la vocación de ayudar a quienes más lo necesitan. ❤️
 
