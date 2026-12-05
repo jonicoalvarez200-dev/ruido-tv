@@ -13,3 +13,5 @@
 | 2026-12-05 | Logos generados por código (SVG con el texto pasado a curvas) | Se ven igual en cualquier compu y se pueden regenerar si cambia un color | Propuesta técnica |
 | 2026-12-05 | LV7 autoriza retransmitir "Sábado de Glorias" | Confirmado por el dueño | Aprobada (falta tenerlo por escrito) |
 | 2026-12-05 | Audio separado por plataforma: con música en Kick/Twitch, sin música en YouTube/Facebook | Protege la cuenta con más seguidores; el dueño asume el riesgo en Kick/Twitch | Aprobada por el dueño |
+| 2026-12-05 | Diseño de escena "Estudio": título arriba, donaciones a la izquierda, chat a la derecha, cámara al centro | Pedido del dueño | Aprobada la idea; piezas v1 en uso |
+| 2026-12-05 | No subir fotos de personas al repositorio (es público) | Privacidad; las vistas previas con fotos quedan fuera del repo | Propuesta |

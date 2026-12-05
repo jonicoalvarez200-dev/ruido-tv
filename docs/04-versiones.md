@@ -12,3 +12,5 @@
 | 2026-12-05 | Zócalo de conductor para OBS | v1 | `marca/08-graficos-obs/v1/` | En revisión |
 | 2026-12-05 | Plan técnico OBS Sábado de Glorias | v1 | `streaming/obs/plan-tecnico-sabado-de-glorias-v1.md` | Esquema aprobado, sin probar |
 | 2026-12-05 | Checklist de cada sábado | v1 | `streaming/checklists/sabado-de-glorias.md` | Sin probar |
+| 2026-12-05 | Video de espera en bucle Sábado de Glorias | v1 | `streaming/obs/escenas/v1/` | Entregado para usar |
+| 2026-12-05 | Marco de cámara Sábado de Glorias (chat + donaciones) | v1 | `streaming/obs/overlays/v1/` | Entregado para usar |

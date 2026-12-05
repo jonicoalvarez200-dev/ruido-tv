@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<!-- RUIDO TV · Marco de cámara "Sábado de Glorias" (v1). Se exporta a PNG con exportar_marco.js.
+     Agujero transparente para la cámara; paneles para chat y donaciones. Con #guia se marcan las zonas. -->
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Archivo;src:url(../../../../assets/fuentes/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-Regular.ttf);font-weight:400}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-ExtraBold.ttf);font-weight:800}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:transparent;color:#fff;font-family:Inter}
+.abs{position:absolute}
+#logo{left:40px;top:22px;height:84px}
+#titulo{left:0;width:1920px;top:20px;text-align:center}
+#titulo h1{font:400 54px/1 Archivo;margin:0;letter-spacing:.01em}
+#titulo div{font:600 24px Inter;color:#D7FF1F;letter-spacing:.14em;margin-top:8px}
+#vivo{right:40px;top:38px;display:flex;align-items:center;gap:12px;background:#FF3B8B;padding:10px 20px;border-radius:10px;font:800 26px Inter;letter-spacing:.08em}
+#vivo i{width:14px;height:14px;border-radius:50%;background:#fff;display:block}
+.panel{top:140px;width:290px;height:709px;background:#161616;border-radius:16px;overflow:hidden}
+.panel .cab{background:#D7FF1F;color:#0A0A0A;font:800 24px Inter;letter-spacing:.1em;padding:16px 20px;display:flex;align-items:center;gap:10px}
+#zocalo{left:330px;top:872px;height:110px;display:flex;align-items:center;background:#2A2A2A;border-radius:14px;padding:0 36px 0 18px;gap:22px}
+#zocalo .r{width:78px;height:78px;background:#D7FF1F;border-radius:16px;display:flex;align-items:center;justify-content:center;font:400 54px Archivo;color:#0A0A0A;transform:rotate(-6deg)}
+#zocalo b{font:800 40px Inter;display:block}
+#zocalo span{font:600 24px Inter;color:#D7FF1F}
+#lv7{right:330px;top:902px;font:600 24px Inter;color:#9A9A9A;text-align:right;line-height:1.4}
+#lv7 b{color:#fff}
+.guia{display:none;position:absolute;border:4px dashed #FF3B8B;color:#FF3B8B;font:800 34px Inter;align-items:center;justify-content:center;text-align:center;box-sizing:border-box}
+body.modo-guia .guia{display:flex}
+</style></head><body>
+<svg class="abs" width="1920" height="1080" style="left:0;top:0">
+  <defs><mask id="m"><rect width="1920" height="1080" fill="#fff"/><rect x="330" y="140" width="1260" height="709" rx="14" fill="#000"/></mask></defs>
+  <rect width="1920" height="1080" fill="#0A0A0A" mask="url(#m)"/>
+  <g id="onda" opacity=".12" mask="url(#m)"></g>
+  <rect x="327" y="137" width="1266" height="715" rx="16" fill="none" stroke="#D7FF1F" stroke-width="4"/>
+</svg>
+<img id="logo" class="abs" src="../../../../marca/02-logos/v1/logo-principal-negativo.svg" style="margin:-28px 0 0 -28px">
+<div id="titulo" class="abs"><h1>SÁBADO DE GLORIAS</h1><div>MÚSICA DEL RECUERDO · SÁBADOS 14 A 18 H</div></div>
+<div id="vivo" class="abs"><i></i>EN VIVO</div>
+<div class="abs panel" style="left:20px"><div class="cab">♥ DONACIONES</div></div>
+<div class="abs panel" style="left:1610px"><div class="cab">💬 CHAT EN VIVO</div></div>
+<div id="zocalo" class="abs"><div class="r">R</div><div><b>CARLOS MORENO</b><span>Conducción</span></div></div>
+<div id="lv7" class="abs">También en <b>LV7 Radio Tucumán</b><br>Hacemos ruido.</div>
+<div class="guia" style="left:330px;top:140px;width:1260px;height:709px">CÁMARA<br>1260 × 709 · x 330 · y 140</div>
+<div class="guia" style="left:20px;top:200px;width:290px;height:649px">DONACIONES<br>290 × 649<br>x 20 · y 200</div>
+<div class="guia" style="left:1610px;top:200px;width:290px;height:649px">CHAT<br>290 × 649<br>x 1610 · y 200</div>
+<script>
+const g=document.getElementById('onda'),N=96,p=1920/N,bw=p*.5;
+for(let i=0;i<N;i++){const h=20+Math.abs(Math.sin(i*.7)*Math.sin(i*.23))*150;
+ const r=document.createElementNS('http://www.w3.org/2000/svg','rect');
+ r.setAttribute('x',i*p+(p-bw)/2);r.setAttribute('y',1040-h/2);r.setAttribute('width',bw);r.setAttribute('height',h);r.setAttribute('rx',bw/2);r.setAttribute('fill','#D7FF1F');g.appendChild(r);}
+if(location.search.includes('guia'))document.body.classList.add('modo-guia');
+</script>
+</body></html>

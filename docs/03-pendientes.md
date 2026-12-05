@@ -28,7 +28,11 @@
 ## Etapa 6 — OBS (adelantada por Sábado de Glorias)
 - [ ] Responder las preguntas del plan técnico (audio de LV7, cámara, velocidad de subida, versión de OBS): `streaming/obs/plan-tecnico-sabado-de-glorias-v1.md`
 - [ ] Instalar Multiple RTMP Outputs y hacer una transmisión de prueba privada
-- [ ] Armar las escenas y placas (después de aprobar los logos v1)
+- [x] Video de espera en bucle y marco de cámara v1 (pedido urgente del dueño)
+- [ ] Elegir servicio de donaciones (y tener QR/alias real)
+- [ ] Probar Social Stream Ninja para unir el chat de todas las plataformas
+- [ ] Configurar la cámara en 16:9 (hoy se ve 4:3)
+- [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

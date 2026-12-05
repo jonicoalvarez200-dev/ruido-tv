@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!-- RUIDO TV · Pantalla de espera "Sábado de Glorias" (v1).
+     Se puede usar directo en OBS como "Navegador" (archivo local, 1920x1080): se anima sola, en bucle.
+     También se usa para generar el video MP4 (ver generar_bucle.js). -->
+<html lang="es"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Archivo;src:url(../../../../assets/fuentes/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-Regular.ttf);font-weight:400}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-ExtraBold.ttf);font-weight:800}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#0A0A0A;color:#fff}
+#onda{position:absolute;left:0;bottom:0;width:1920px;height:1080px}
+#disco{position:absolute;left:250px;top:240px;width:600px;height:600px}
+#texto{position:absolute;left:960px;top:0;height:1080px;width:880px;display:flex;flex-direction:column;justify-content:center}
+.logo{height:120px;margin-bottom:56px}
+.pre{font:600 30px Inter;letter-spacing:.18em;color:#D7FF1F;margin-bottom:10px}
+h1{font:400 112px/0.95 Archivo;margin:0;letter-spacing:-.01em}
+.con{font:400 44px Inter;margin-top:22px}
+.con b{font-weight:800}
+.hora{font:600 30px Inter;color:#9A9A9A;margin-top:26px}
+.vivo{display:inline-flex;align-items:center;gap:16px;margin-top:64px;background:#FF3B8B;padding:14px 28px;border-radius:12px;font:800 32px Inter;letter-spacing:.06em;align-self:flex-start}
+.vivo i{width:18px;height:18px;border-radius:50%;background:#fff;display:block}
+</style></head><body>
+<svg id="onda" viewBox="0 0 1920 1080"></svg>
+<svg id="disco" viewBox="-300 -300 600 600">
+  <g id="giro">
+    <circle r="296" fill="#111"/>
+    <g fill="none" stroke="#1E1E1E" stroke-width="2" id="surcos"></g>
+    <circle r="105" fill="#D7FF1F"/>
+    <text x="0" y="40" text-anchor="middle" font-family="Archivo" font-size="120" fill="#0A0A0A">R</text>
+    <circle r="9" fill="#0A0A0A"/>
+  </g>
+  <path d="M -250 -60 A 258 258 0 0 1 -60 -250" stroke="#3A3A3A" stroke-width="10" fill="none" stroke-linecap="round" opacity=".7"/>
+</svg>
+<div id="texto">
+  <img class="logo" src="../../../../marca/02-logos/v1/logo-principal-negativo.svg" alt="RUIDO TV" style="height:150px;width:auto;align-self:flex-start;margin-left:-27px;margin-bottom:20px">
+  <div class="pre">PRESENTA</div>
+  <h1>SÁBADO<br>DE GLORIAS</h1>
+  <div class="con">con <b>Carlos Moreno</b></div>
+  <div class="hora">Sábados de 14 a 18 h · también por LV7 Radio Tucumán</div>
+  <div class="vivo" id="vivo"><i></i>EMPEZAMOS EN UNOS MINUTOS</div>
+</div>
+<script>
+const DUR = 10; // segundos del bucle: todo es periódico en 10 s, así no se nota el corte
+const onda = document.getElementById('onda');
+const N = 80, paso = 1920 / N, bw = paso * 0.5;
+const barras = [];
+for (let i = 0; i < N; i++) {
+  const r = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+  r.setAttribute('x', i * paso + (paso - bw) / 2); r.setAttribute('width', bw); r.setAttribute('rx', bw / 2);
+  r.setAttribute('fill', '#D7FF1F'); onda.appendChild(r); barras.push(r);
+}
+const surcos = document.getElementById('surcos');
+for (let rr = 120; rr < 290; rr += 9) {
+  const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); c.setAttribute('r', rr); surcos.appendChild(c);
+}
+function dibujar(t) {
+  const w = 2 * Math.PI * t / DUR;
+  barras.forEach((r, i) => {
+    const a = 0.5 + 0.5 * Math.sin(w * 2 + i * 0.45) * Math.sin(w + i * 0.13);
+    const h = 30 + Math.abs(a) * 220;
+    r.setAttribute('y', 1000 - h / 2); r.setAttribute('height', h);
+    r.setAttribute('opacity', 0.10 + 0.08 * Math.abs(Math.sin(w + i * 0.2)));
+  });
+  document.getElementById('giro').setAttribute('transform', `rotate(${360 * t / DUR * 2})`); // 2 vueltas por bucle
+  document.getElementById('vivo').style.opacity = 0.75 + 0.25 * Math.cos(w * 5);
+}
+window.dibujar = dibujar;
+if (!location.hash.includes('render')) {
+  const t0 = performance.now();
+  (function loop() { dibujar(((performance.now() - t0) / 1000) % DUR); requestAnimationFrame(loop); })();
+} else dibujar(0);
+</script>
+</body></html>
