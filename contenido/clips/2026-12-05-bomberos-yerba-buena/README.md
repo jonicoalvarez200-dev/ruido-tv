@@ -1,4 +1,4 @@
-# Video inscripciones Bomberos Yerba Buena — edición v3 (BORRADOR)
+# Video inscripciones Bomberos Yerba Buena — edición v4 (BORRADOR)
 
 - **Original:** Drive › Pixel Rescate › Carpeta sin título › `120501_1796484282354.mp4` (34,6 s, 1080×1920).
 - **Pedido:** edición estilo short ("nivel cinematográfico"), subtítulos fáciles de leer y cambios de imagen acordes a lo que se dice.
@@ -24,6 +24,9 @@
 - Logo del cuartel en la esquina de arriba a la derecha durante todo el video. Se recortó de la imagen que mandó el dueño y está en `assets/logo-bomberos-yerba-buena.png`.
 - Se agregó un cierre de 4,5 s: el logo grande, "Inscripciones aspirantes" con 381 606 2683 y 381 613 0443, y "WhatsApp del cuartel" con +54 9 381 202-1800. Los datos salen de la publicación de @bomberosyerbabuena y de la placa "¿A quién llamo?" que pasó el dueño. El video queda en 39,1 s.
 - El nombre completo pasa a ser "Bomberos Voluntarios (de) Yerba Buena".
+
+## Cambios en la v4 (pedido del dueño)
+- En el cierre se sumó "Inscripciones cadetes: +54 381 633 9695", que pasó el dueño. El cierre dura 5,5 s y el video, 40,1 s.
 
 ## Para confirmar con el dueño
 - En "te invito a que te ___ a la escuela de cadetes" el verbo no se entiende bien en el audio. En pantalla se muestra "TE INVITO / A LA ESCUELA / DE CADETES" sin ese verbo.

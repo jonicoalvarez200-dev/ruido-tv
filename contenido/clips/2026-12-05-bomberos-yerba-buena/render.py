@@ -191,7 +191,7 @@ badges = [  # (start_out, end_out, image, y) - y chosen per shot so no face is c
 endcard = endcard_img()
 
 # ---------- logo + outro (v3) ----------
-OUTRO = 4.5
+OUTRO = 5.5
 TOTAL = DUR + OUTRO
 LOGO = Image.open('assets/logo.png').convert('RGBA')
 def logo_sized(w):
@@ -201,12 +201,12 @@ WM_SH = Image.new('RGBA', (WM.width + 30, WM.height + 30), (0, 0, 0, 0))
 WM_SH.alpha_composite(Image.new('RGBA', WM.size, (0, 0, 0, 0)), (0, 0))
 _sh = Image.new('RGBA', WM.size, (0, 0, 0, 0)); _sh.putalpha(WM.getchannel('A').point(lambda v: int(v * 0.5)))
 WM_SH.alpha_composite(_sh, (15, 22)); WM_SH = WM_SH.filter(ImageFilter.GaussianBlur(7)); WM_SH.alpha_composite(WM, (15, 15))
-LOGO_BIG = logo_sized(420)
+LOGO_BIG = logo_sized(340)
 
 def outro_layers():
     """list of (image, x, y, delay) drawn over the blurred last frame"""
     L = []
-    L.append((LOGO_BIG, (W - LOGO_BIG.width) // 2, 140, 0.0))
+    L.append((LOGO_BIG, (W - LOGO_BIG.width) // 2, 110, 0.0))
     def pill(text, f, bg, fg, pad=34):
         b = f.getbbox(text)
         w, h = b[2] - b[0] + 2 * pad, b[3] - b[1] + 34
@@ -221,14 +221,18 @@ def outro_layers():
         ImageDraw.Draw(im).text((stroke + 2 - b[0], stroke + 2 - b[1]), text, font=f, fill=fill,
                                 stroke_width=stroke, stroke_fill=(0, 0, 0))
         return im
-    y = 140 + LOGO_BIG.height + 50
+    y = 110 + LOGO_BIG.height + 40
     p = pill('INSCRIPCIONES ASPIRANTES', font(46, FONT_B), YEL + (255,), (20, 20, 20)); L.append((p, (W - p.width) // 2, y, 0.25)); y += p.height + 30
     for k, num in enumerate(['381 606 2683', '381 613 0443']):
-        t = line(num, font(112), (255, 255, 255), 6); L.append((t, (W - t.width) // 2, y, 0.4 + 0.12 * k)); y += t.height + 22
-    y += 40
-    p = pill('WHATSAPP DEL CUARTEL', font(40, FONT_B), (37, 211, 102, 255), (10, 40, 20)); L.append((p, (W - p.width) // 2, y, 0.75)); y += p.height + 24
-    t = line('+54 9 381 202-1800', font(84), (255, 255, 255), 5); L.append((t, (W - t.width) // 2, y, 0.85)); y += t.height + 50
-    t = line('BOMBEROS VOLUNTARIOS DE YERBA BUENA', font(40, FONT_B), (255, 255, 255), 4); L.append((t, (W - t.width) // 2, y, 1.0))
+        t = line(num, font(104), (255, 255, 255), 6); L.append((t, (W - t.width) // 2, y, 0.4 + 0.12 * k)); y += t.height + 20
+    y += 30
+    p = pill('INSCRIPCIONES CADETES', font(46, FONT_B), YEL + (255,), (20, 20, 20)); L.append((p, (W - p.width) // 2, y, 0.65)); y += p.height + 30
+    t = line('+54 381 633 9695', font(104), (255, 255, 255), 6); L.append((t, (W - t.width) // 2, y, 0.75)); y += t.height + 20
+    y += 30
+    p = pill('WHATSAPP DEL CUARTEL', font(40, FONT_B), (37, 211, 102, 255), (10, 40, 20)); L.append((p, (W - p.width) // 2, y, 0.9)); y += p.height + 24
+    t = line('+54 9 381 202-1800', font(80), (255, 255, 255), 5); L.append((t, (W - t.width) // 2, y, 1.0)); y += t.height + 50
+    t = line('BOMBEROS VOLUNTARIOS DE YERBA BUENA', font(40, FONT_B), (255, 255, 255), 4); L.append((t, (W - t.width) // 2, y, 1.1))
+    print('outro bottom', y + t.height)
     return L
 OUTRO_L = outro_layers()
 
