@@ -1,0 +1,13 @@
+@font-face{font-family:Archivo;src:url(../../../../assets/fuentes/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-Regular.ttf);font-weight:400}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-ExtraBold.ttf);font-weight:800}
+html,body{margin:0;overflow:hidden;background:transparent;color:#fff;font-family:Inter}
+.abs{position:absolute}
+.vivo{display:flex;align-items:center;gap:12px;background:#FF3B8B;padding:10px 20px;border-radius:10px;font:800 26px Inter;letter-spacing:.08em}
+.vivo i{width:14px;height:14px;border-radius:50%;background:#fff;display:block}
+.panel{background:#161616;border-radius:16px;overflow:hidden}
+.panel .cab{background:#D7FF1F;color:#0A0A0A;font:800 24px Inter;letter-spacing:.1em;padding:16px 20px}
+.tag{width:78px;height:78px;background:#D7FF1F;border-radius:16px;display:flex;align-items:center;justify-content:center;font:400 54px Archivo;color:#0A0A0A}
+.guia{display:none;position:absolute;border:4px dashed #FF3B8B;color:#FF3B8B;font:800 34px Inter;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;z-index:5}
+body.modo-guia .guia{display:flex}

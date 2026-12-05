@@ -14,3 +14,5 @@
 | 2026-12-05 | Checklist de cada sábado | v1 | `streaming/checklists/sabado-de-glorias.md` | Sin probar |
 | 2026-12-05 | Video de espera en bucle Sábado de Glorias | v1 | `streaming/obs/escenas/v1/` | Entregado para usar |
 | 2026-12-05 | Marco de cámara Sábado de Glorias (chat + donaciones) | v1 | `streaming/obs/overlays/v1/` | Entregado para usar |
+| 2026-12-05 | Marco horizontal con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en OBS) |
+| 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- RUIDO TV · Marco "Sábado de Glorias" horizontal 1920x1080, CON MOVIMIENTO (v2).
+     Uso normal: como FONDO (abajo de todo); la cámara, el chat y las donaciones van ENCIMA en sus zonas.
+     ?hueco = deja la zona de la cámara transparente (para ponerlo encima de la cámara). ?guia = muestra las medidas. -->
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="estilos.css">
+<style>html,body{width:1920px;height:1080px}</style></head><body>
+<svg id="s" class="abs" width="1920" height="1080" style="left:0;top:0">
+  <defs><mask id="m"><rect width="1920" height="1080" fill="#fff"/></mask></defs>
+  <rect width="1920" height="1080" fill="#0A0A0A" mask="url(#m)"/>
+</svg>
+<img class="abs" src="../../../../marca/02-logos/v1/logo-principal-negativo.svg" style="left:12px;top:-6px;height:84px">
+<div class="abs" style="left:0;width:1920px;top:20px;text-align:center">
+  <div style="font:400 54px/1 Archivo;letter-spacing:.01em">SÁBADO DE GLORIAS</div>
+  <div style="font:600 24px Inter;color:#D7FF1F;letter-spacing:.14em;margin-top:8px">MÚSICA DEL RECUERDO · SÁBADOS 14 A 18 H</div>
+</div>
+<div id="vivo" class="abs vivo" style="right:40px;top:38px"><i></i>EN VIVO</div>
+<div class="abs panel" style="left:20px;top:140px;width:290px;height:709px"><div class="cab">♥ DONACIONES</div></div>
+<div class="abs panel" style="left:1610px;top:140px;width:290px;height:709px"><div class="cab">💬 CHAT EN VIVO</div></div>
+<div class="abs" style="left:330px;top:872px;height:110px;display:flex;align-items:center;background:#2A2A2A;border-radius:14px;padding:0 36px 0 18px;gap:22px">
+  <div id="tag" class="tag">R</div><div><b style="font:800 40px Inter;display:block">CHARLY MORENO</b><span style="font:600 24px Inter;color:#D7FF1F">Conducción</span></div></div>
+<div class="abs" style="right:330px;top:902px;font:600 24px Inter;color:#9A9A9A;text-align:right;line-height:1.4">También en <b style="color:#fff">LV7 Radio Tucumán</b><br>Hacemos ruido.</div>
+<div class="guia" style="left:330px;top:140px;width:1260px;height:709px">CÁMARA<br>1260 × 709 · x 330 · y 140</div>
+<div class="guia" style="left:20px;top:200px;width:290px;height:649px">DONACIONES<br>290 × 649<br>x 20 · y 200</div>
+<div class="guia" style="left:1610px;top:200px;width:290px;height:649px">CHAT<br>290 × 649<br>x 1610 · y 200</div>
+<script src="comun.js"></script>
+<script>
+const s = document.getElementById('s');
+if (location.search.includes('guia')) document.body.classList.add('modo-guia');
+const onda = crearOnda(s, 1920, 1040, 150, 96, 0.14);
+agujero(s, 330, 140, 1260, 709);
+const borde = crearBorde(s, 330, 140, 1260, 709);
+iniciar(t => {
+  const w = 2 * Math.PI * t / DUR;
+  onda(t); borde(t);
+  document.getElementById('vivo').style.opacity = 0.7 + 0.3 * Math.cos(w * 5);
+  document.getElementById('tag').style.transform = `rotate(${-6 + 4 * Math.sin(w * 2)}deg)`;
+});
+</script></body></html>

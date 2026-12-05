@@ -16,3 +16,5 @@
 | 2026-12-05 | Diseño de escena "Estudio": título arriba, donaciones a la izquierda, chat a la derecha, cámara al centro | Pedido del dueño | Aprobada la idea; piezas v1 en uso |
 | 2026-12-05 | No subir fotos de personas al repositorio (es público) | Privacidad; las vistas previas con fotos quedan fuera del repo | Propuesta |
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
+| 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
+| 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |

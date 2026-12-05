@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- RUIDO TV · Marco "Sábado de Glorias" VERTICAL para TikTok 1080x1920, CON MOVIMIENTO (v2).
+     Arriba: transmisión de la radio. Medio: cámara. Abajo: espacio libre (ahí TikTok muestra comentarios y regalos).
+     Uso normal: como FONDO; la radio y la cámara van ENCIMA en sus zonas. ?hueco = zonas transparentes. ?guia = medidas. -->
+<html lang="es"><head><meta charset="utf-8"><link rel="stylesheet" href="estilos.css">
+<style>html,body{width:1080px;height:1920px}</style></head><body>
+<svg id="s" class="abs" width="1080" height="1920" style="left:0;top:0">
+  <defs><mask id="m"><rect width="1080" height="1920" fill="#fff"/></mask></defs>
+  <rect width="1080" height="1920" fill="#0A0A0A" mask="url(#m)"/>
+</svg>
+<img class="abs" src="../../../../marca/02-logos/v1/logo-principal-negativo.svg" style="left:50%;transform:translateX(-50%);top:16px;height:120px">
+<div class="abs" style="left:0;width:1080px;top:760px;text-align:center">
+  <div style="font:400 64px/1 Archivo">SÁBADO DE GLORIAS</div>
+  <div style="display:flex;justify-content:center;align-items:center;gap:18px;margin-top:14px">
+    <div id="vivo" class="vivo" style="font-size:22px;padding:8px 16px"><i></i>EN VIVO</div>
+    <div style="font:600 28px Inter">con <b>Charly Moreno</b> <span style="color:#9A9A9A">· desde LV7</span></div>
+  </div>
+</div>
+<div id="libre" class="abs" style="left:0;width:1080px;top:1530px;text-align:center;font:600 30px Inter;color:#D7FF1F;letter-spacing:.06em">💬 DEJÁ TU COMENTARIO · HACEMOS RUIDO.</div>
+<div class="guia" style="left:20px;top:160px;width:1040px;height:585px">RADIO EN VIVO<br>1040 × 585 · x 20 · y 160</div>
+<div class="guia" style="left:20px;top:900px;width:1040px;height:585px">CÁMARA<br>1040 × 585 · x 20 · y 900</div>
+<div class="guia" style="left:20px;top:1590px;width:1040px;height:310px">ESPACIO LIBRE<br>(comentarios y regalos de TikTok)</div>
+<script src="comun.js"></script>
+<script>
+const s = document.getElementById('s');
+if (location.search.includes('guia')) document.body.classList.add('modo-guia');
+const onda = crearOnda(s, 1080, 1760, 260, 48, 0.16);
+agujero(s, 20, 160, 1040, 585); agujero(s, 20, 900, 1040, 585);
+const b1 = crearBorde(s, 20, 160, 1040, 585), b2 = crearBorde(s, 20, 900, 1040, 585);
+iniciar(t => {
+  const w = 2 * Math.PI * t / DUR;
+  onda(t); b1(t); b2((t + DUR / 2) % DUR);
+  document.getElementById('vivo').style.opacity = 0.7 + 0.3 * Math.cos(w * 5);
+  document.getElementById('libre').style.opacity = 0.55 + 0.45 * Math.cos(w);
+});
+</script></body></html>

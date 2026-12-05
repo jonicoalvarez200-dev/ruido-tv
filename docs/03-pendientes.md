@@ -32,6 +32,7 @@
 - [ ] Elegir servicio de donaciones (y tener QR/alias real)
 - [ ] Probar Social Stream Ninja para unir el chat de todas las plataformas
 - [ ] Configurar la cámara en 16:9 (hoy se ve 4:3)
+- [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
 ## Etapas 3 a 10
