@@ -8,6 +8,7 @@ Requisitos: Python con `fonttools` y Node con Playwright. Fuentes en `assets/fue
 | logo-principal-negativo | Sobre fondo oscuro (uso principal) |
 | logo-principal-positivo | Sobre fondo claro |
 | logo-principal-monocromo | Un solo color (sellos, grabados, fotocopias) |
+| logo-principal-transparente-* | Fondo transparente, para poner encima de videos, cámara o fotos |
 | logo-secundario-* | Horizontal con eslogan y onda de audio (firmas, placas, web) |
 | isotipo-* | Foto de perfil, marca de agua, ícono de la web |
 | prueba-tamanos-chicos | Control: el isotipo a 16, 32, 48, 64 y 128 px |

@@ -171,6 +171,14 @@ def logos():
         guardar(f"{carpeta}/logo-principal-{modo}.svg",
                 svg(W, H, f'<g transform="translate({pad},{pad})">{cuerpo}</g>', fondo))
 
+    # Versiones con fondo transparente (para poner encima de videos, cámara o fotos)
+    for modo, nombre in [("negativo", "para-fondo-oscuro"), ("positivo", "para-fondo-claro")]:
+        size = 300
+        cuerpo, w, h = logo_principal(0, 0, size, modo)
+        pad = 30
+        guardar(f"{carpeta}/logo-principal-transparente-{nombre}.svg",
+                svg(int(w + pad * 2), int(h + pad * 2), f'<g transform="translate({pad},{pad})">{cuerpo}</g>'))
+
     # Secundario: horizontal con onda de audio y eslogan
     for modo, fondo, ctexto in [("negativo", NEGRO, BLANCO), ("positivo", BLANCO, NEGRO)]:
         size = 220
