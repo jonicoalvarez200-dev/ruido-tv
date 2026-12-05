@@ -1,0 +1,8 @@
+# Registro de avances
+
+## 2026-12-04/05 — Sesión inicial (chat anterior, cuentas "Pixel Rescate")
+- Se creó esta estructura de carpetas y el archivo `CLAUDE.md` con las reglas del proyecto.
+- Se guardó el brief completo en `docs/00-brief.md`.
+- Se hicieron **propuestas previas, no aprobadas**, de logo, foto de perfil y banner con el nombre de trabajo "RUIDO TV" (`marca/00-propuestas-previas/`). Son solo un punto de partida para la Etapa 2.
+- Se prepararon 3 videos teaser (cuenta regresiva 48 h, 24 h y lanzamiento) en vidIQ. **Quedaron como borradores, sin publicar**, hasta que se apruebe el nombre definitivo.
+- Las redes actuales (TikTok @pixel.rescate, Instagram @pixelrescate_sos, YouTube @pixelrescate) siguen con su contenido; no se borra nada por ahora.
