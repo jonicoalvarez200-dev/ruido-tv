@@ -20,3 +20,5 @@
 ## Clips live Charly Moreno (2026-12-05)
 - [ ] Revisar los 2 clips y subirlos a Drive › Pixel Rescate.
 - [ ] Confirmar el dato que dice Charly al arrancar la invitación ("a partir de … horas"): en el audio no se entiende bien.
+- [ ] Revisar la edición v1 del clip corto (títulos, ritmo, placa final) y decidir si se suma música con licencia.
+- [ ] Ojo: el clip anuncia "sábado 5 de diciembre"; publicarlo antes de las 14 h de ese día o rehacer la placa.
