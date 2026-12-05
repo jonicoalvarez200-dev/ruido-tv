@@ -18,7 +18,8 @@
 - [ ] Manual de identidad
 - [ ] Identidad de redes, animaciones de apertura/cierre, placas, gráficos OBS
 - [ ] Identidad del programa "Sábado de Glorias" (música del recuerdo; propuesta pendiente)
-- [ ] Resolver derechos de la música para transmitir "Sábado de Glorias" en video (ver ficha del programa)
+- [ ] Resolver derechos de la música para "Sábado de Glorias": elegir opción (ver `contenido/programas/sabado-de-glorias/musica-y-derechos.md`; recomendada A + B)
+- [ ] Consultar a SADAIC / AADI-CAPIF licencia para la web propia (opcional)
 - [ ] Confirmar con Carlos Moreno: simultáneo con LV7 o versión aparte, permiso de LV7, secciones, uso de nombre e imagen
 
 ## Redes actuales

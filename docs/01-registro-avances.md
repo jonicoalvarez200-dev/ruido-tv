@@ -18,3 +18,4 @@
 - Se descargaron las fuentes Archivo Black e Inter (licencia libre) a `assets/fuentes/`.
 - Se cargó la ficha real de "Sábado de Glorias" (dato del conductor, Carlos Moreno): música del recuerdo, sábados 14 a 18 h por LV7. `contenido/programas/sabado-de-glorias/ficha.md`.
 - Se detectó un riesgo: derechos de la música al transmitir en plataformas de video.
+- Investigación sobre música libre y derechos para "Sábado de Glorias": `contenido/programas/sabado-de-glorias/musica-y-derechos.md`. Conclusión: Spotify y YouTube no sirven como fuente; la música del recuerdo famosa no es libre; se recomienda que la música vaya solo por la radio (A) y usar música libre para el fondo (B).
