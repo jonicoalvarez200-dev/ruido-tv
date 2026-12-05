@@ -11,9 +11,10 @@
 - [ ] Opcional: registrar también ruidotv.com.ar para protegerlo
 
 ## Etapa 2 — Identidad visual (EN CURSO)
-- [ ] Elegir ruta A o B de `marca/02-logos/propuesta-identidad-v1.md` (requiere aprobación)
-- [ ] Propuesta de logo principal, secundario e isotipo (requiere aprobación)
-- [ ] Paleta y tipografías
+- [x] Ruta elegida: A
+- [ ] Revisar y aprobar piezas v1 (`marca/02-logos/v1/LEEME.md`)
+- [~] Logo principal, secundario e isotipo: v1 entregada, falta aprobación
+- [~] Paleta y tipografías: v1 entregada, falta aprobación
 - [ ] Manual de identidad
 - [ ] Identidad de redes, animaciones de apertura/cierre, placas, gráficos OBS
 - [ ] Identidad del programa "Sábado de Glorias"

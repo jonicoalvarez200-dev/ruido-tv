@@ -5,4 +5,8 @@
 | 2026-12-05 | Logo, avatar y banner "RUIDO TV" | v0 (borrador) | `marca/00-propuestas-previas/` | No aprobado |
 | 2026-12-05 | Estructura del proyecto | v1 | raíz del repositorio | Aprobada |
 | 2026-12-05 | Análisis de los 7 nombres | v1 | `marca/01-nombre-y-eslogan/analisis-nombres-v1.md` | Aprobada: se eligió RUIDO TV |
-| 2026-12-05 | Propuesta de identidad visual (rutas A y B) | v1 | `marca/02-logos/propuesta-identidad-v1.md` | Propuesta, sin aprobar |
+| 2026-12-05 | Propuesta de identidad visual (rutas A y B) | v1 | `marca/02-logos/propuesta-identidad-v1.md` | Aprobada: Ruta A |
+| 2026-12-05 | Logos principal, secundario e isotipo | v1 | `marca/02-logos/v1/` | En revisión |
+| 2026-12-05 | Ficha de paleta y tipografías | v1 | `marca/03-paleta-y-tipografias/v1/` | En revisión |
+| 2026-12-05 | Avatar y banner de YouTube | v1 | `marca/05-redes-sociales/v1/` | En revisión |
+| 2026-12-05 | Zócalo de conductor para OBS | v1 | `marca/08-graficos-obs/v1/` | En revisión |

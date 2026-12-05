@@ -14,3 +14,5 @@
 - **Nombre aprobado por el dueño: RUIDO TV.**
 - Eslogan aprobado: "Hacemos ruido." · Dominio ruidotv.com confirmado como propio.
 - Se revisaron los bocetos previos y se presentó la propuesta de identidad (2 rutas): `marca/02-logos/propuesta-identidad-v1.md`. **Esperando elección.**
+- El dueño eligió la **Ruta A**. Se generaron las piezas v1: logos (principal, secundario, isotipo, en positivo/negativo/monocromo), ficha de paleta y tipografías, avatar, banner de YouTube y zócalo de OBS. SVG + PNG.
+- Se descargaron las fuentes Archivo Black e Inter (licencia libre) a `assets/fuentes/`.
