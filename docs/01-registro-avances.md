@@ -20,6 +20,12 @@
   - Cortes: se sacó la frase poco clara "a partir de… horas nada más" y un "¿eh?".
   - Zoom alternado en cada frase, corrección de color cálida, viñeta y grano suave.
   - Títulos sincronizados palabra por palabra (tipografías Anton y Playfair Display, licencia libre OFL).
-  - Placa final de 3,6 s: Sábado de Gloria · sábado 5/12 · 14 a 18 h · LV7 Radio Tucumán · 102.7 FM / AM 930 (todo dicho por Charly en el audio).
+  - Placa final de 3,6 s: Sábado de Glorias · sábado 5/12 · 14 a 18 h · LV7 Radio Tucumán · 102.7 FM / AM 930 (todo dicho por Charly en el audio).
   - Sin música: no hay música con licencia en el proyecto todavía.
 - El script de edición quedó en `contenido/clips/charly-moreno/editar_clip_corto.py` para repetir el estilo.
+
+## 2026-12-05 — Clip corto de Charly v2
+- Pedido del dueño: el programa se llama **"Sábado de Glorias"** (con S), y menos zooms.
+- Se corrigió el nombre en todos los títulos y en la placa final.
+- Zoom: ahora el plano queda fijo; solo hay un acercamiento suave (8 %) en el tramo entre los dos cortes, para disimular el salto de imagen.
+- Entregado `Charly_invitacion_editado_v2.mp4` (51 s, 1080x1920). Falta subirlo a Drive.

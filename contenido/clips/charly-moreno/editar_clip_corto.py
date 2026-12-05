@@ -50,9 +50,9 @@ G = [
     (33.45, 36.06, [("B", "SÁBADO 5", 33.50), ("s", "de diciembre", 35.00)]),
     (36.06, 39.33, [("s", "es la gran", 36.06), ("B", "INVITACIÓN", 37.10), ("s", "para todos ustedes", 37.80)]),
     (39.80, 44.10, [("s", "a partir de las 2 de la tarde", 39.85), ("B", "DE 14 A 18 HS", 41.94)]),
-    (44.10, 46.45, [("s", "vamos a hacer", 44.16), ("B", "SÁBADO DE GLORIA", 44.82)]),
+    (44.10, 46.45, [("s", "vamos a hacer", 44.16), ("B", "SÁBADO DE GLORIAS", 44.82)]),
     (46.45, 48.05, [("s", "Sí, escuchaste bien", 46.50)]),
-    (48.05, 52.20, [("B", "SÁBADO DE GLORIA", 48.10), ("s", "por LV7 Radio Tucumán", 49.16)]),
+    (48.05, 52.20, [("B", "SÁBADO DE GLORIAS", 48.10), ("s", "por LV7 Radio Tucumán", 49.16)]),
 ]
 
 # --- Medición de tipografías -------------------------------------------------
@@ -82,6 +82,8 @@ def big_layout(text, cap=300):
     best = None
     for i in range(1, len(words)):
         a, b = " ".join(words[:i]), " ".join(words[i:])
+        if len(words[i - 1]) <= 2:  # no dejar "DE", "A" colgando al final
+            continue
         e = min(cap, MAXW * 100 / max(width(_fa, a), width(_fa, b)))
         if best is None or e > best[1]:
             best = ([a, b], e)
@@ -139,7 +141,7 @@ for g0, g1, items in G:
 
 # --- Placa final ---------------------------------------------------------------
 c0, c1 = CUT_DUR, TOTAL
-card = [("s", "Charly Moreno vuelve con", 0.00), ("B", "SÁBADO DE GLORIA", 0.15),
+card = [("s", "Charly Moreno vuelve con", 0.00), ("B", "SÁBADO DE GLORIAS", 0.15),
         ("s", "Sábado 5 de diciembre · de 14 a 18 h", 0.50), ("W", "LV7 RADIO TUCUMÁN", 0.75),
         ("s", "102.7 FM · AM 930", 1.00)]
 ev += layout(card, c0, c1, 1000, 300, 1800, lambda d: c0 + d, gap=55)
@@ -175,9 +177,10 @@ GRAD = os.path.join(OUT, "degradado.png")
 grad.save(GRAD)
 
 # --- Zooms: alternan plano abierto / acercado en cada grupo ------------------
-bounds = sorted(set([remap(g[0]) for g in G] + [CUT_DUR]))
+# Zoom solo en los cortes (para disimular el salto), el resto plano fijo
+bounds = sorted(set([0.0] + [remap(a) for a, b in KEEP[1:]] + [CUT_DUR]))
 segs = [(bounds[i], bounds[i + 1]) for i in range(len(bounds) - 1)]
-ZOOMS = [1.00, 1.16, 1.06, 1.20]
+ZOOMS = [1.00, 1.08]
 
 
 def run(cmd):

@@ -10,3 +10,4 @@
 ## 2026-12-05 — Estilo de los clips cortos (propuesta, no aprobada)
 - Se propone el estilo "títulos cinematográficos" (serif blanca + palabra clave roja gigante), tomado de la referencia que mandó el dueño. Queda como propuesta hasta que se apruebe.
 - Se cortó la frase de Charly que no se entendía en vez de subtitularla mal (regla "nada falso").
+- 2026-12-05: el nombre del programa de Charly es "Sábado de Glorias" (con S), confirmado por el dueño. En los clips, zoom mínimo: solo para disimular cortes.
