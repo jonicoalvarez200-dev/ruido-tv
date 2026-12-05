@@ -32,7 +32,7 @@ const borde = crearBorde(s, 330, 140, 1260, 709);
 iniciar(t => {
   const w = 2 * Math.PI * t / DUR;
   onda(t); borde(t);
-  document.getElementById('vivo').style.opacity = 0.7 + 0.3 * Math.cos(w * 5);
+  document.getElementById('vivo').style.opacity = (t % 1) < 0.6 ? 1 : 0.12; // parpadeo: 0,6 s prendido, 0,4 s apagado
   document.getElementById('tag').style.transform = `rotate(${-6 + 4 * Math.sin(w * 2)}deg)`;
 });
 </script></body></html>

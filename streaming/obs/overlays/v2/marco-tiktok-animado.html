@@ -30,7 +30,7 @@ const b1 = crearBorde(s, 20, 160, 1040, 585), b2 = crearBorde(s, 20, 900, 1040, 
 iniciar(t => {
   const w = 2 * Math.PI * t / DUR;
   onda(t); b1(t); b2((t + DUR / 2) % DUR);
-  document.getElementById('vivo').style.opacity = 0.7 + 0.3 * Math.cos(w * 5);
+  document.getElementById('vivo').style.opacity = (t % 1) < 0.6 ? 1 : 0.12; // parpadeo: 0,6 s prendido, 0,4 s apagado
   document.getElementById('libre').style.opacity = 0.55 + 0.45 * Math.cos(w);
 });
 </script></body></html>
