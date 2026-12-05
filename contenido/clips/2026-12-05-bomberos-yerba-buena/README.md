@@ -1,4 +1,4 @@
-# Video inscripciones Bomberos Yerba Buena — edición v2 (BORRADOR)
+# Video inscripciones Bomberos Yerba Buena — edición v3 (BORRADOR)
 
 - **Original:** Drive › Pixel Rescate › Carpeta sin título › `120501_1796484282354.mp4` (34,6 s, 1080×1920).
 - **Pedido:** edición estilo short ("nivel cinematográfico"), subtítulos fáciles de leer y cambios de imagen acordes a lo que se dice.
@@ -20,10 +20,14 @@
 - Placa final: "TE ESPERAMOS" arriba (sobre el cielo) y los datos abajo. La persona del centro queda a la vista.
 - Durante el chorro no hay subtítulos ni placas.
 
+## Cambios en la v3 (pedido del dueño)
+- Logo del cuartel en la esquina de arriba a la derecha durante todo el video. Se recortó de la imagen que mandó el dueño y está en `assets/logo-bomberos-yerba-buena.png`.
+- Se agregó un cierre de 4,5 s: el logo grande, "Inscripciones aspirantes" con 381 606 2683 y 381 613 0443, y "WhatsApp del cuartel" con +54 9 381 202-1800. Los datos salen de la publicación de @bomberosyerbabuena y de la placa "¿A quién llamo?" que pasó el dueño. El video queda en 39,1 s.
+- El nombre completo pasa a ser "Bomberos Voluntarios (de) Yerba Buena".
+
 ## Para confirmar con el dueño
 - En "te invito a que te ___ a la escuela de cadetes" el verbo no se entiende bien en el audio. En pantalla se muestra "TE INVITO / A LA ESCUELA / DE CADETES" sin ese verbo.
 - La frase "Y sí, acá todos hacemos lo mismo" se escucha dos veces (en la toma de la chica y en la de la escoba). Se subtituló las dos veces.
-- No se agregaron teléfono, dirección ni horarios porque no los tenemos. Si se pasan, se suman a la placa final.
 
 ## Cómo regenerarlo
-Hace falta ffmpeg, Python con numpy y Pillow, y el original en `src/v.mp4`. Ejecutar `python3 render.py salida.mp4` desde la carpeta de trabajo. Los tiempos de cada palabra están en `words_shots.json` y se sacaron con Whisper "medium", transcribiendo toma por toma.
+Hace falta ffmpeg, Python con numpy y Pillow, el original en `src/v.mp4` y el logo en `assets/logo.png`. Ejecutar `python3 render.py salida.mp4` desde la carpeta de trabajo. Los tiempos de cada palabra están en `words_shots.json` y se sacaron con Whisper "medium", transcribiendo toma por toma.

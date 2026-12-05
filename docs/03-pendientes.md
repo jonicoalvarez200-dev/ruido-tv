@@ -19,5 +19,5 @@
 
 ## Video Bomberos Yerba Buena (2026-12-05)
 - [ ] Que el dueño revise el borrador v1 y confirme el verbo dudoso ("te ___ a la escuela de cadetes").
-- [ ] Definir si se agrega música con licencia, contacto o horarios en la placa final.
+- [ ] Definir si se agrega música con licencia (el cierre de 4,5 s ahora queda sin sonido).
 - [ ] Subir la versión aprobada a Drive.

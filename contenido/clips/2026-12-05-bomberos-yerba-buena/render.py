@@ -173,10 +173,11 @@ def endcard_img():
         d.text(((W - (b[2] - b[0])) // 2 - b[0], y), txt, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
     center('TE', f1, 110, (255, 255, 255), 9)
     center('ESPERAMOS', f1, 260, YEL, 9)
-    b = f2.getbbox('BOMBEROS YERBA BUENA')
-    bw = b[2] - b[0] + 80
-    d.rounded_rectangle(((W - bw) // 2, 1530, (W + bw) // 2, 1635), 30, fill=RED + (255,))
-    center('BOMBEROS YERBA BUENA', f2, 1547, (255, 255, 255))
+    f2 = font(50, FONT_B)
+    b = f2.getbbox('BOMBEROS VOLUNTARIOS YERBA BUENA')
+    bw = b[2] - b[0] + 70
+    d.rounded_rectangle(((W - bw) // 2, 1535, (W + bw) // 2, 1630), 30, fill=RED + (255,))
+    center('BOMBEROS VOLUNTARIOS YERBA BUENA', f2, 1555, (255, 255, 255))
     center('INSCRIPCIONES ABIERTAS EN EL CUARTEL', f3, 1665, (255, 255, 255), 6)
     return img
 
@@ -188,6 +189,62 @@ badges = [  # (start_out, end_out, image, y) - y chosen per shot so no face is c
     (src2out(21.3), src2out(25.43), badge_img('¿SOS MUJER?', '¡SUMATE!'), 930),
 ]
 endcard = endcard_img()
+
+# ---------- logo + outro (v3) ----------
+OUTRO = 4.5
+TOTAL = DUR + OUTRO
+LOGO = Image.open('assets/logo.png').convert('RGBA')
+def logo_sized(w):
+    return LOGO.resize((w, round(LOGO.height * w / LOGO.width)), Image.LANCZOS)
+WM = logo_sized(150)
+WM_SH = Image.new('RGBA', (WM.width + 30, WM.height + 30), (0, 0, 0, 0))
+WM_SH.alpha_composite(Image.new('RGBA', WM.size, (0, 0, 0, 0)), (0, 0))
+_sh = Image.new('RGBA', WM.size, (0, 0, 0, 0)); _sh.putalpha(WM.getchannel('A').point(lambda v: int(v * 0.5)))
+WM_SH.alpha_composite(_sh, (15, 22)); WM_SH = WM_SH.filter(ImageFilter.GaussianBlur(7)); WM_SH.alpha_composite(WM, (15, 15))
+LOGO_BIG = logo_sized(420)
+
+def outro_layers():
+    """list of (image, x, y, delay) drawn over the blurred last frame"""
+    L = []
+    L.append((LOGO_BIG, (W - LOGO_BIG.width) // 2, 140, 0.0))
+    def pill(text, f, bg, fg, pad=34):
+        b = f.getbbox(text)
+        w, h = b[2] - b[0] + 2 * pad, b[3] - b[1] + 34
+        im = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+        dd = ImageDraw.Draw(im)
+        dd.rounded_rectangle((0, 0, w - 1, h - 1), h // 2, fill=bg)
+        dd.text((pad - b[0], 17 - b[1]), text, font=f, fill=fg)
+        return im
+    def line(text, f, fill, stroke=0):
+        b = f.getbbox(text)
+        im = Image.new('RGBA', (b[2] - b[0] + 2 * stroke + 4, b[3] - b[1] + 2 * stroke + 4), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((stroke + 2 - b[0], stroke + 2 - b[1]), text, font=f, fill=fill,
+                                stroke_width=stroke, stroke_fill=(0, 0, 0))
+        return im
+    y = 140 + LOGO_BIG.height + 50
+    p = pill('INSCRIPCIONES ASPIRANTES', font(46, FONT_B), YEL + (255,), (20, 20, 20)); L.append((p, (W - p.width) // 2, y, 0.25)); y += p.height + 30
+    for k, num in enumerate(['381 606 2683', '381 613 0443']):
+        t = line(num, font(112), (255, 255, 255), 6); L.append((t, (W - t.width) // 2, y, 0.4 + 0.12 * k)); y += t.height + 22
+    y += 40
+    p = pill('WHATSAPP DEL CUARTEL', font(40, FONT_B), (37, 211, 102, 255), (10, 40, 20)); L.append((p, (W - p.width) // 2, y, 0.75)); y += p.height + 24
+    t = line('+54 9 381 202-1800', font(84), (255, 255, 255), 5); L.append((t, (W - t.width) // 2, y, 0.85)); y += t.height + 50
+    t = line('BOMBEROS VOLUNTARIOS DE YERBA BUENA', font(40, FONT_B), (255, 255, 255), 4); L.append((t, (W - t.width) // 2, y, 1.0))
+    return L
+OUTRO_L = outro_layers()
+
+def compose_outro(base, t):
+    img = base.copy()
+    for im, x, y, dl in OUTRO_L:
+        a = ease((t - dl) / 0.35)
+        if a <= 0:
+            continue
+        im2 = im
+        if a < 1:
+            im2 = im.copy(); im2.putalpha(im.getchannel('A').point(lambda v: int(v * a)))
+        img.alpha_composite(im2, (x, int(y + 40 * (1 - a))))
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, 0, int(W * (DUR + t) / TOTAL), 12), fill=RED + (255,))
+    return np.asarray(img.convert('RGB'))
 END_T = src2out(32.5667)
 
 # vignette + grade
@@ -245,9 +302,12 @@ def compose(frame, t):
     if since_cut < 0.13 and t > 0.1:
         fl = Image.new('RGBA', (W, H), (255, 255, 255, int(150 * (1 - since_cut / 0.13))))
         img.alpha_composite(fl)
+    # logo watermark (top right), hidden during the end card
+    if t < END_T - 0.2:
+        img.alpha_composite(WM_SH, (W - WM_SH.width - 12, 26))
     # progress bar
     d = ImageDraw.Draw(img)
-    d.rectangle((0, 0, int(W * t / DUR), 12), fill=RED + (255,))
+    d.rectangle((0, 0, int(W * t / TOTAL), 12), fill=RED + (255,))
     return np.asarray(img.convert('RGB'))
 
 # ---------- pipeline ----------
@@ -255,7 +315,7 @@ dec = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', SRC, '-vf', f'fps={FPS},s
                         '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
 af = (f"[1:a]atrim=0:{CUT_A},asetpts=PTS-STARTPTS,afade=t=out:st={CUT_A-0.03}:d=0.03[a1];"
       f"[1:a]atrim={CUT_B},asetpts=PTS-STARTPTS,afade=t=in:d=0.03[a2];"
-      f"[a1][a2]concat=n=2:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+      f"[a1][a2]concat=n=2:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=11,apad[a]")
 enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
                         '-r', str(FPS), '-i', '-', '-i', SRC, '-filter_complex', af, '-map', '0:v', '-map', '[a]',
                         '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
@@ -274,8 +334,13 @@ while True:
     to = src2out(ts)
     frame = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
     enc.stdin.write(compose(frame, to).tobytes())
+    last = frame
     if n % 150 == 0:
         print('frame', n, flush=True)
+bg = Image.fromarray(grade(last)).filter(ImageFilter.GaussianBlur(22)).convert('RGBA')
+bg.alpha_composite(Image.new('RGBA', (W, H), (12, 6, 8, 175)))
+for k in range(int(OUTRO * FPS)):
+    enc.stdin.write(compose_outro(bg, k / FPS).tobytes())
 enc.stdin.close()
 enc.wait()
 print('done', OUT)

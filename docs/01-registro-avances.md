@@ -16,3 +16,4 @@
 - Se editó el video subido a Drive (Pixel Rescate › Carpeta sin título) con subtítulos, placas, zooms y placa final. Borrador v1 entregado en el chat; no publicado. Detalle en `contenido/clips/2026-12-05-bomberos-yerba-buena/README.md`.
 - No se pudo ver el short de referencia (YouTube bloquea la descarga desde el servidor y vidIQ no tiene créditos). La edición sigue el estilo habitual de ese tipo de shorts.
 - v2: a pedido del dueño, se volvió a poner el chorro de agua (la v1 lo había recortado por error) y se movieron las placas para que no tapen caras.
+- v3: logo del cuartel en todo el video y cierre con los teléfonos de inscripción (381 606 2683 / 381 613 0443) y el WhatsApp del cuartel (+54 9 381 202-1800), según los datos que pasó el dueño.
