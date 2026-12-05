@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 SRC = 'src/v.mp4'
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'out.mp4'
 W, H, FPS = 1080, 1920, 30
-CUT_A, CUT_B = 10.15, 11.4667          # dead air removed
+CUT_A, CUT_B = 11.4667, 11.4667        # v2: nothing removed (keeps the water jet)
 SHIFT = CUT_B - CUT_A
 SRC_DUR = 34.6
 DUR = SRC_DUR - SHIFT
@@ -67,7 +67,7 @@ for gi, g in enumerate(groups_txt):
 assert i == len(W2), (i, len(W2))
 for n, c in enumerate(chunks):
     nxt = chunks[n + 1][0][1] if n + 1 < len(chunks) else DUR
-    c_end = min(nxt, c[-1][2] + 0.6)
+    c_end = min(nxt, c[-1][2] + 0.6, c[-1][1] + 0.8)
     for t in c:
         pass
     c.append(c_end)
@@ -75,7 +75,9 @@ for n, c in enumerate(chunks):
 # ---------- shots ----------
 cuts_src = [0, 3.0667, 5.1667, 7.8667, 11.4667, 16.2, 20.4, 25.4333, 28.3, 30.2333, 32.5667]
 cuts_out = [src2out(c) for c in cuts_src] + [DUR]
-emph = [src2out(x) for x in [0.56, 9.75, 12.81, 17.68, 21.56, 24.7, 31.97, 33.93]]
+emph = [src2out(x) for x in [0.56, 12.81, 17.68, 21.56, 24.7, 31.97, 33.93]]
+# vertical position of the face in each shot (fraction of height): zoom keeps it fixed
+FOCUS = [0.40, 0.36, 0.08, 0.42, 0.44, 0.18, 0.27, 0.28, 0.22, 0.27, 0.42]
 
 def ease(x):
     x = min(max(x, 0), 1)
@@ -89,7 +91,7 @@ def zoom_at(t):
     for p in emph:                                      # emphasis punch on key words
         if p <= t < p + 0.9:
             z += 0.06 * ease((t - p) / 0.12)
-    return z, t - s
+    return z, t - s, FOCUS[k]
 
 # ---------- drawing helpers ----------
 _font_cache = {}
@@ -157,27 +159,33 @@ def badge_img(label, big):
     return img
 
 def endcard_img():
-    img = Image.new('RGBA', (1080, 760), (0, 0, 0, 0))
+    img = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    g = np.zeros((H, W, 4), np.uint8)
+    yy = np.arange(H)[:, None]
+    top = np.clip((560 - yy) / 560, 0, 1) * 170
+    bot = np.clip((yy - 1150) / 500, 0, 1) * 190
+    g[..., 3] = np.maximum(top, bot).astype(np.uint8).repeat(W, 1)
+    img.alpha_composite(Image.fromarray(g, 'RGBA'))
     d = ImageDraw.Draw(img)
-    f1, f2, f3 = font(150), font(62, FONT_B), font(46, FONT_B)
+    f1, f2, f3 = font(130), font(60, FONT_B), font(44, FONT_B)
     def center(txt, f, y, fill, stroke=0):
         b = f.getbbox(txt)
-        d.text(((1080 - (b[2] - b[0])) // 2 - b[0], y), txt, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
-    center('TE', f1, 40, (255, 255, 255), 10)
-    center('ESPERAMOS', f1, 210, YEL, 10)
+        d.text(((W - (b[2] - b[0])) // 2 - b[0], y), txt, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0))
+    center('TE', f1, 110, (255, 255, 255), 9)
+    center('ESPERAMOS', f1, 260, YEL, 9)
     b = f2.getbbox('BOMBEROS YERBA BUENA')
     bw = b[2] - b[0] + 80
-    d.rounded_rectangle(((1080 - bw) // 2, 430, (1080 + bw) // 2, 540), 30, fill=RED + (255,))
-    center('BOMBEROS YERBA BUENA', f2, 448, (255, 255, 255))
-    center('INSCRIPCIONES ABIERTAS EN EL CUARTEL', f3, 590, (255, 255, 255), 6)
+    d.rounded_rectangle(((W - bw) // 2, 1530, (W + bw) // 2, 1635), 30, fill=RED + (255,))
+    center('BOMBEROS YERBA BUENA', f2, 1547, (255, 255, 255))
+    center('INSCRIPCIONES ABIERTAS EN EL CUARTEL', f3, 1665, (255, 255, 255), 6)
     return img
 
-badges = [  # (start_out, end_out, image)
-    (src2out(5.47), src2out(7.87), badge_img('LOS BOMBEROS DE', 'YERBA BUENA')),
-    (src2out(8.25), CUT_A, badge_img('INSCRIPCIONES', '¡ABIERTAS!')),
-    (src2out(12.0), src2out(16.2), badge_img('ESCUELA DE CADETES', 'DE 14 A 17 AÑOS')),
-    (src2out(16.9), src2out(20.4), badge_img('ASPIRANTE A BOMBERO', '+18 AÑOS')),
-    (src2out(21.3), src2out(25.43), badge_img('¿SOS MUJER?', '¡SUMATE!')),
+badges = [  # (start_out, end_out, image, y) - y chosen per shot so no face is covered
+    (src2out(5.47), src2out(7.87), badge_img('LOS BOMBEROS DE', 'YERBA BUENA'), 930),
+    (src2out(8.25), src2out(10.2), badge_img('INSCRIPCIONES', '¡ABIERTAS!'), 230),
+    (src2out(12.0), src2out(16.2), badge_img('ESCUELA DE CADETES', 'DE 14 A 17 AÑOS'), 230),
+    (src2out(16.9), src2out(20.4), badge_img('ASPIRANTE A BOMBERO', '+18 AÑOS'), 930),
+    (src2out(21.3), src2out(25.43), badge_img('¿SOS MUJER?', '¡SUMATE!'), 930),
 ]
 endcard = endcard_img()
 END_T = src2out(32.5667)
@@ -198,31 +206,26 @@ def grade(fr):
 cap_cache = {}
 
 def compose(frame, t):
-    z, since_cut = zoom_at(t)
+    z, since_cut, fy = zoom_at(t)
     cw, ch = W / z, H / z
-    cx, cy = W / 2, H * 0.47
-    box = (cx - cw / 2, max(0, min(H - ch, cy - ch / 2)))
-    box = (box[0], box[1], box[0] + cw, box[1] + ch)
+    x0 = (W - cw) / 2
+    y0 = fy * H * (1 - 1 / z)          # the face stays where it is while zooming
+    box = (x0, y0, x0 + cw, y0 + ch)
     img = Image.fromarray(grade(frame)).resize((W, H), Image.BILINEAR, box=box).convert('RGBA')
     # end card: darken
     if t >= END_T:
         a = ease((t - END_T) / 0.3)
-        dark = Image.new('RGBA', (W, H), (0, 0, 0, int(140 * a)))
-        img.alpha_composite(dark)
-        ec = endcard
-        sc = 0.85 + 0.15 * ease((t - END_T) / 0.25)
-        ec2 = ec.resize((int(ec.width * sc), int(ec.height * sc)), Image.BILINEAR)
+        ec2 = endcard.copy()
         if a < 1:
-            al = ec2.getchannel('A').point(lambda v: int(v * a))
-            ec2.putalpha(al)
-        img.alpha_composite(ec2, ((W - ec2.width) // 2, 330 + (ec.height - ec2.height) // 2))
+            ec2.putalpha(ec2.getchannel('A').point(lambda v: int(v * a)))
+        img.alpha_composite(ec2)
     # badges (slide in from left)
-    for s, e, b in badges:
+    for s, e, b, by in badges:
         if s <= t < e:
             p = ease((t - s) / 0.3)
             q = ease((e - t) / 0.2)
             x = int(-b.width + (b.width + 60) * min(p, q))
-            img.alpha_composite(b, (x, 250))
+            img.alpha_composite(b, (x, by))
     # captions
     for c in chunks:
         toks, c_end = c[:-1], c[-1]
@@ -235,7 +238,7 @@ def compose(frame, t):
             p = (t - toks[0][1]) / 0.12
             sc = 0.82 + 0.18 * ease(p) + 0.04 * math.sin(min(p, 1) * math.pi)
             ci2 = ci.resize((int(ci.width * sc), int(ci.height * sc)), Image.BILINEAR) if abs(sc - 1) > 0.005 else ci
-            yc = 1330 if t < END_T else 1420
+            yc = 1390 if t < END_T else 1330
             img.alpha_composite(ci2, ((W - ci2.width) // 2, yc - ci2.height // 2))
             break
     # flash on cuts

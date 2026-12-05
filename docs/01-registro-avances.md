@@ -15,3 +15,4 @@
 ## 2026-12-05 — Edición video inscripciones Bomberos Yerba Buena
 - Se editó el video subido a Drive (Pixel Rescate › Carpeta sin título) con subtítulos, placas, zooms y placa final. Borrador v1 entregado en el chat; no publicado. Detalle en `contenido/clips/2026-12-05-bomberos-yerba-buena/README.md`.
 - No se pudo ver el short de referencia (YouTube bloquea la descarga desde el servidor y vidIQ no tiene créditos). La edición sigue el estilo habitual de ese tipo de shorts.
+- v2: a pedido del dueño, se volvió a poner el chorro de agua (la v1 lo había recortado por error) y se movieron las placas para que no tapen caras.
