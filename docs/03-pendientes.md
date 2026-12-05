@@ -16,3 +16,7 @@
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
+
+## Clips live Charly Moreno (2026-12-05)
+- [ ] Revisar los 2 clips y subirlos a Drive › Pixel Rescate.
+- [ ] Confirmar el dato que dice Charly al arrancar la invitación ("a partir de … horas"): en el audio no se entiende bien.
