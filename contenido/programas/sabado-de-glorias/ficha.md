@@ -5,7 +5,7 @@ Fuente: mensaje del conductor al dueño del proyecto (WhatsApp, 01/12/2026). Dat
 | Dato | Valor |
 |---|---|
 | Programa | Sábado de Glorias |
-| Conductor | Carlos Moreno (locutor) |
+| Conductor | Carlos Moreno (locutor) · **nombre en pantalla: "Charly Moreno"** |
 | Día y horario | Sábados de 14 a 18 h |
 | Dónde sale hoy | LV7 Radio Tucumán |
 | Contenido | **Música, sobre todo música del recuerdo.** Poco fútbol. La idea es ir ampliando. |

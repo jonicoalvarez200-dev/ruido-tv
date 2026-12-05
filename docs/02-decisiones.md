@@ -15,3 +15,4 @@
 | 2026-12-05 | Audio separado por plataforma: con música en Kick/Twitch, sin música en YouTube/Facebook | Protege la cuenta con más seguidores; el dueño asume el riesgo en Kick/Twitch | Aprobada por el dueño |
 | 2026-12-05 | Diseño de escena "Estudio": título arriba, donaciones a la izquierda, chat a la derecha, cámara al centro | Pedido del dueño | Aprobada la idea; piezas v1 en uso |
 | 2026-12-05 | No subir fotos de personas al repositorio (es público) | Privacidad; las vistas previas con fotos quedan fuera del repo | Propuesta |
+| 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
