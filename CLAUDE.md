@@ -1,6 +1,6 @@
 # Proyecto: canal de streaming y productora audiovisual (Tucumán, Argentina)
 
-Nombre de trabajo: **RUIDO TV** (todavía NO definitivo; ver `docs/02-decisiones.md`).
+Nombre: **RUIDO TV** (aprobado el 2026-12-05; ver `docs/02-decisiones.md`).
 Brief completo del dueño del proyecto: `docs/00-brief.md`. Leerlo antes de trabajar.
 
 ## Reglas de trabajo (obligatorias)

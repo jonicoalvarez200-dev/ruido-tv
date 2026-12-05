@@ -3,9 +3,11 @@
 ## Etapa 1 — Concepto y nombre (EN CURSO)
 - [x] Presentar análisis de las 7 opciones de nombre → `marca/01-nombre-y-eslogan/analisis-nombres-v1.md`
 - [ ] Confirmar si ruidotv.com es del dueño (registrado 22/09/2026)
-- [ ] Verificar a mano usuarios libres en Instagram, TikTok, YouTube, X y Kick para los finalistas
-- [ ] Buscar los finalistas en el INPI (clases 38 y 41)
-- [ ] Elegir nombre definitivo y eslogan (requiere aprobación)
+- [ ] Verificar a mano usuarios libres en Instagram, TikTok, YouTube, X y Kick para RUIDO TV
+- [ ] Buscar "Ruido TV" en el INPI y evaluar registrar la marca (clases 38 y 41)
+- [x] Elegir nombre definitivo → **RUIDO TV** (aprobado 2026-12-05)
+- [ ] Elegir eslogan (requiere aprobación)
+- [ ] Registrar ruidotv.com.ar (y evaluar ruido.tv / ruidotv.ar)
 
 ## Etapa 2 — Identidad visual
 - [ ] Propuesta de logo principal, secundario e isotipo (requiere aprobación)

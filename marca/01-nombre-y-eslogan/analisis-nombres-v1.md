@@ -1,6 +1,6 @@
 # Etapa 1 — Análisis de los 7 nombres posibles (v1, propuesta para aprobar)
 
-Fecha: 2026-12-05 · Estado: **propuesta, no aprobada**
+Fecha: 2026-12-05 · Estado: **resuelto — el dueño eligió RUIDO TV (2026-12-05)**
 
 ## Qué se revisó y cómo
 - **Dominios:** consulta directa a los registros oficiales (RDAP de NIC Argentina, Verisign para .com y el registro de .tv) el 2026-12-05. Es un dato real del momento; puede cambiar si alguien los registra.

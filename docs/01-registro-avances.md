@@ -11,3 +11,4 @@
 - Se analizaron las 7 opciones de nombre: dominios (consulta real a los registros), marcas parecidas (búsqueda web) y fuerza de marca (criterio propio).
 - Documento: `marca/01-nombre-y-eslogan/analisis-nombres-v1.md`. Recomendación: Ruido TV, alternativa Otra Frecuencia. **Esperando aprobación.**
 - No se pudieron verificar desde acá los usuarios en redes ni el INPI.
+- **Nombre aprobado por el dueño: RUIDO TV.**
