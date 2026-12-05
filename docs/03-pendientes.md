@@ -25,5 +25,10 @@
 ## Redes actuales
 - [ ] Cuando se apruebe el nombre: decidir si se publican los teasers (borradores en vidIQ) y cambiar nombre, usuario, foto y bio en TikTok, Instagram y YouTube
 
+## Etapa 6 — OBS (adelantada por Sábado de Glorias)
+- [ ] Responder las preguntas del plan técnico (audio de LV7, cámara, velocidad de subida, versión de OBS): `streaming/obs/plan-tecnico-sabado-de-glorias-v1.md`
+- [ ] Instalar Multiple RTMP Outputs y hacer una transmisión de prueba privada
+- [ ] Armar las escenas y placas (después de aprobar los logos v1)
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

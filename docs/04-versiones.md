@@ -10,3 +10,5 @@
 | 2026-12-05 | Ficha de paleta y tipografías | v1 | `marca/03-paleta-y-tipografias/v1/` | En revisión |
 | 2026-12-05 | Avatar y banner de YouTube | v1 | `marca/05-redes-sociales/v1/` | En revisión |
 | 2026-12-05 | Zócalo de conductor para OBS | v1 | `marca/08-graficos-obs/v1/` | En revisión |
+| 2026-12-05 | Plan técnico OBS Sábado de Glorias | v1 | `streaming/obs/plan-tecnico-sabado-de-glorias-v1.md` | Esquema aprobado, sin probar |
+| 2026-12-05 | Checklist de cada sábado | v1 | `streaming/checklists/sabado-de-glorias.md` | Sin probar |
