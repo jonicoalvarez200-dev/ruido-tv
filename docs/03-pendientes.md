@@ -17,7 +17,9 @@
 - [~] Paleta y tipografías: v1 entregada, falta aprobación
 - [ ] Manual de identidad
 - [ ] Identidad de redes, animaciones de apertura/cierre, placas, gráficos OBS
-- [ ] Identidad del programa "Sábado de Glorias"
+- [ ] Identidad del programa "Sábado de Glorias" (música del recuerdo; propuesta pendiente)
+- [ ] Resolver derechos de la música para transmitir "Sábado de Glorias" en video (ver ficha del programa)
+- [ ] Confirmar con Carlos Moreno: simultáneo con LV7 o versión aparte, permiso de LV7, secciones, uso de nombre e imagen
 
 ## Redes actuales
 - [ ] Cuando se apruebe el nombre: decidir si se publican los teasers (borradores en vidIQ) y cambiar nombre, usuario, foto y bio en TikTok, Instagram y YouTube
