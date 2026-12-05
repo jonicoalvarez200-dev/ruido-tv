@@ -12,7 +12,7 @@ Fuente: mensaje del conductor al dueño del proyecto (WhatsApp, 01/12/2026). Dat
 
 ## Para definir con el conductor
 - ¿Se transmite igual que en la radio (en simultáneo con LV7) o es una versión aparte para RUIDO TV?
-- Si es en simultáneo: ¿LV7 autoriza que se retransmita en video?
+- [x] LV7 **autorizó** la retransmisión del programa (confirmado por el dueño, 2026-12-05). Conviene tenerlo por escrito (mail o WhatsApp guardado).
 - ¿Qué secciones tiene? (para armar zócalos y placas)
 - ¿Acepta que usemos su nombre e imagen en redes y en la web?
 

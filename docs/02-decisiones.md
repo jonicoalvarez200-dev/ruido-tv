@@ -11,3 +11,5 @@
 | 2026-12-05 | Identidad visual: **Ruta A "Evolución"** | Aprovecha los bocetos, arranque rápido en redes; se quita el estilo glitch para diferenciarse | Ruta aprobada por el dueño; piezas v1 en revisión |
 | 2026-12-05 | Tipografías Archivo Black + Inter, guardadas en `assets/fuentes/` | Gratis (SIL OFL), se pueden usar en web, OBS y redes | Aprobada con la Ruta A |
 | 2026-12-05 | Logos generados por código (SVG con el texto pasado a curvas) | Se ven igual en cualquier compu y se pueden regenerar si cambia un color | Propuesta técnica |
+| 2026-12-05 | LV7 autoriza retransmitir "Sábado de Glorias" | Confirmado por el dueño | Aprobada (falta tenerlo por escrito) |
+| 2026-12-05 | Música del programa: el dueño evalúa pasarla igual en Kick/Twitch (probó 2 días sin sanción) | Decisión del dueño; riesgo explicado | En discusión: propuesta de separar audio por plataforma |
