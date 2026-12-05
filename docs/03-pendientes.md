@@ -1,7 +1,10 @@
 # Pendientes
 
 ## Etapa 1 — Concepto y nombre (EN CURSO)
-- [ ] Presentar análisis de las 7 opciones de nombre (disponibilidad de usuarios en redes y dominio, fuerza de marca, riesgo de confusión con otras marcas)
+- [x] Presentar análisis de las 7 opciones de nombre → `marca/01-nombre-y-eslogan/analisis-nombres-v1.md`
+- [ ] Confirmar si ruidotv.com es del dueño (registrado 22/09/2026)
+- [ ] Verificar a mano usuarios libres en Instagram, TikTok, YouTube, X y Kick para los finalistas
+- [ ] Buscar los finalistas en el INPI (clases 38 y 41)
 - [ ] Elegir nombre definitivo y eslogan (requiere aprobación)
 
 ## Etapa 2 — Identidad visual
