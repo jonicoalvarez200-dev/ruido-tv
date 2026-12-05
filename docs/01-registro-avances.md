@@ -11,3 +11,7 @@
 - Por pedido del dueño se cancelaron **todas** las publicaciones programadas en TikTok e Instagram (remasters de Pixel Rescate del 5 al 10/12 y la serie GTA partes 1 y 2). Quedaron como borradores en vidIQ, sin fecha.
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
+
+## 2026-12-05 — Edición video inscripciones Bomberos Yerba Buena
+- Se editó el video subido a Drive (Pixel Rescate › Carpeta sin título) con subtítulos, placas, zooms y placa final. Borrador v1 entregado en el chat; no publicado. Detalle en `contenido/clips/2026-12-05-bomberos-yerba-buena/README.md`.
+- No se pudo ver el short de referencia (YouTube bloquea la descarga desde el servidor y vidIQ no tiene créditos). La edición sigue el estilo habitual de ese tipo de shorts.
