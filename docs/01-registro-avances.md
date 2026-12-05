@@ -12,3 +12,5 @@
 - Documento: `marca/01-nombre-y-eslogan/analisis-nombres-v1.md`. Recomendación: Ruido TV, alternativa Otra Frecuencia. **Esperando aprobación.**
 - No se pudieron verificar desde acá los usuarios en redes ni el INPI.
 - **Nombre aprobado por el dueño: RUIDO TV.**
+- Eslogan aprobado: "Hacemos ruido." · Dominio ruidotv.com confirmado como propio.
+- Se revisaron los bocetos previos y se presentó la propuesta de identidad (2 rutas): `marca/02-logos/propuesta-identidad-v1.md`. **Esperando elección.**
