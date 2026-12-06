@@ -23,6 +23,7 @@
 - [ ] Confirmar con Carlos Moreno: simultáneo con LV7 o versión aparte, permiso de LV7, secciones, uso de nombre e imagen
 
 ## Redes actuales
+- [ ] Facebook: elegir la presentación (`redes/plantillas/facebook-presentacion-v1.md`), confirmar ciudad, mail y WhatsApp de contacto
 - [ ] Facebook: aprobar y subir la portada del canal (`marca/05-redes-sociales/v1/facebook/portada-facebook-1640x924.png`)
 - [ ] Kick: subir avatar y banners de RUIDO TV (listos en `marca/05-redes-sociales/v1/kick/`) y cambiar identificador y biografía
 - [ ] Cuando se apruebe el nombre: decidir si se publican los teasers (borradores en vidIQ) y cambiar nombre, usuario, foto y bio en TikTok, Instagram y YouTube

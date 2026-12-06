@@ -18,3 +18,4 @@
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-06 | Portada de Facebook del canal | v1 | `marca/05-redes-sociales/v1/facebook/` | En revisión |
+| 2026-12-06 | Presentación de la página de Facebook | v1 | `redes/plantillas/facebook-presentacion-v1.md` | En revisión |
