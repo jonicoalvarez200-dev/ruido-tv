@@ -2,6 +2,7 @@
 
 Nombre: **RUIDO TV** (aprobado el 2026-12-05; ver `docs/02-decisiones.md`).
 Brief completo del dueño del proyecto: `docs/00-brief.md`. Leerlo antes de trabajar.
+**Estado actual y dónde está cada cosa (logos, marcos, OBS, redes): `docs/05-estado-actual.md`. Leerlo primero.**
 
 ## Reglas de trabajo (obligatorias)
 1. **Aprobación previa.** Antes de cualquier cambio importante, diseño definitivo o publicación en redes: presentar la propuesta, explicar las decisiones y esperar el "sí".
@@ -18,7 +19,7 @@ Brief completo del dueño del proyecto: `docs/00-brief.md`. Leerlo antes de trab
 1 Concepto y nombre · 2 Identidad visual · 3 UX · 4 Web · 5 Panel admin · 6 OBS y plataformas · 7 Automatización · 8 Comercial · 9 Pruebas y lanzamiento · 10 Expansión
 
 ## Mapa de carpetas
-- `docs/` brief, registro, decisiones, pendientes, versiones
+- `docs/` brief, registro, decisiones, pendientes, versiones, estado actual (`05-estado-actual.md`)
 - `marca/` identidad visual por etapas (nombre, logos, paleta, manual, redes, animaciones, placas, gráficos OBS, identidad por programa)
 - `apps/web` sitio público · `apps/admin` panel privado · `packages/ui` componentes compartidos · `supabase/` base de datos y migraciones
 - `streaming/` OBS (escenas, overlays HTML, perfiles), notas por plataforma, checklists de transmisión
