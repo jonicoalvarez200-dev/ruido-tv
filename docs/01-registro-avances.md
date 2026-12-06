@@ -48,3 +48,4 @@
 - Todo está en `contenido/clips/2026-12-06-charly-sabado-de-glorias/`.
 - v2: a pedido del dueño, se agregó al cierre y al texto para Instagram "También en streaming, en todas las redes como RUIDO TV". El video pasa a durar 49,2 s. Se entregó como borrador.
 - Portada del short (1080x1920), hecha con `portada.py`. Se entregó como borrador en el chat; la imagen no se sube al repo.
+- Título y descripción para YouTube (Short), agregados a `texto-redes.md`.
