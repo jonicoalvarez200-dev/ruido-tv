@@ -1,4 +1,4 @@
-# Short "¿Dónde está Charly?" — Sábado de Glorias · v1 (BORRADOR)
+# Short "¿Dónde está Charly?" — Sábado de Glorias · v2 (BORRADOR)
 
 - **Original:** Drive › Pixel Rescate › Carpeta sin título › `VID_20261205_180822340.mp4` (42,9 s; vertical, grabado con el celular girado).
 - **Qué es:** sketch en el patio de LV7. Alguien busca a "Charly" y despierta al gato; después aparece Charly Moreno, avisa que el programa ya terminó e invita al próximo sábado.
@@ -30,6 +30,11 @@
   - Las frecuencias son las que dice Charly en el clip del 05/12.
   - No lleva web: ruidotv.com todavía se está diseñando. Tampoco lleva usuarios de redes ni WhatsApp, porque no hay datos confirmados.
 - Sin música (no hay música con licencia en `assets/`).
+
+## Cambios en la v2 (pedido del dueño)
+- Se sumó al cierre "TAMBIÉN EN STREAMING / EN TODAS LAS REDES / COMO RUIDO TV".
+- El cierre pasa a durar 6,5 s y el video, 49,2 s. El bloque se subió un poco para que no quede debajo de los textos de la app.
+- El texto para Instagram suma la misma línea.
 
 ## Para confirmar con el dueño
 - A los 9,1 s Whisper entendió "mi otro cuatro, hermano". No tiene sentido, así que en pantalla solo dice "HERMANO".

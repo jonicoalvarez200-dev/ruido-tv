@@ -18,3 +18,4 @@
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-06 | Short "¿Dónde está Charly?" Sábado de Glorias | v1 (borrador) | `contenido/clips/2026-12-06-charly-sabado-de-glorias/` (video en el chat, no en el repo) | Esperando revisión |
+| 2026-12-06 | Short "¿Dónde está Charly?" Sábado de Glorias | v2 (borrador) | `contenido/clips/2026-12-06-charly-sabado-de-glorias/` | Cierre con "también en streaming"; esperando OK |

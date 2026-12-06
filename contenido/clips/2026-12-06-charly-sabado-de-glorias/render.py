@@ -168,7 +168,7 @@ def endcard_img():
 endcard = endcard_img()
 
 # ---------- logo y cierre ----------
-OUTRO = 5.5
+OUTRO = 6.5
 TOTAL = DUR + OUTRO
 LOGO = Image.open('assets/logo.png').convert('RGBA')
 LOGO = LOGO.crop(LOGO.getbbox())
@@ -198,16 +198,20 @@ def outro_layers():
         return im
     def add(im, y, dl):
         L.append((im, (W - im.width) // 2, y, dl)); return y + im.height
-    y = 380
+    y = 150
     y = add(LOGO_BIG, y, 0.0) + 26
-    y = add(line('HACEMOS RUIDO.', font(44, FONT_B), LIMA), y, 0.15) + 110
+    y = add(line('HACEMOS RUIDO.', font(44, FONT_B), LIMA), y, 0.15) + 70
     y = add(line('SÁBADO DE', font(118), BLANCO, 6), y, 0.3) + 18
     y = add(line('GLORIAS', font(118), BLANCO, 6), y, 0.38) + 30
     y = add(line('CON CHARLY MORENO', font(50, FONT_B), LIMA, 3), y, 0.5) + 80
     y = add(pill('TODOS LOS SÁBADOS', font(46, FONT_B), LIMA + (255,), NEGRO), y, 0.65) + 26
     y = add(line('DE 14 A 18 H', font(104), BLANCO, 6), y, 0.75) + 70
     y = add(pill('LV7 RADIO TUCUMÁN', font(46, FONT_B), LIMA + (255,), NEGRO), y, 0.9) + 26
-    y = add(line('102.7 FM · AM 930', font(80), BLANCO, 5), y, 1.0)
+    y = add(line('102.7 FM · AM 930', font(80), BLANCO, 5), y, 1.0) + 60
+    # v2: también se transmite en streaming por las redes de RUIDO TV
+    y = add(pill('TAMBIÉN EN STREAMING', font(46, FONT_B), BLANCO + (255,), NEGRO), y, 1.4) + 26
+    y = add(line('EN TODAS LAS REDES', font(68), BLANCO, 5), y, 1.5) + 18
+    y = add(line('COMO RUIDO TV', font(68), LIMA, 5), y, 1.6)
     print('fondo del cierre', y)
     assert y < 1800
     return L

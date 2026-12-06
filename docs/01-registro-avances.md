@@ -46,3 +46,4 @@
 - Texto para Instagram (borrador, 5 hashtags) en `texto-redes.md`.
 - Hay dos frases poco claras en el audio que quedaron sin subtitular, para confirmar (ver el README del clip).
 - Todo está en `contenido/clips/2026-12-06-charly-sabado-de-glorias/`.
+- v2: a pedido del dueño, se agregó al cierre y al texto para Instagram "También en streaming, en todas las redes como RUIDO TV". El video pasa a durar 49,2 s. Se entregó como borrador.
