@@ -36,5 +36,8 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## Contenido / clips
+- [ ] Revisar el short de Charly v1 (`contenido/clips/2026-12-06-charly-sabado-de-glorias/`): aprobar o pedir cambios, confirmar las dos frases poco claras y decidir si se sube a Drive y se publica
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

@@ -18,3 +18,5 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-06 | Shorts de RUIDO TV: mismo método que bomberos, pero con lima #D7FF1F (palabra activa, placas y barra) en lugar de amarillo y rojo | Mantener la identidad de marca en los videos propios | Propuesta (borrador v1 entregado) |
+| 2026-12-06 | El cierre del short no lleva web ni redes | La web está en diseño y no hay usuarios ni WhatsApp confirmados | Indicado por el dueño |

@@ -34,3 +34,15 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-06 — Short "¿Dónde está Charly?" (Sábado de Glorias) v1, BORRADOR
+- Se trajo a esta rama la guía `contenido/clips/COMO-EDITAR-SHORTS.md` y la carpeta del video de Bomberos Yerba Buena, que estaban en otra rama.
+- Se editó `VID_20261205_180822340.mp4` (Drive › Pixel Rescate › Carpeta sin título) con el mismo método que el video de bomberos y los colores de RUIDO TV:
+  - subtítulos con la palabra activa en lima;
+  - placas negras con franja lima;
+  - zooms sobre la cara;
+  - cierre con el logo y los datos del programa.
+- Resultado: 48,2 s, 1080x1920. Se entregó en el chat como borrador. No está subido a Drive ni publicado.
+- Texto para Instagram (borrador, 5 hashtags) en `texto-redes.md`.
+- Hay dos frases poco claras en el audio que quedaron sin subtitular, para confirmar (ver el README del clip).
+- Todo está en `contenido/clips/2026-12-06-charly-sabado-de-glorias/`.
