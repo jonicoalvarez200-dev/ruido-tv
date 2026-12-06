@@ -36,6 +36,12 @@
 - El cierre pasa a durar 6,5 s y el video, 49,2 s. El bloque se subió un poco para que no quede debajo de los textos de la app.
 - El texto para Instagram suma la misma línea.
 
+## Portada (v1, BORRADOR)
+- Imagen de 1080x1920 hecha con `portada.py`. Muestra a Charly sonriendo (cuadro de los 41,5 s), el gato en un círculo lima con "¿ÉL?" y el logo de RUIDO TV.
+- Textos: "¿DÓNDE ESTÁ CHARLY?", "SÁBADO DE GLORIAS" y "SÁBADOS 14 A 18 H · LV7".
+- Los textos están entre y=285 e y=1635, así también se ven en el recorte 4:5 de la grilla de Instagram.
+- La imagen no se guarda en el repo (tiene la cara de Charly y el repo es público); se entregó en el chat.
+
 ## Para confirmar con el dueño
 - A los 9,1 s Whisper entendió "mi otro cuatro, hermano". No tiene sentido, así que en pantalla solo dice "HERMANO".
 - A los 23,5 s entendió "por la cámara, allá". No es seguro y no se muestra.
