@@ -39,3 +39,4 @@
 - Portada de Facebook del canal (1640x924, sin nombrar programas) + guía de zona segura: `marca/05-redes-sociales/v1/facebook/`. Falta el "sí" del dueño antes de subirla.
 - Textos de presentación de la página de Facebook (3 opciones cortas + texto largo): `redes/plantillas/facebook-presentacion-v1.md`. En revisión.
 - Biografía de Instagram (@ruidotv_ok), 2 opciones: `redes/plantillas/instagram-biografia-v1.md`. En revisión.
+- Biografías de TikTok y Twitch: `redes/plantillas/tiktok-twitch-biografia-v1.md`. En revisión.

@@ -20,3 +20,4 @@
 | 2026-12-06 | Portada de Facebook del canal | v1 | `marca/05-redes-sociales/v1/facebook/` | En revisión |
 | 2026-12-06 | Presentación de la página de Facebook | v1 | `redes/plantillas/facebook-presentacion-v1.md` | En revisión |
 | 2026-12-06 | Biografía de Instagram | v1 | `redes/plantillas/instagram-biografia-v1.md` | En revisión |
+| 2026-12-06 | Biografías de TikTok y Twitch | v1 | `redes/plantillas/tiktok-twitch-biografia-v1.md` | En revisión |
