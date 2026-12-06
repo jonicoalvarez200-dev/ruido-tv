@@ -34,3 +34,6 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-06
+- Portada de Facebook del canal (1640x924, sin nombrar programas) + guía de zona segura: `marca/05-redes-sociales/v1/facebook/`. Falta el "sí" del dueño antes de subirla.

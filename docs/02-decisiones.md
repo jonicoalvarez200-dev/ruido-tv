@@ -18,3 +18,4 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-06 | Portada de Facebook solo con la marca del canal (sin "Sábado de Glorias") | Pedido del dueño: la portada es del canal, no de un programa; así no hay que cambiarla cuando se sumen programas | Aprobada la idea; diseño en revisión |

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- RUIDO TV · Portada de Facebook (v1), 1640x924. ?guia=1 muestra las zonas seguras. -->
+<html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:Archivo;src:url(../../../../assets/fuentes/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-ExtraBold.ttf);font-weight:800}
+body{margin:0;background:#0A0A0A;color:#fff;font-family:Inter;overflow:hidden}
+.pieza{position:relative;overflow:hidden;width:1640px;height:924px;background:#0A0A0A}
+.abs{position:absolute}
+.guia{display:none;border:4px dashed;box-sizing:border-box;font:800 22px Inter;padding:8px 14px}
+</style></head><body>
+<div class="pieza">
+  <!-- Onda de audio de fondo (la misma de las otras piezas) -->
+  <svg class="abs onda" width="1640" height="924" data-n="72" data-cy="462" data-h="560" data-op=".10"></svg>
+  <!-- Contenido centrado dentro de la zona segura (franja central de 1640x624) -->
+  <div class="abs" style="left:0;width:1640px;top:150px;height:624px;display:flex;flex-direction:column;align-items:center;justify-content:center">
+    <img src="../../../02-logos/v1/logo-principal-transparente-para-fondo-oscuro.svg" style="height:230px">
+    <div style="font:400 64px/1 Archivo;color:#D7FF1F;margin-top:30px">HACEMOS RUIDO.</div>
+    <div style="font:600 26px Inter;letter-spacing:.16em;margin-top:22px">CANAL DE STREAMING · PRODUCTORA AUDIOVISUAL</div>
+    <div style="font:600 22px Inter;letter-spacing:.16em;margin-top:12px;color:#9A9A9A">TUCUMÁN · ARGENTINA</div>
+  </div>
+  <!-- Guías (solo con ?guia=1) -->
+  <div class="abs guia" style="left:0;top:150px;width:1640px;height:624px;border-color:#D7FF1F;color:#D7FF1F">Se ve en compu (franja central)</div>
+  <div class="abs guia" style="left:0;top:0;width:1640px;height:924px;border-color:#FF3B8B;color:#FF3B8B;text-align:right">Se ve en celular (16:9 completo, puede recortar un poco los costados)</div>
+  <div class="abs guia" style="left:60px;top:640px;width:300px;height:284px;border-color:#fff;color:#fff;border-radius:50%;padding-top:110px;text-align:center">Puede tapar la<br>foto de perfil</div>
+</div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+document.querySelectorAll('svg.onda').forEach(s=>{const W=+s.getAttribute('width'),N=+s.dataset.n,cy=+s.dataset.cy,H=+s.dataset.h,p=W/N,bw=p*.5;
+ for(let i=0;i<N;i++){const h=H*(.15+.85*Math.abs(Math.sin(i*.7)*Math.sin(i*.23+1)));const r=document.createElementNS(NS,'rect');
+ Object.entries({x:i*p+(p-bw)/2,y:cy-h/2,width:bw,height:h,rx:bw/2,fill:'#D7FF1F',opacity:s.dataset.op}).forEach(([k,v])=>r.setAttribute(k,v));s.appendChild(r);}});
+if(new URLSearchParams(location.search).get('guia'))document.querySelectorAll('.guia').forEach(g=>g.style.display='block');
+</script></body></html>
