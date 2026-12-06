@@ -40,3 +40,4 @@
 - Textos de presentación de la página de Facebook (3 opciones cortas + texto largo): `redes/plantillas/facebook-presentacion-v1.md`. En revisión.
 - Biografía de Instagram (@ruidotv_ok), 2 opciones: `redes/plantillas/instagram-biografia-v1.md`. En revisión.
 - Biografías de TikTok y Twitch: `redes/plantillas/tiktok-twitch-biografia-v1.md`. En revisión.
+- Portada de YouTube v2 (2560x1440, logo y textos más grandes dentro de la zona segura 1546x423, sin programas) + guía de compu/tablet/TV: `marca/05-redes-sociales/v2/youtube/`. La v1 se conserva.

@@ -36,6 +36,7 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - Se reutilizan las cuentas de Pixel Rescate (Kick: Nico_Pompier). Todavía no se renombraron.
 - Piezas de Kick (avatar 1080x1080, banner en línea 1200x134, banner fuera de línea 1200x675): `marca/05-redes-sociales/v1/kick/`.
 - Avatar y banner de YouTube: `marca/05-redes-sociales/v1/`.
+- Portada de YouTube v2 (más grande, en revisión): `marca/05-redes-sociales/v2/youtube/`.
 - Portada de Facebook del canal (1640x924, sin programas; en revisión): `marca/05-redes-sociales/v1/facebook/`.
 - Textos de KickBot (3 mensajes programados + 5 comandos): `redes/plantillas/kickbot-v1.md`.
 - Publicaciones programadas pausadas (ver registro del 2026-12-05).

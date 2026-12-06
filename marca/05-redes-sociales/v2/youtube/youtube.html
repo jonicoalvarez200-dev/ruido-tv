@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- RUIDO TV · Portada de YouTube (v2), 2560x1440. Zona segura oficial: 1546x423 al centro. ?guia=1 muestra las zonas. -->
+<html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:Archivo;src:url(../../../../assets/fuentes/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Inter;src:url(../../../../assets/fuentes/Inter-ExtraBold.ttf);font-weight:800}
+body{margin:0;background:#0A0A0A;color:#fff;font-family:Inter;overflow:hidden}
+.pieza{position:relative;overflow:hidden;width:2560px;height:1440px;background:#0A0A0A}
+.abs{position:absolute}
+.guia{display:none;border:5px dashed;box-sizing:border-box;font:800 30px Inter;padding:10px 18px}
+</style></head><body>
+<div class="pieza">
+  <svg class="abs onda" width="2560" height="1440" data-n="96" data-cy="720" data-h="1000" data-op=".09"></svg>
+  <svg class="abs onda" width="2560" height="1440" data-n="96" data-cy="720" data-h="380" data-op=".16" data-desf="2"></svg>
+  <!-- Zona segura: x 507-2053, y 508-931 -->
+  <div class="abs" style="left:507px;top:508px;width:1546px;height:423px;display:flex;align-items:center;justify-content:center;gap:60px">
+    <img src="../../../02-logos/v1/logo-principal-transparente-para-fondo-oscuro.svg" style="height:260px">
+    <div>
+      <div style="font:400 80px/1 Archivo;color:#D7FF1F">HACEMOS<br>RUIDO.</div>
+      <div style="font:600 32px Inter;letter-spacing:.14em;margin-top:26px"><span style="color:#FF3B8B">●</span> STREAMING EN VIVO</div>
+      <div style="font:600 28px Inter;letter-spacing:.14em;margin-top:10px;color:#9A9A9A">TUCUMÁN · ARGENTINA</div>
+    </div>
+  </div>
+  <div class="abs guia" style="left:0;top:0;width:2560px;height:1440px;border-color:#FF3B8B;color:#FF3B8B">TV (imagen completa 2560x1440)</div>
+  <div class="abs guia" style="left:0;top:508px;width:2560px;height:423px;border-color:#fff;color:#fff">Compu (2560x423)</div>
+  <div class="abs guia" style="left:352px;top:508px;width:1855px;height:423px;border-color:#9A9A9A;color:#9A9A9A;text-align:right">Tablet (1855x423)</div>
+  <div class="abs guia" style="left:507px;top:508px;width:1546px;height:423px;border-color:#D7FF1F;color:#D7FF1F;padding-top:380px">Zona segura: se ve en TODOS (1546x423)</div>
+</div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+document.querySelectorAll('svg.onda').forEach(s=>{const W=+s.getAttribute('width'),N=+s.dataset.n,cy=+s.dataset.cy,H=+s.dataset.h,d=+(s.dataset.desf||0),p=W/N,bw=p*.5;
+ for(let i=0;i<N;i++){const h=H*(.15+.85*Math.abs(Math.sin(i*.7+d)*Math.sin(i*.23+1+d)));const r=document.createElementNS(NS,'rect');
+ Object.entries({x:i*p+(p-bw)/2,y:cy-h/2,width:bw,height:h,rx:bw/2,fill:'#D7FF1F',opacity:s.dataset.op}).forEach(([k,v])=>r.setAttribute(k,v));s.appendChild(r);}});
+if(new URLSearchParams(location.search).get('guia'))document.querySelectorAll('.guia').forEach(g=>g.style.display='block');
+</script></body></html>
