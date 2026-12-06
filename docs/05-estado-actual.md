@@ -33,7 +33,10 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - Diseño TikTok: radio arriba, cámara al medio, espacio libre abajo para los comentarios.
 
 ## Redes
-- Se reutilizan las cuentas de Pixel Rescate (Kick: Nico_Pompier). Todavía no se renombraron.
+- **Activas como RUIDO TV (2026-12-06):** Instagram, Facebook, TikTok, WhatsApp Business ("Cuenta de empresa") y Twitch. Primer reel publicado: "¿Dónde está Charly?" (Sábado de Glorias), en IG, FB y TikTok.
+- **Faltan:** X (crear), Threads (crear desde Instagram) y YouTube (se va a reutilizar el canal de Pixel Rescate más adelante).
+- Kick: cuenta de Pixel Rescate (Nico_Pompier), pendiente de renombrar.
+- Estrategia de contenido semanal **propuesta, esperando el sí del dueño** (clips del programa + "La semana en Tucumán" + "Finde en Tucumán" + "RUIDO Alerta" de emergencias + martes de prevención). Ver `docs/01-registro-avances.md` del 2026-12-06.
 - Piezas de Kick (avatar 1080x1080, banner en línea 1200x134, banner fuera de línea 1200x675): `marca/05-redes-sociales/v1/kick/`.
 - Avatar y banner de YouTube: `marca/05-redes-sociales/v1/`.
 - Textos de KickBot (3 mensajes programados + 5 comandos): `redes/plantillas/kickbot-v1.md`.

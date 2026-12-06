@@ -34,3 +34,12 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-06 — Estrategia de contenido y redes activas
+- Se propuso una estrategia semanal para redes (**esperando aprobación**):
+  - Base: 3 a 5 clips verticales de cada Sábado de Glorias (sin música con derechos en YouTube, Facebook e Instagram).
+  - Formatos propios fijos: "La semana en Tucumán" (viernes), "Finde en Tucumán" (agenda + clima del SMN, auspiciable), fútbol tucumano cuando haya quien lo cubra.
+  - **"RUIDO Alerta"**: el dueño es bombero en Yerba Buena y tiene las primicias de emergencias. Se propone publicar alertas confirmadas (color magenta), un canal de WhatsApp y un **martes de prevención** con consejos de bombero.
+  - Reglas para RUIDO Alerta: permiso del cuartel (ideal por escrito), no filmar mientras trabaja, nada de caras/nombres/patentes de víctimas ni menores, nada antes de avisar a la familia, solo información confirmada, sin publicidad en alertas de tragedias.
+  - No arrancar con noticias diarias tipo diario digital hasta tener un periodista en el equipo.
+- El dueño mostró las redes ya activas como RUIDO TV: Instagram, Facebook, TikTok, WhatsApp Business y Twitch. Primer reel: "¿Dónde está Charly?".

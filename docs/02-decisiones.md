@@ -18,3 +18,5 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-06 | Redes activas como RUIDO TV: IG, FB, TikTok, WhatsApp Business, Twitch. Threads va a repetir casi lo mismo que IG. YouTube = canal de Pixel Rescate renombrado más adelante | Decisión del dueño | Aprobada |
+| 2026-12-06 | Estrategia semanal de contenido con "RUIDO Alerta" (emergencias) y martes de prevención | Aprovecha que el dueño es bombero en Yerba Buena; diferencia a RUIDO TV de otros medios | **Propuesta, esperando aprobación** y permiso del cuartel |

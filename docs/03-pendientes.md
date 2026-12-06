@@ -26,6 +26,17 @@
 - [ ] Kick: subir avatar y banners de RUIDO TV (listos en `marca/05-redes-sociales/v1/kick/`) y cambiar identificador y biografía
 - [ ] Cuando se apruebe el nombre: decidir si se publican los teasers (borradores en vidIQ) y cambiar nombre, usuario, foto y bio en TikTok, Instagram y YouTube
 
+## Redes RUIDO TV (2026-12-06)
+- [x] Instagram, Facebook, TikTok, WhatsApp Business y Twitch activos como RUIDO TV
+- [ ] Crear X (mismo usuario que en Instagram si está libre)
+- [ ] Crear Threads desde la cuenta de Instagram
+- [ ] Renombrar el canal de YouTube de Pixel Rescate (antes: sacar de la programación los remasters EP08–EP14)
+- [ ] WhatsApp Business: cambiar categoría "Programa de TV" por una de medio/canal y sacar "Abierto las 24 horas"
+- [ ] Aprobar (o ajustar) la estrategia de contenido semanal
+- [ ] RUIDO Alerta: hablar con el cuartel de Bomberos de Yerba Buena y conseguir el permiso
+- [ ] Crear el canal de WhatsApp "RUIDO Alerta" (después del permiso)
+- [ ] Definir si el dueño sale a cámara en el martes de prevención
+
 ## Etapa 6 — OBS (adelantada por Sábado de Glorias)
 - [ ] Responder las preguntas del plan técnico (audio de LV7, cámara, velocidad de subida, versión de OBS): `streaming/obs/plan-tecnico-sabado-de-glorias-v1.md`
 - [ ] Instalar Multiple RTMP Outputs y hacer una transmisión de prueba privada
