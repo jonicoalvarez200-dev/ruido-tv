@@ -34,3 +34,6 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-07
+- Primera publicación de efemérides: carrusel de 5 placas para el Día Internacional de la Aviación Civil y el Día del Distribuidor Mayorista (`redes/efemerides/2026-12-07/`). Portada con título en diagonal, una placa de saludo y una de historia por cada fecha. Texto del posteo y fuentes en `texto-publicacion.md`. Pendiente de aprobación; no se publicó.

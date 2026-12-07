@@ -38,3 +38,8 @@
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
+
+## Efemérides (2026-12-07)
+- [ ] Aprobación del carrusel del 7/12 y publicación.
+- [ ] Armar un calendario de efemérides del mes (`redes/calendario/`) para preparar las placas con anticipación.
+- [ ] Convertir el carrusel en plantilla reutilizable (cambiar fechas, colores e ilustraciones sin tocar el diseño).

@@ -18,3 +18,9 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+
+## 2026-12-07 · Efemérides diarias (propuesta del dueño)
+- Se publica todos los días un saludo por las efemérides del día, con un poco de historia.
+- Formato: carrusel 1080x1350. Placa 1 portada ("Hoy saludamos en su día", banda lima en diagonal, una fecha de cada lado); después, por cada fecha, una placa de saludo y una de historia (con 2 fechas = 5 placas).
+- Cada fecha tiene un color propio para distinguirla; el lima sigue siendo el de la marca. Ilustraciones propias en vector, sin fotos de terceros.
+- Datos históricos con fuente anotada; si la fuente es débil, se redacta con cuidado.
