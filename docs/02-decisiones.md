@@ -18,3 +18,5 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-07 | Las síntesis informativas solo llevan datos confirmados en al menos dos medios; si no coinciden, se muestra el rango o se marca "a confirmar" | Pedido del dueño; regla "nada falso" | Aprobada por el dueño |
+| 2026-12-07 | Placas informativas sin fotos de terceros ni escudos de clubes | Evitar problemas de derechos de imagen y marcas | Propuesta |

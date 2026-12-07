@@ -34,3 +34,9 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-07 — Carrusel "Arrancó la semana" (borrador)
+- Carrusel de 14 placas para Instagram (1080x1350) con el resumen del lunes 7: clima, cuenta regresiva, River, Boca, la final, Jaldo y la Corte, Presupuesto 2027, policiales, feriado, horarios útiles, agenda navideña, shows y cierre. `redes/publicaciones/2026-12-07-arranque-de-semana/`.
+- A pedido del dueño, cada dato se cruzó en al menos dos medios. Lo que tenía una sola fuente se sacó. Fuentes por placa en el `LEEME.md` de la carpeta.
+- El sitio del SMN no se pudo leer de forma automática y la EEAOC no tenía pronóstico publicado: el clima se armó con cinco fuentes, mostrando rangos.
+- No se publicó: espera aprobación.
