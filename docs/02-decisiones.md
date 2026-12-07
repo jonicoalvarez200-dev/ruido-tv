@@ -18,3 +18,6 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-07 | Resúmenes de noticias: las fuentes no van en las placas; se registran en un documento interno por cada resumen | Pedido del dueño; permite responder si alguien pregunta | Aprobada por el dueño |
+| 2026-12-07 | Se usan fotos de otros medios en los resúmenes | Pedido del dueño; riesgo de reclamo o bajada asumido por el dueño | Aprobada por el dueño |
+| 2026-12-07 | Estilo de resúmenes: "foto cortada por el ruido" (onda de sonido + línea lima, magenta solo en policiales) | Firma visual propia y reconocible | Propuesta (v1) |

@@ -36,5 +36,10 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## Redes — resúmenes de noticias
+- [ ] Aprobar el carrusel "El finde en Tucumán" v1 (5–6/12) y confirmar la fecha de Eruca Sativa antes de publicar
+- [ ] Definir día y hora fijos del resumen semanal
+- [ ] Guardar en Google Drive las placas y fotos de cada resumen
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
