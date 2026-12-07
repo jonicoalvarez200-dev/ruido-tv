@@ -91,10 +91,9 @@ dias = [
     ("SÁB 5", "19°", "27°", "Nublado y agradable", 27, False),
     ("DOM 6", "20°", "32°", "Sol fuerte: el día más caluroso", 32, False),
     ("LUN 7", "22°", "34°", "Calor y tormentas aisladas a la tarde", 34, True),
-    ("MAR 8", "16–18°", "25–27°", "Refresca, con lluvias", 26, True),
-    ("MIÉ 9", "18–21°", "25–31°", "Inestable", 28, True),
-    ("JUE 10", "19–21°", "27–28°", "Lluvias por momentos", 28, True),
-    ("VIE 11", "19°", "28°", "Lluvias por momentos", 28, True),
+    ("MAR 8", "18°", "27°", "Refresca, con lluvias", 27, True),
+    ("MIÉ 9", "18°", "31°", "Vuelve el calor", 31, False),
+    ("JUE 10", "21°", "27°", "Lluvias por momentos", 27, True),
 ]
 filas = ""
 for d, mn, mx, txt, v, lluvia in dias:
@@ -105,11 +104,10 @@ for d, mn, mx, txt, v, lluvia in dias:
         f'<strong>{mx}</strong><small>{mn}</small><p>{gota}{txt}</p></div>'
     )
 S.append(
-    f'<section class="slide">{bloque_foto(11, [("clima-c3.jpg","50% 60%")], alto=330)}{barra(2)}'
-    f'<div class="cuerpo" style="top:440px"><div class="tag">CLIMA</div>'
+    f'<section class="slide">{bloque_foto(11, [("clima-c3.jpg","50% 60%")], alto=430)}{barra(2)}'
+    f'<div class="cuerpo" style="top:540px"><div class="tag">CLIMA</div>'
     f'<h1>DEL HORNO <em>A LA TORMENTA</em></h1><div class="clima">{filas}</div>'
-    f'<p class="nota">Máxima en grande, mínima en chico. Donde hay rango, los pronósticos no coinciden: '
-    f'mirá el SMN antes de salir.</p></div>{pie()}</section>'
+    f'</div>{pie()}</section>'
 )
 
 # 03 POLÍTICA
@@ -173,7 +171,7 @@ filas = "".join(f'<div class="ev"><div class="cuando"><b>{d}</b><small>{h}</smal
 S.append(
     f'<section class="slide">{bloque_foto(91, [("castelli.jpg","50% 40%"),("navidad.jpg","45% 40%"),("cascanueces.jpg","30% 50%"),("geminidas.png","50% 50%")], alto=300)}{barra(10)}'
     f'<div class="cuerpo" style="top:410px"><div class="tag">AGENDA</div><h1>LO QUE <em>SE VIENE</em></h1>'
-    f'<div class="agenda">{filas}</div><p class="nota">Horarios informados por los organizadores: confirmá antes de ir.</p></div>{pie()}</section>'
+    f'<div class="agenda">{filas}</div></div>{pie()}</section>'
 )
 
 # 10 CIERRE
@@ -221,12 +219,12 @@ li em{{font-weight:800}}
 .pie{{position:absolute;left:56px;right:56px;bottom:34px;display:flex;justify-content:space-between;font-weight:800;font-size:22px;letter-spacing:.04em;color:#9A9A9A;z-index:3}}
 .pie span:first-child{{color:#fff;font-family:Archivo;font-weight:400}}
 .clima{{display:flex;flex-direction:column;gap:10px}}
-.dia{{display:grid;grid-template-columns:140px 200px 150px 110px 1fr;align-items:center;gap:14px;border-bottom:1px solid #2A2A2A;padding-bottom:10px}}
-.dia b{{font-family:Archivo;font-weight:400;font-size:28px}}
+.dia{{display:grid;grid-template-columns:150px 1fr 110px 70px 330px;align-items:center;gap:16px;border-bottom:1px solid #2A2A2A;padding:8px 0 14px}}
+.dia b{{font-family:Archivo;font-weight:400;font-size:32px}}
 .tbar{{height:16px;background:#2A2A2A}} .tbar span{{display:block;height:100%;background:linear-gradient(90deg,#D7FF1F,#FF3B8B)}}
-.dia strong{{font-family:Archivo;font-weight:400;font-size:32px;color:#D7FF1F;white-space:nowrap}}
-.dia small{{white-space:nowrap;font-size:22px;color:#9A9A9A;font-weight:600}}
-.dia p{{font-size:21px;line-height:1.2;color:#E8E8E8;display:flex;align-items:center;gap:8px}}
+.dia strong{{font-family:Archivo;font-weight:400;font-size:42px;color:#D7FF1F;white-space:nowrap}}
+.dia small{{white-space:nowrap;font-size:26px;color:#9A9A9A;font-weight:600}}
+.dia p{{font-size:23px;line-height:1.2;color:#E8E8E8;display:flex;align-items:center;gap:8px}}
 .gota{{display:inline-block;flex:none;width:14px;height:14px;background:#7FD3FF;border-radius:0 50% 50% 50%;transform:rotate(45deg)}}
 .agenda{{display:flex;flex-direction:column;gap:12px}}
 .ev{{display:grid;grid-template-columns:290px 1fr;gap:20px;align-items:start;border-left:6px solid #D7FF1F;padding:6px 0 6px 18px;background:linear-gradient(90deg,#161616,transparent)}}

@@ -21,13 +21,14 @@ Las placas y las fotos **no se suben al repositorio** (es público y tienen foto
 
 ## Verificación por placa (dato → fuente)
 
-### 02 Clima
-- Sáb 5: 19°/27°, nublado → Quediario (05/12), Cadena 3.
-- Dom 6: máx 32–33°, el día más caluroso → Contexto (SMN), Quediario, LV12 (32°/24° en su widget).
-- Lun 7: 22°/34°, tormentas aisladas a la tarde (10–40 %) → LV12 citando al SMN. Cadena 3 da 21°/31°.
-- Mar 8 a vie 11: rangos porque los medios no coinciden → Cadena 3 (mar 16°/25°, mié 21°/25°, jue 19°/28°, vie 19°/28°, con lluvias) y LV12 (mar 18°/27°, mié 18°/31°, jue 21°/27°).
+### 02 Clima (un solo valor por día, sin rangos)
+- Sáb 5: 19°/27°, nublado → Quediario (05/12).
+- Dom 6: 20°/32° → SMN, citado por Examedia y Contexto.
+- Lun 7: 22°/34°, tormentas aisladas a la tarde → SMN, citado por LV12.
+- Mar 8: 18°/27° · Mié 9: 18°/31° · Jue 10: 21°/27° → tabla de pronóstico de LV12 (07/12). Lluvias martes y jueves: Cadena 3 y Detonados.
+- Se sacó el viernes 11 por no tener un dato propio.
+- El sitio del SMN no se pudo consultar en forma automática: conviene mirar smn.gob.ar el día que se publica y corregir si cambió.
 - https://www.lv12.com.ar/diciembre/todo-lo-que-tenes-que-saber-antes-salir-casa-n207694
-- https://www.cadena3.com/noticia/clima/clima-en-tucuman-como-estara-el-tiempo-este-lunes-7-de-diciembre_619916
 - https://quediario.com.ar/2026/12/05/fin-de-semana-largo-en-tucuman-cuando-llegan-las-tormentas-y-que-temperatura-se-espera
 - https://www.contextotucuman.com/nota/430336/como-estara-el-tiempo-en-tucuman-durante-el-fin-de-semana-largo.html
 
