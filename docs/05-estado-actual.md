@@ -3,7 +3,7 @@
 Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle está en `01-registro-avances.md`, `02-decisiones.md`, `03-pendientes.md` y `04-versiones.md`.
 
 ## Marca (aprobado)
-- **Nombre:** RUIDO TV · **Eslogan:** "Hacemos ruido." · **Dominio:** ruidotv.com (es del dueño).
+- **Nombre:** RUIDO TV · **Eslogan:** "Hacemos ruido." · **Dominio:** ruidotv.com (es del dueño), **pero todavía no hay página web: no ponerlo en ninguna pieza** hasta que el sitio exista.
 - **Identidad visual:** Ruta A "Evolución", versión v1. Se está usando en redes y en el vivo; antes de imprimir, confirmar con el dueño.
   - Logos: `marca/02-logos/v1/` (ver `LEEME.md`). Los más usados:
     - `logo-principal-transparente-para-fondo-oscuro.png` (sin fondo, letras blancas)

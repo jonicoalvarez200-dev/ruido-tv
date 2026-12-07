@@ -162,7 +162,7 @@ S.append(placa(5, "📦 ¿POR QUÉ HOY?", "UNA FECHA QUE NACIÓ EN *1954*", hito
     ("1954", "El *7 de diciembre*, en Buenos Aires, se fundó la *Federación Argentina del Comercio Mayorista* de Comestibles, Bebidas y Afines."),
     ("HOY", "Cada 7 de diciembre se saluda a quienes trabajan en la *distribución mayorista*: el puente entre las fábricas y los comercios."),
 ]) + '<div class="cierre">¡FELIZ DÍA A TODOS!</div>',
-    [("almacen.jpg", "50% 55%")], alto=520, seed=59, pie_txt="ruidotv.com"))
+    [("almacen.jpg", "50% 55%")], alto=520, seed=59, pie_txt="Seguinos para más 🔊"))
 
 CSS = f"""
 @font-face{{font-family:Archivo;src:url('{(FUENTES/'ArchivoBlack-Regular.ttf').as_uri()}')}}

@@ -44,3 +44,4 @@
 - [ ] Armar un calendario de efemérides del mes (`redes/calendario/`) para preparar las placas con anticipación.
 - [ ] Convertir el carrusel en plantilla reutilizable (cambiar fechas, textos y fotos sin tocar el diseño).
 - [ ] Conseguir fotos propias de Tucumán (aeropuerto, comercios, distribuidoras) para tener banco de imágenes locales.
+- [ ] El carrusel del finde (rama del resumen, placa 11) dice "ruidotv.com" en el pie: corregirlo si se vuelve a publicar.
