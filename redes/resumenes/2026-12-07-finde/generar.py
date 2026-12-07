@@ -9,7 +9,7 @@ OUT = Path(sys.argv[2])
 RAIZ = Path(__file__).resolve().parents[3]
 FUENTES = RAIZ / "assets" / "fuentes"
 LOGO = RAIZ / "marca" / "02-logos" / "v1" / "logo-principal-transparente-para-fondo-oscuro.svg"
-TOTAL = 10
+TOTAL = 11
 W, H = 1080, 1350
 
 
@@ -81,7 +81,7 @@ S = []
 S.append(
     f'<section class="slide portada">{bloque_foto(3, [("constanza.jpg","22% 30%"),("jaldo.webp","48% 30%"),("velardez.jpg","62% 25%"),("cascanueces.jpg","50% 50%")], alto=760)}'
     f'{barra(1)}<div class="cuerpo" style="top:880px"><div class="tag">RESUMEN · TUCUMÁN</div>'
-    f'<h1 class="gigante">EL FINDE<br><em>EN 10 PLACAS</em></h1>'
+    f'<h1 class="gigante">EL FINDE<br><em>EN 11 PLACAS</em></h1>'
     f'<p class="bajada">Lo que pasó el sábado 5 y el domingo 6, el clima de la semana y lo que se viene.</p></div>'
     f'{pie("Deslizá →")}</section>'
 )
@@ -153,6 +153,13 @@ S.append(nota(8, "TU BOLSILLO", "LA MESA NAVIDEÑA, <em>21% MÁS CARA</em>", [
     "*Feriado:* el lunes es no laborable (en privados decide el empleador) y el martes 8 es feriado. El martes no hay recolección: sacá la basura el miércoles.",
 ], [("canasta.jpg", "50% 55%")], alto=600))
 
+# 09 OTRAS NOTICIAS
+S.append(nota(9, "OTRAS NOTICIAS", "OTRAS QUE <em>HICIERON RUIDO</em>", [
+    "*¿Vuelve el clásico?* Atlético y San Martín podrían enfrentarse en enero, después de ocho años. La necesidad de recaudar aparece como uno de los motivos.",
+    "*Drones en la UNT:* la universidad sumó 4 drones con cámaras térmicas y visión nocturna para patrullar sus predios, y un centro de monitoreo con 22 cámaras.",
+    "*Ruta 9:* Nación y Santiago firmaron la autovía de 14,7 km entre Termas y el límite con Tucumán. De este lado ya se trabaja en el Acceso Sur (2,85 km, más de $40.000 millones).",
+], [("clasico.jpg", "8% 50%"), ("drones.jpg", "40% 50%"), ("ruta9.jpg", "45% 40%")], alto=540))
+
 # 09 AGENDA
 agenda = [
     ("LUN 7", "21 h", "<b>“Castelli, el rayo”</b> · Teatro Alberdi (Jujuy 92) · $15.000 a $40.000"),
@@ -164,14 +171,14 @@ agenda = [
 ]
 filas = "".join(f'<div class="ev"><div class="cuando"><b>{d}</b><small>{h}</small></div><p>{t}</p></div>' for d, h, t in agenda)
 S.append(
-    f'<section class="slide">{bloque_foto(91, [("castelli.jpg","50% 40%"),("navidad.jpg","45% 40%"),("cascanueces.jpg","30% 50%"),("geminidas.png","50% 50%")], alto=300)}{barra(9)}'
+    f'<section class="slide">{bloque_foto(91, [("castelli.jpg","50% 40%"),("navidad.jpg","45% 40%"),("cascanueces.jpg","30% 50%"),("geminidas.png","50% 50%")], alto=300)}{barra(10)}'
     f'<div class="cuerpo" style="top:410px"><div class="tag">AGENDA</div><h1>LO QUE <em>SE VIENE</em></h1>'
     f'<div class="agenda">{filas}</div><p class="nota">Horarios informados por los organizadores: confirmá antes de ir.</p></div>{pie()}</section>'
 )
 
 # 10 CIERRE
 S.append(
-    f'<section class="slide cierre">{barra(10)}<div class="cuerpo" style="top:150px">'
+    f'<section class="slide cierre">{barra(11)}<div class="cuerpo" style="top:150px">'
     f'<div class="tag">RUIDO TV</div><h1 class="gigante">ESTO FUE<br>EL FINDE.<br><em>HACEMOS<br>RUIDO.</em></h1>'
     f'<p class="bajada">¿Qué pasó en tu barrio? Contanos en los comentarios.<br>Guardalo y compartilo.</p></div>'
     f'{bloque_foto(5, [("constanza.jpg","20% 25%"),("jaldo.webp","55% 30%"),("operativo.png","60% 30%"),("velardez.jpg","55% 20%"),("cascanueces.jpg","50% 50%")], alto=260, top=930)}{pie("ruidotv.com")}</section>'

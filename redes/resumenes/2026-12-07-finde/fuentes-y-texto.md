@@ -1,7 +1,7 @@
 # Resumen "El finde en Tucumán" (sáb 5 y dom 6 de diciembre de 2026) — v1
 
 **Estado:** borrador para aprobar. No publicado.
-**Formato:** carrusel de 10 placas, 1080x1350 (Instagram / Facebook / TikTok foto).
+**Formato:** carrusel de 11 placas, 1080x1350 (Instagram / Facebook / TikTok foto).
 **Estilo:** "la foto cortada por el ruido": cada foto termina en una onda de sonido con línea lima; tipografía Archivo Black, etiquetas por sección (lima; magenta solo para policiales y alertas), textura de TV.
 **Fuentes:** NO aparecen en las placas (pedido del dueño). Quedan registradas acá, para uso interno y para responder si alguien pregunta.
 
@@ -12,7 +12,7 @@ Las placas y las fotos **no se suben al repositorio** (es público y tienen foto
 
 ## Texto para la publicación (propuesta)
 
-> EL FINDE EN TUCUMÁN, EN 10 PLACAS 📡
+> EL FINDE EN TUCUMÁN, EN 11 PLACAS 📡
 > La Corte se mete en la reelección de Jaldo, el femicidio de Constanza en Burruyacu, un muerto en La Bombilla, oro tucumano en Paraguay, la mesa navideña más cara y todo lo que se viene esta semana.
 > Deslizá ➡️ y contanos qué pasó en tu barrio.
 > #Tucumán #RuidoTV #HacemosRuido #NiUnaMenos
@@ -76,7 +76,12 @@ Las placas y las fotos **no se suben al repositorio** (es público y tienen foto
   - https://www.enteratenoticias.com.ar/actualidad/fin-de-semana-largo-como-funcionaran-colectivos-residuos-hospitales-y-museos-lunes-7-martes-8/
   - https://quediario.com.ar/2026/12/05/fin-de-semana-largo-en-tucuman-cuando-llegan-las-tormentas-y-que-temperatura-se-espera
 
-### 09 Agenda
+### 09 Otras noticias
+- Clásico Atlético – San Martín podría volver en enero tras ocho años; la recaudación aparece como motivo → https://www.lagaceta.com.ar/nota/1165832/opinion/clasico-tucumano-vuelve-hinchas-o-boleterias.html (nota de opinión: se presenta como posibilidad, no como confirmado)
+- UNT: 4 drones DJI Matrice 4T con cámaras térmicas y visión nocturna, centro de monitoreo con 22 cámaras, 10 pilotos → https://www.lagaceta.com.ar/nota/1165906/sociedad/drones-ia-patrullaran-predios-edificios-unt.html
+- Ruta 9: autovía de 14,68 km Termas–límite con Tucumán (Nación y Santiago, 50 y 50); Acceso Sur del lado tucumano desde el 1/12, 2,85 km, más de $40.000 millones → https://www.lagaceta.com.ar/nota/1165706/politica/ruta-9-reactivaran-trabajos-autovia-entre-termas-rio-hondo-limite-tucuman.html
+
+### 10 Agenda
 - "Castelli, el rayo": lun 7, 21 h, Teatro Alberdi, $15.000 a $40.000 → https://www.lagaceta.com.ar/nota/1165908/espectaculos/castelli-rayo-llega-al-teatro-alberdi.html
 - Mercado Navideño (mar 8, 15 h) y encendido del Paseo de calle Congreso y el árbol del lago → https://tucumanalas7.com.ar/local/la-municipalidad-presento-una-agenda-gratuita-para-el-fin-de-semana-largo/
 - Coro de niños del Ente Cultural: vie 11, 21 h, Teatro Orestes Caviglia, $10.000 (2x1) → https://culturadetucuman.entradanet.com/tc-events/
@@ -94,7 +99,8 @@ Las placas y las fotos **no se suben al repositorio** (es público y tienen foto
 | 06 | Policía / encomiendas | LV12 / La Gaceta |
 | 07 | Velárdez / Cisneros | La Gaceta |
 | 08 | Canasta navideña | La Gaceta |
-| 09 | Castelli / Navidad / Cascanueces / cielo | La Gaceta, Contexto |
+| 09 | Clásico / centro de monitoreo UNT / firma Ruta 9 | La Gaceta |
+| 10 | Castelli / Navidad / Cascanueces / cielo | La Gaceta, Contexto |
 
 **Riesgo (decisión del dueño):** las fotos son de otros medios y se usan sin su permiso y sin crédito. Puede haber reclamos o bajadas de la publicación. Alternativa más segura a futuro: priorizar fotos de prensa oficiales (Gobierno, Municipalidad, MPF) o propias.
 
@@ -103,3 +109,4 @@ Las placas y las fotos **no se suben al repositorio** (es público y tienen foto
 - Paisaje con tormenta de Quediario: parece imagen generada por computadora.
 - Foto de Infobae de la víctima con un emoji tapando la cara.
 - DT de Atlético (Troglio): una sola fuente y sin fecha clara.
+- Policiales que quedaron afuera por espacio (Barrelier, "maestra hot", juicio Rika Álvarez, 8,5 kg de cocaína en Ruta 9, condena por golpear a un hijo, baleado en Juan XXIII): el dueño eligió sumar solo "otras noticias".
