@@ -26,3 +26,4 @@
 - Datos históricos con fuente anotada; si la fuente es débil, se redacta con cuidado.
 - **Regla del dueño (2026-12-07): todas las piezas llevan imágenes reales**, nada de dibujos. Fotos propias o con licencia libre (Wikimedia Commons), con el autor nombrado en el texto del posteo.
 - **Estilo fijo para redes:** el del resumen del finde (barra con logo arriba, foto real con líneas de TV, borde inferior en onda de sonido lima de picos irregulares, contenido sobre negro, "Hacemos ruido." al pie). Mantenerlo siempre.
+- **Regla del dueño (2026-12-07): todo texto se escribe pensando en redes, no por escribir.** Primera línea con gancho (menos de 125 caracteres, lo que se ve antes del "más"), párrafos cortos, un pedido concreto (etiquetar, comentar, guardar o compartir), hasta 5 hashtags y los créditos al final.
