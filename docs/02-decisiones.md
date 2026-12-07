@@ -22,3 +22,4 @@
 | 2026-12-07 | Se usan fotos de otros medios en los resúmenes | Pedido del dueño; riesgo de reclamo o bajada asumido por el dueño | Aprobada por el dueño |
 | 2026-12-07 | Estilo de resúmenes: "foto cortada por el ruido" (onda de sonido + línea lima, magenta solo en policiales) | Firma visual propia y reconocible | Propuesta (v1) |
 | 2026-12-07 | Las placas no llevan aclaraciones ni notas al pie (tipo "confirmá antes de ir" o "los pronósticos no coinciden"); el clima va con un solo valor por día | Pedido del dueño | Aprobada por el dueño |
+| 2026-12-07 | Publicaciones de Instagram: máximo 5 hashtags | Pedido del dueño | Aprobada por el dueño |

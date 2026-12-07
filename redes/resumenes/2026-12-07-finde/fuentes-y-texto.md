@@ -10,7 +10,7 @@ Las placas y las fotos **no se suben al repositorio** (es público y tienen foto
 
 ---
 
-## Texto para la publicación de Instagram (v2)
+## Texto para la publicación de Instagram (v3, máximo 5 hashtags)
 
 ```
 EL FINDE EN TUCUMÁN 📡 Todo lo que pasó, en 11 placas.
@@ -32,7 +32,7 @@ Justicia por Coti. #NiUnaMenos
 
 RUIDO TV · Hacemos ruido.
 
-#Tucumán #SanMiguelDeTucumán #NoticiasTucumán #RuidoTV #HacemosRuido #ResumenSemanal #NiUnaMenos
+#Tucumán #NoticiasTucumán #RuidoTV #HacemosRuido
 ```
 
 ---
