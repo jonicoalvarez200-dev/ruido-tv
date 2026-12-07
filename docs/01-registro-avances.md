@@ -40,3 +40,4 @@
 - A pedido del dueño, cada dato se cruzó en al menos dos medios. Lo que tenía una sola fuente se sacó. Fuentes por placa en el `LEEME.md` de la carpeta.
 - El sitio del SMN no se pudo leer de forma automática y la EEAOC no tenía pronóstico publicado: el clima se armó con cinco fuentes, mostrando rangos.
 - No se publicó: espera aprobación.
+- v2 del carrusel, a pedido del dueño: sin fuentes en las placas, una foto por placa (Wikimedia Commons, con créditos en el texto de la publicación), sin la cuenta regresiva y con formato propio para que no se parezca a la síntesis de La Gaceta. Nueva placa "Tu semana de un vistazo". Falta la foto de Constanza Navarro (la manda el dueño; no se sube al repositorio).

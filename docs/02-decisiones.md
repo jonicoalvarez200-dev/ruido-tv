@@ -20,3 +20,6 @@
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
 | 2026-12-07 | Las síntesis informativas solo llevan datos confirmados en al menos dos medios; si no coinciden, se muestra el rango o se marca "a confirmar" | Pedido del dueño; regla "nada falso" | Aprobada por el dueño |
 | 2026-12-07 | Placas informativas sin fotos de terceros ni escudos de clubes | Evitar problemas de derechos de imagen y marcas | Propuesta |
+| 2026-12-07 | El carrusel no copia el formato de la síntesis de La Gaceta (sin cuenta regresiva, cuadrícula ni sus títulos) | Pedido del dueño: contenido propio | Aprobada por el dueño |
+| 2026-12-07 | Fotos de Wikimedia Commons con licencia libre y créditos en el texto de la publicación | No usar fotos de diarios (tienen derechos) | Propuesta |
+| 2026-12-07 | Se puede usar la foto de la víctima en policiales si la aporta el dueño; no se sube al repositorio | Pedido del dueño; el repositorio es público | Aprobada por el dueño |

@@ -2,141 +2,140 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>RUIDO TV · Arranque de semana · 07/12/2026</title>
+<title>RUIDO TV · Arrancó la semana · 07/12/2026</title>
 <style>
 @font-face { font-family: 'Archivo Black'; src: url('../../../assets/fuentes/ArchivoBlack-Regular.ttf'); }
 @font-face { font-family: 'Inter'; src: url('../../../assets/fuentes/Inter-Regular.ttf'); font-weight: 400; }
 @font-face { font-family: 'Inter'; src: url('../../../assets/fuentes/Inter-SemiBold.ttf'); font-weight: 600; }
 @font-face { font-family: 'Inter'; src: url('../../../assets/fuentes/Inter-ExtraBold.ttf'); font-weight: 800; }
-:root { --negro:#0A0A0A; --blanco:#FFFFFF; --lima:#D7FF1F; --magenta:#FF3B8B; --gris:#2A2A2A; --gris2:#1A1A1A; --texto2:#B5B5B5; }
+:root { --negro:#0A0A0A; --blanco:#FFFFFF; --lima:#D7FF1F; --magenta:#FF3B8B; --gris:#2A2A2A; --gris2:#161616; --texto2:#B5B5B5; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: #333; font-family: 'Inter', sans-serif; color: var(--blanco); display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 40px 0; }
-.placa { width: 1080px; height: 1350px; background: var(--negro); position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 56px 64px 48px; }
-/* textura sutil: rejilla */
-.placa::before { content:''; position:absolute; inset:0; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 54px 54px; pointer-events:none; }
+.placa { width: 1080px; height: 1350px; background: var(--negro); position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 0 60px 46px; }
 .placa > * { position: relative; }
-.cabecera { display:flex; align-items:center; justify-content:space-between; margin-bottom: 44px; }
-.cabecera img { height: 50px; }
-.cabecera .der { display:flex; align-items:center; gap:14px; }
-.etiqueta { font-family:'Archivo Black'; font-size: 20px; letter-spacing: .04em; color: var(--negro); background: var(--lima); padding: 8px 14px; border-radius: 6px; }
-.num { font-family:'Inter'; font-weight:600; font-size: 22px; color: var(--texto2); border:2px solid var(--gris); border-radius: 30px; padding: 6px 16px; }
-.titulo { font-family:'Archivo Black'; text-transform: uppercase; font-size: 84px; line-height: .95; letter-spacing: -.01em; margin-bottom: 14px; }
+
+/* Foto de cabecera a sangre, con degradé hacia el negro */
+.foto { margin: 0 -60px; min-height: 430px; flex: 1 0 auto; background-size: cover; background-position: center; }
+.foto::after { content:''; position:absolute; inset:0; background: linear-gradient(180deg, rgba(10,10,10,.55) 0%, rgba(10,10,10,0) 26%, rgba(10,10,10,0) 52%, rgba(10,10,10,.85) 86%, #0A0A0A 100%); }
+.foto .cabecera { position:absolute; top: 40px; left: 60px; right: 60px; z-index: 2; }
+.foto.alta { height: 560px; }
+.cabecera { display:flex; align-items:center; justify-content:space-between; }
+.cabecera img { height: 46px; filter: drop-shadow(0 2px 6px rgba(0,0,0,.6)); }
+.num { font-weight:800; font-size: 22px; color: var(--negro); background: var(--lima); border-radius: 30px; padding: 6px 16px; }
+.tema { font-family:'Archivo Black'; font-size: 22px; letter-spacing:.08em; text-transform: uppercase; color: var(--lima); margin-top: -96px; z-index: 3; display:flex; align-items:center; gap: 12px; }
+.tema::before { content:''; width: 36px; height: 6px; background: var(--lima); border-radius: 3px; }
+.titulo { font-family:'Archivo Black'; text-transform: uppercase; font-size: 76px; line-height: .95; letter-spacing: -.01em; margin: 10px 0 18px; z-index: 3; }
 .titulo .l { color: var(--lima); }
-.bajada { font-size: 30px; color: var(--texto2); margin-bottom: 36px; line-height:1.3; }
+.bajada { font-size: 28px; color: var(--texto2); margin-bottom: 26px; line-height:1.3; }
 .bajada b { color: var(--blanco); font-weight:600; }
-.cuerpo { flex: 1; display:flex; flex-direction:column; gap: 22px; }
-.tarjeta { background: var(--gris2); border: 2px solid var(--gris); border-radius: 22px; padding: 30px 34px; }
-.tarjeta h3 { font-family:'Archivo Black'; font-size: 34px; text-transform: uppercase; margin-bottom: 12px; }
-.tarjeta p, .tarjeta li { font-size: 30px; line-height: 1.32; }
+.cuerpo { flex: none; display:flex; flex-direction:column; gap: 18px; }
+.tarjeta { background: var(--gris2); border-left: 8px solid var(--lima); border-radius: 0 18px 18px 0; padding: 24px 30px; }
+.tarjeta h3 { font-family:'Archivo Black'; font-size: 28px; text-transform: uppercase; margin-bottom: 8px; color: var(--lima); }
+.tarjeta p { font-size: 28px; line-height: 1.32; }
 .tarjeta b { font-weight: 800; }
 .l { color: var(--lima); }
-.m { color: var(--magenta); }
-.pie { margin-top: 26px; display:flex; justify-content:space-between; align-items:flex-end; gap: 30px; font-size: 19px; color: #8a8a8a; line-height:1.35; }
-.pie .fuentes { max-width: 780px; }
-.pie .marca { font-family:'Archivo Black'; color: var(--lima); font-size: 20px; white-space: nowrap; }
+.firma { padding-top: 22px; display:flex; justify-content:space-between; align-items:center; font-family:'Archivo Black'; font-size: 20px; }
+.firma .h { color: var(--lima); }
+.firma .s { color: #666; font-family:'Inter'; font-weight:600; }
 
 /* Portada */
-.portada .grande { font-family:'Archivo Black'; font-size: 168px; line-height: .86; text-transform: uppercase; letter-spacing: -.02em; }
-.portada .fecha { font-size: 40px; font-weight: 600; margin: 36px 0 50px; }
+.portada .foto { min-height: 700px; }
+.portada .grande { font-family:'Archivo Black'; font-size: 150px; line-height: .86; text-transform: uppercase; letter-spacing: -.02em; margin-top: -250px; z-index: 3; }
+.portada .fecha { font-size: 38px; font-weight: 600; margin: 30px 0 34px; }
 .portada .fecha span { background: var(--lima); color: var(--negro); padding: 4px 14px; border-radius: 6px; font-weight:800; }
-.chips { display:flex; flex-wrap:wrap; gap: 14px; }
-.chip { font-weight:600; font-size: 28px; border: 2px solid var(--lima); color: var(--lima); border-radius: 40px; padding: 10px 24px; }
-.deslizar { margin-top: auto; font-family:'Archivo Black'; font-size: 34px; display:flex; align-items:center; gap: 16px; }
-.onda { position:absolute; right: -40px; top: 300px; opacity:.9; }
+.chips { display:flex; flex-wrap:wrap; gap: 12px; }
+.chip { font-weight:600; font-size: 26px; border: 2px solid var(--lima); color: var(--lima); border-radius: 40px; padding: 8px 22px; }
 
 /* Clima */
-.clima-fila { display:grid; grid-template-columns: 150px 84px 1fr 1fr; align-items:center; column-gap: 10px; row-gap: 0; background: var(--gris2); border:2px solid var(--gris); border-radius: 18px; padding: 6px 26px 8px; }
-.clima-fila .dia { font-family:'Archivo Black'; font-size: 32px; text-transform: uppercase; }
-.clima-fila .dia small { display:block; font-family:'Inter'; font-weight:600; font-size: 20px; color: var(--texto2); }
-.clima-fila .t { font-size: 22px; color: var(--texto2); font-weight:600; }
-.clima-fila .t b { display:block; font-family:'Archivo Black'; font-weight: 400; font-size: 38px; color: var(--blanco); }
-.clima-fila .t.max b { color: var(--lima); }
-.clima-fila .desc { grid-column: 3 / 5; font-size: 22px; color: var(--texto2); margin-top: -2px; }
+.clima-fila { display:grid; grid-template-columns: 150px 74px 1fr 1fr; align-items:center; column-gap: 10px; background: var(--gris2); border-radius: 16px; padding: 4px 24px 6px; }
+.clima-fila .dia { grid-row: 1 / 3; font-family:'Archivo Black'; font-size: 30px; text-transform: uppercase; }
+.clima-fila .dia small { display:block; font-family:'Inter'; font-weight:600; font-size: 18px; color: var(--texto2); }
 .clima-fila svg { grid-row: 1 / 3; grid-column: 2; }
-.clima-fila .dia { grid-row: 1 / 3; }
-.clima-fila.hoy { border-color: var(--lima); }
+.clima-fila .t { font-size: 20px; color: var(--texto2); font-weight:600; }
+.clima-fila .t b { font-family:'Archivo Black'; font-weight: 400; font-size: 34px; color: var(--blanco); margin-left: 6px; }
+.clima-fila .t.max b { color: var(--lima); }
+.clima-fila .desc { grid-column: 3 / 5; font-size: 21px; color: var(--texto2); }
+.clima-fila.hoy { outline: 2px solid var(--lima); }
 
-/* Cuenta regresiva */
-.cr { display:grid; grid-template-columns: 190px 1fr; align-items:center; background: var(--gris2); border:2px solid var(--gris); border-radius: 18px; overflow:hidden; }
-.cr .d { background: var(--lima); color: var(--negro); font-family:'Archivo Black'; font-size: 46px; text-align:center; padding: 16px 0; line-height:1; }
-.cr .d small { display:block; font-size: 18px; letter-spacing:.06em; margin-top:4px; }
-.cr .q { font-size: 30px; font-weight:600; padding: 0 28px; text-transform: uppercase; }
-.cr .q small { display:block; font-size: 21px; font-weight:400; color: var(--texto2); text-transform:none; }
-.barra { margin-top: 10px; display:flex; align-items:center; gap: 22px; }
-.barra .anio { font-family:'Archivo Black'; font-size: 54px; }
-.barra .pista { flex:1; height: 56px; border-radius: 30px; background: var(--gris); overflow:hidden; position:relative; }
-.barra .relleno { height:100%; width: 93%; background: var(--lima); border-radius: 30px; display:flex; align-items:center; justify-content:flex-end; padding-right: 22px; font-family:'Archivo Black'; color: var(--negro); font-size: 32px; }
+/* Semana de un vistazo */
+.dia-fila { display:grid; grid-template-columns: 130px 1fr; align-items:stretch; background: var(--gris2); border-radius: 16px; overflow:hidden; }
+.dia-fila .d { background: var(--gris); font-family:'Archivo Black'; font-size: 26px; text-transform: uppercase; display:flex; flex-direction:column; justify-content:center; align-items:center; line-height:1; padding: 10px 0; }
+.dia-fila .d b { font-size: 40px; font-weight:400; }
+.dia-fila .q { font-size: 26px; padding: 12px 24px; display:flex; flex-direction:column; justify-content:center; line-height:1.25; }
+.dia-fila .q span { color: var(--texto2); font-size: 22px; }
+.dia-fila.hoy .d { background: var(--lima); color: var(--negro); }
 
 /* Fútbol */
-.marcador { display:grid; grid-template-columns: 1fr auto 1fr; align-items:center; gap: 20px; background: var(--gris2); border:2px solid var(--gris); border-radius: 26px; padding: 40px 30px; text-align:center; }
-.equipo { font-family:'Archivo Black'; font-size: 44px; text-transform: uppercase; line-height:1; }
-.equipo .franja { display:block; height: 14px; border-radius: 8px; margin: 18px auto 0; width: 70%; }
-.goles { font-family:'Archivo Black'; font-size: 150px; line-height: 1; }
+.marcador { display:grid; grid-template-columns: 1fr auto 1fr; align-items:center; gap: 16px; background: var(--gris2); border-radius: 22px; padding: 26px 26px; text-align:center; }
+.equipo { font-family:'Archivo Black'; font-size: 40px; text-transform: uppercase; line-height:1; }
+.equipo .franja { display:block; height: 12px; border-radius: 8px; margin: 14px auto 0; width: 70%; }
+.goles { font-family:'Archivo Black'; font-size: 130px; line-height: 1; }
 .goles span { color: var(--texto2); margin: 0 6px; }
 .ganador { color: var(--lima); }
-.lista-goles { display:flex; flex-direction:column; gap: 12px; }
-.lista-goles div { font-size: 30px; display:flex; align-items:center; gap: 16px; }
-.pelota { width: 34px; height: 34px; border-radius: 50%; background: var(--blanco); display:inline-flex; align-items:center; justify-content:center; color: var(--negro); font-weight:800; font-size: 18px; flex: none; }
-.destacado { background: var(--lima); color: var(--negro); border-radius: 22px; padding: 28px 34px; }
-.destacado h3 { font-family:'Archivo Black'; font-size: 38px; text-transform: uppercase; margin-bottom: 8px; }
-.destacado p { font-size: 29px; line-height: 1.3; }
+.lista-goles { display:flex; flex-direction:column; gap: 10px; }
+.lista-goles div { font-size: 28px; display:flex; align-items:center; gap: 14px; }
+.pelota { width: 34px; height: 34px; border-radius: 50%; background: var(--blanco); display:inline-flex; align-items:center; justify-content:center; color: var(--negro); font-weight:800; font-size: 17px; flex: none; }
 
-/* Final */
-.vs { display:flex; align-items:center; justify-content:center; gap: 34px; padding: 26px 0 10px; }
-.vs .e { font-family:'Archivo Black'; font-size: 70px; text-transform: uppercase; text-align:center; line-height: .95; }
-.vs .x { font-family:'Archivo Black'; font-size: 56px; color: var(--negro); background: var(--lima); border-radius: 50%; width: 110px; height: 110px; display:flex; align-items:center; justify-content:center; flex:none; }
-.datos { display:grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-.dato { background: var(--gris2); border:2px solid var(--gris); border-radius: 20px; padding: 26px 30px; }
-.dato .k { font-size: 21px; font-weight:600; color: var(--texto2); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 6px; }
-.dato .v { font-family:'Archivo Black'; font-size: 38px; line-height:1.05; }
-.dato .v small { display:block; font-family:'Inter'; font-weight:400; font-size: 24px; color: var(--texto2); margin-top: 6px; }
+/* Datos en grilla */
+.vs { display:flex; align-items:center; justify-content:center; gap: 30px; }
+.vs .e { font-family:'Archivo Black'; font-size: 62px; text-transform: uppercase; text-align:center; line-height: .95; }
+.vs .x { font-family:'Archivo Black'; font-size: 46px; color: var(--negro); background: var(--lima); border-radius: 50%; width: 96px; height: 96px; display:flex; align-items:center; justify-content:center; flex:none; }
+.datos { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.dato { background: var(--gris2); border-radius: 18px; padding: 20px 26px; }
+.dato .k { font-size: 19px; font-weight:600; color: var(--texto2); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+.dato .v { font-family:'Archivo Black'; font-size: 34px; line-height:1.05; }
+.dato .v small { display:block; font-family:'Inter'; font-weight:400; font-size: 22px; color: var(--texto2); margin-top: 6px; }
 .dato.ancho { grid-column: 1 / 3; }
 
 /* Policiales */
-.alerta { border-color: var(--magenta); }
-.alerta h3 { color: var(--magenta); }
-.ayuda { display:flex; gap: 20px; }
-.ayuda .tel { flex:1; border: 3px solid var(--magenta); border-radius: 20px; padding: 22px 26px; }
-.ayuda .tel b { display:block; font-family:'Archivo Black'; font-size: 64px; color: var(--magenta); line-height: 1; }
-.ayuda .tel span { font-size: 24px; }
+.victima { display:grid; grid-template-columns: 300px 1fr; gap: 26px; background: var(--gris2); border-left: 8px solid var(--magenta); border-radius: 0 18px 18px 0; padding: 22px 26px; align-items:start; }
+.victima .retrato { width: 300px; height: 360px; border-radius: 14px; background: #222 center/cover; display:flex; align-items:center; justify-content:center; text-align:center; color:#777; font-size: 20px; padding: 20px; border: 2px dashed #444; }
+.victima .retrato.con-foto { border: none; }
+.victima h3 { font-family:'Archivo Black'; font-size: 30px; text-transform: uppercase; color: var(--magenta); margin-bottom: 10px; }
+.victima p { font-size: 25px; line-height: 1.32; }
+.victima b { font-weight: 800; }
+.ayuda { display:flex; gap: 16px; }
+.ayuda .tel { flex:1; border: 3px solid var(--magenta); border-radius: 18px; padding: 16px 22px; display:flex; align-items:center; gap: 18px; }
+.ayuda .tel b { font-family:'Archivo Black'; font-size: 54px; color: var(--magenta); line-height: 1; }
+.ayuda .tel span { font-size: 22px; line-height:1.2; }
 
 /* Tabla feriado */
-.tabla { width:100%; border-collapse: separate; border-spacing: 0 10px; }
-.tabla th { font-family:'Archivo Black'; font-size: 26px; text-transform: uppercase; text-align:left; padding: 0 18px 4px; }
-.tabla th.h { color: var(--negro); background: var(--lima); border-radius: 12px; padding: 12px 18px; }
-.tabla th.mm { color: var(--negro); background: var(--blanco); border-radius: 12px; padding: 12px 18px; }
-.tabla td { background: var(--gris2); font-size: 28px; padding: 24px 18px; line-height: 1.25; vertical-align: top; }
-.tabla td:first-child { font-weight: 800; border-radius: 14px 0 0 14px; width: 250px; }
+.tabla { width:100%; border-collapse: separate; border-spacing: 0 8px; }
+.tabla th { font-family:'Archivo Black'; font-size: 24px; text-transform: uppercase; text-align:left; padding: 0 16px 2px; }
+.tabla th.h { color: var(--negro); background: var(--lima); border-radius: 12px; padding: 10px 16px; }
+.tabla th.mm { color: var(--negro); background: var(--blanco); border-radius: 12px; padding: 10px 16px; }
+.tabla td { background: var(--gris2); font-size: 25px; padding: 15px 16px; line-height: 1.22; vertical-align: top; }
+.tabla td:first-child { font-weight: 800; border-radius: 14px 0 0 14px; width: 240px; }
 .tabla td:last-child { border-radius: 0 14px 14px 0; }
 .ok { color: var(--lima); font-weight: 800; }
 .no { color: var(--magenta); font-weight: 800; }
 
 /* Listas de horarios / agenda */
-.item { display:grid; grid-template-columns: 170px 1fr; gap: 22px; align-items:start; background: var(--gris2); border:2px solid var(--gris); border-radius: 18px; padding: 20px 26px; }
-.item .h { font-family:'Archivo Black'; font-size: 30px; color: var(--lima); line-height:1.1; }
-.item .h small { display:block; font-family:'Inter'; font-weight:600; font-size: 19px; color: var(--texto2); }
-.item .t { font-size: 26px; line-height: 1.28; }
-.item .t b { font-weight: 800; font-size: 28px; }
-.item .t span { color: var(--texto2); font-size: 24px; display:block; margin-top: 2px; }
-.seccion { font-family:'Archivo Black'; font-size: 28px; text-transform: uppercase; color: var(--negro); background: var(--blanco); align-self:flex-start; padding: 6px 16px; border-radius: 8px; }
-.item .t span.gratis, .gratis { display:inline-block; color: var(--negro); background: var(--lima); color: var(--negro); font-weight:800; font-size: 19px; padding: 2px 10px; border-radius: 6px; margin-left: 6px; vertical-align: middle; }
+.item { display:grid; grid-template-columns: 160px 1fr; gap: 20px; align-items:start; background: var(--gris2); border-radius: 16px; padding: 16px 24px; }
+.item .h { font-family:'Archivo Black'; font-size: 28px; color: var(--lima); line-height:1.1; }
+.item .h small { display:block; font-family:'Inter'; font-weight:600; font-size: 18px; color: var(--texto2); }
+.item .t { font-size: 25px; line-height: 1.25; }
+.item .t b { font-weight: 800; font-size: 27px; }
+.item .t span { color: var(--texto2); font-size: 22px; display:block; margin-top: 2px; }
+.item.destacado { outline: 2px solid var(--lima); }
+.item .t span.gratis { display:inline-block; background: var(--lima); color: var(--negro); font-weight:800; font-size: 17px; padding: 2px 10px; border-radius: 6px; margin: 0 0 0 6px; vertical-align: middle; }
+.seccion { font-family:'Archivo Black'; font-size: 24px; text-transform: uppercase; color: var(--negro); background: var(--blanco); align-self:flex-start; padding: 4px 14px; border-radius: 8px; }
 
 /* Cierre */
-.cierre { justify-content: center; align-items: center; text-align:center; }
-.cierre .check { width: 150px; height: 150px; border-radius: 50%; background: var(--lima); display:flex; align-items:center; justify-content:center; margin: 0 auto 40px; }
-.cierre .ya { font-family:'Archivo Black'; font-size: 112px; text-transform: uppercase; line-height: .92; }
-.cierre .txt { font-size: 34px; color: var(--texto2); margin: 40px auto 0; max-width: 820px; line-height: 1.35; }
-.cierre .txt b { color: var(--blanco); }
-.cierre .logo-grande { height: 120px; margin-top: 80px; }
-.cierre .eslogan { font-family:'Archivo Black'; color: var(--lima); font-size: 40px; margin-top: 18px; }
+.cierre { justify-content: center; align-items: center; text-align:center; padding: 60px; background: var(--lima); color: var(--negro); }
+.cierre .ya { font-family:'Archivo Black'; font-size: 120px; text-transform: uppercase; line-height: .9; }
+.cierre .txt { font-size: 36px; margin: 46px auto 0; max-width: 840px; line-height: 1.35; }
+.cierre .txt b { font-weight: 800; }
+.cierre .acciones { display:flex; gap: 18px; justify-content:center; margin-top: 46px; }
+.cierre .acciones span { font-family:'Archivo Black'; font-size: 28px; border: 4px solid var(--negro); border-radius: 50px; padding: 12px 28px; }
+.cierre .logo-grande { height: 110px; margin-top: 90px; }
+.cierre .eslogan { font-family:'Archivo Black'; font-size: 40px; margin-top: 14px; }
 </style>
 </head>
 <body>
 
-<!-- SVG reutilizables -->
 <svg width="0" height="0" style="position:absolute">
   <defs>
-    <symbol id="nube" viewBox="0 0 64 64"><path d="M20 44h28a10 10 0 0 0 0-20 14 14 0 0 0-27-3 11 11 0 0 0-1 23z" fill="#fff"/></symbol>
     <symbol id="tormenta" viewBox="0 0 64 64"><path d="M18 38h30a9 9 0 0 0 0-18 13 13 0 0 0-25-3 10.5 10.5 0 0 0-5 21z" fill="#fff"/><path d="M33 40l-7 12h7l-4 10 12-15h-7l5-7z" fill="#D7FF1F"/></symbol>
     <symbol id="lluvia" viewBox="0 0 64 64"><path d="M18 36h30a9 9 0 0 0 0-18 13 13 0 0 0-25-3 10.5 10.5 0 0 0-5 21z" fill="#fff"/><path d="M22 44l-3 8M32 44l-3 8M42 44l-3 8" stroke="#D7FF1F" stroke-width="4" stroke-linecap="round"/></symbol>
   </defs>
@@ -144,55 +143,54 @@ body { background: #333; font-family: 'Inter', sans-serif; color: var(--blanco);
 
 <!-- 01 PORTADA -->
 <section class="placa portada">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="num">1/14</span></div></div>
-  <div class="grande">Arrancó<br><span class="l">la</span><br>semana</div>
-  <div class="fecha">Lunes <span>7 de diciembre</span> · lo que tenés que saber</div>
+  <div class="foto" style="background-image:url(fotos/portada.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">1/14</span></div></div>
+  <div class="grande">Arrancó<br><span class="l">la</span> semana</div>
+  <div class="fecha">Lunes <span>7 de diciembre</span> · Tucumán</div>
   <div class="chips">
-    <span class="chip">Clima</span><span class="chip">River y Boca</span><span class="chip">La final</span><span class="chip">Política</span><span class="chip">Policiales</span><span class="chip">Qué abre en el feriado</span><span class="chip">Agenda navideña</span><span class="chip">Shows</span>
+    <span class="chip">Clima</span><span class="chip">Tu semana</span><span class="chip">River y Boca</span><span class="chip">La final</span><span class="chip">Política</span><span class="chip">Policiales</span><span class="chip">Feriado</span><span class="chip">Navidad</span><span class="chip">Shows</span>
   </div>
-  <div class="deslizar">Deslizá <svg width="70" height="30" viewBox="0 0 70 30"><path d="M2 15h60M48 3l14 12-14 12" stroke="#D7FF1F" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-  <div class="pie"><div class="fuentes">Síntesis informativa de RUIDO TV · Tucumán</div><div class="marca">Hacemos ruido.</div></div>
+  <div class="firma"><span class="h">Deslizá →</span><span class="s">Hacemos ruido.</span></div>
 </section>
 
 <!-- 02 CLIMA -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">2/14</span></div></div>
-  <div class="titulo">El <span class="l">tiempo</span></div>
-  <div class="bajada" style="margin-bottom:24px">San Miguel de Tucumán. Semana calurosa y <b>con lluvias casi todos los días</b>. Como los pronósticos no coinciden, te mostramos el rango.</div>
-  <div class="cuerpo" style="gap:12px">
-    <div class="clima-fila hoy"><div class="dia">Lun 7<small>hoy</small></div><svg width="70" height="70"><use href="#tormenta"/></svg><div class="t max">máx<b>31–33°</b></div><div class="t">mín<b>19–22°</b></div><div class="desc">Caluroso. Tormentas aisladas a la tarde o la noche.</div></div>
-    <div class="clima-fila"><div class="dia">Mar 8<small>feriado</small></div><svg width="70" height="70"><use href="#tormenta"/></svg><div class="t max">máx<b>25–31°</b></div><div class="t">mín<b>16–20°</b></div><div class="desc">El día más inestable: lluvias y tormentas.</div></div>
-    <div class="clima-fila"><div class="dia">Mié 9</div><svg width="70" height="70"><use href="#lluvia"/></svg><div class="t max">máx<b>25–30°</b></div><div class="t">mín<b>18–21°</b></div><div class="desc">Lluvias ligeras o chaparrones.</div></div>
-    <div class="clima-fila"><div class="dia">Jue 10</div><svg width="70" height="70"><use href="#lluvia"/></svg><div class="t max">máx<b>28–29°</b></div><div class="t">mín<b>19–21°</b></div><div class="desc">Nublado, con lluvias por momentos.</div></div>
-    <div class="clima-fila"><div class="dia">Vie 11</div><svg width="70" height="70"><use href="#lluvia"/></svg><div class="t max">máx<b>24–29°</b></div><div class="t">mín<b>19–20°</b></div><div class="desc">Más fresco, con lluvias.</div></div>
-    <div class="clima-fila"><div class="dia">Sáb 12</div><svg width="70" height="70"><use href="#lluvia"/></svg><div class="t max">máx<b>25–29°</b></div><div class="t">mín<b>18–19°</b></div><div class="desc">Nublado, con lluvias por momentos.</div></div>
-    <div class="clima-fila"><div class="dia">Dom 13</div><svg width="70" height="70"><use href="#lluvia"/></svg><div class="t max">máx<b>23–29°</b></div><div class="t">mín<b>18–20°</b></div><div class="desc">Lluvias débiles o tormentas aisladas.</div></div>
+  <div class="foto" style="background-image:url(fotos/clima.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">2/14</span></div></div>
+  <div class="tema">Clima</div>
+  <div class="titulo">Calor <span class="l">y paraguas</span></div>
+  <div class="cuerpo" style="gap:9px">
+    <div class="clima-fila hoy"><div class="dia">Lun 7<small>hoy</small></div><svg width="64" height="64"><use href="#tormenta"/></svg><div class="t max">máx<b>31–33°</b></div><div class="t">mín<b>19–22°</b></div><div class="desc">Caluroso. Tormentas aisladas a la tarde o la noche.</div></div>
+    <div class="clima-fila"><div class="dia">Mar 8<small>feriado</small></div><svg width="64" height="64"><use href="#tormenta"/></svg><div class="t max">máx<b>25–31°</b></div><div class="t">mín<b>16–20°</b></div><div class="desc">El día más inestable: lluvias y tormentas.</div></div>
+    <div class="clima-fila"><div class="dia">Mié 9</div><svg width="64" height="64"><use href="#lluvia"/></svg><div class="t max">máx<b>25–30°</b></div><div class="t">mín<b>18–21°</b></div><div class="desc">Lluvias ligeras o chaparrones.</div></div>
+    <div class="clima-fila"><div class="dia">Jue 10</div><svg width="64" height="64"><use href="#lluvia"/></svg><div class="t max">máx<b>28–29°</b></div><div class="t">mín<b>19–21°</b></div><div class="desc">Nublado, con lluvias por momentos.</div></div>
+    <div class="clima-fila"><div class="dia">Vie 11</div><svg width="64" height="64"><use href="#lluvia"/></svg><div class="t max">máx<b>24–29°</b></div><div class="t">mín<b>19–20°</b></div><div class="desc">Más fresco, con lluvias.</div></div>
+    <div class="clima-fila"><div class="dia">Sáb 12</div><svg width="64" height="64"><use href="#lluvia"/></svg><div class="t max">máx<b>25–29°</b></div><div class="t">mín<b>18–19°</b></div><div class="desc">Nublado, con lluvias por momentos.</div></div>
+    <div class="clima-fila"><div class="dia">Dom 13</div><svg width="64" height="64"><use href="#lluvia"/></svg><div class="t max">máx<b>23–29°</b></div><div class="t">mín<b>18–20°</b></div><div class="desc">Lluvias débiles o tormentas aisladas.</div></div>
   </div>
-  <div class="pie"><div class="fuentes">Fuentes, consultadas el 07/12: pronóstico del SMN publicado por La Gaceta, Cadena 3, Meteored, Pronóstico Extendido y Tiempo3. Revisá smn.gob.ar antes de salir.</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">Los pronósticos no coinciden: te mostramos el rango.</span><span class="h">RUIDO TV</span></div>
 </section>
 
-<!-- 03 CUENTA REGRESIVA -->
+<!-- 03 TU SEMANA -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">3/14</span></div></div>
-  <div class="titulo">Cuenta <span class="l">regresiva</span></div>
-  <div class="cuerpo" style="gap:14px; margin-top: 16px">
-    <div class="cr"><div class="d">1<small>DÍA</small></div><div class="q">Feriado nacional<small>Martes 8 · Inmaculada Concepción de María</small></div></div>
-    <div class="cr"><div class="d">5<small>DÍAS</small></div><div class="q">Final del Clausura<small>Sábado 12 · River vs. Rosario Central</small></div></div>
-    <div class="cr"><div class="d">7<small>DÍAS</small></div><div class="q">Horario de verano en comercios<small>Desde el lunes 14 · tarde de 17.30 a 21.30</small></div></div>
-    <div class="cr"><div class="d">11<small>DÍAS</small></div><div class="q">Vence el pago del aguinaldo<small>Viernes 18 · fecha límite de la segunda cuota</small></div></div>
-    <div class="cr"><div class="d">14<small>DÍAS</small></div><div class="q">Empieza el verano<small>Lunes 21 de diciembre</small></div></div>
-    <div class="cr"><div class="d">18<small>DÍAS</small></div><div class="q">Navidad</div></div>
-    <div class="cr"><div class="d">25<small>DÍAS</small></div><div class="q">Año Nuevo</div></div>
-    <div class="barra"><div class="anio">2026</div><div class="pista"><div class="relleno">93%</div></div></div>
+  <div class="foto" style="background-image:url(fotos/teatro.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">3/14</span></div></div>
+  <div class="tema">Agendá</div>
+  <div class="titulo">Tu semana <span class="l">de un vistazo</span></div>
+  <div class="cuerpo" style="gap:9px">
+    <div class="dia-fila hoy"><div class="d">Lun<b>7</b></div><div class="q">Día no laborable<span>Ferias en los parques desde las 18</span></div></div>
+    <div class="dia-fila"><div class="d">Mar<b>8</b></div><div class="q">Feriado nacional<span>Se enciende el árbol del Lago San Miguel</span></div></div>
+    <div class="dia-fila"><div class="d">Mié<b>9</b></div><div class="q">Vuelven los bancos y la recolección</div></div>
+    <div class="dia-fila"><div class="d">Jue<b>10</b></div><div class="q">La Legislatura vota el Presupuesto 2027</div></div>
+    <div class="dia-fila"><div class="d">Vie<b>11</b></div><div class="q">Megaconcierto de Navidad de la UNT</div></div>
+    <div class="dia-fila"><div class="d">Sáb<b>12</b></div><div class="q">Final del Clausura: River vs. Central</div></div>
+    <div class="dia-fila"><div class="d">Dom<b>13</b></div><div class="q">Última función de El Cascanueces</div></div>
   </div>
-  <div class="pie"><div class="fuentes">Días contados desde hoy, lunes 7 de diciembre. Horario de verano: Cámara de Comercio de San Miguel de Tucumán.</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">Detalles en las próximas placas</span><span class="h">RUIDO TV</span></div>
 </section>
 
 <!-- 04 RIVER -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">4/14</span></div></div>
-  <div class="titulo">River, <span class="l">a la final</span></div>
-  <div class="bajada">Semifinal del Torneo Clausura · Estadio Monumental · domingo 6</div>
+  <div class="foto" style="background-image:url(fotos/river.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">4/14</span></div></div>
+  <div class="tema">Fútbol · Semifinal</div>
+  <div class="titulo">Baile en <span class="l">el Monumental</span></div>
   <div class="cuerpo">
     <div class="marcador">
       <div class="equipo ganador">River<span class="franja" style="background:linear-gradient(90deg,#fff 0 35%,#E4002B 35% 65%,#fff 65%)"></span></div>
@@ -202,22 +200,20 @@ body { background: #333; font-family: 'Inter', sans-serif; color: var(--blanco);
     <div class="tarjeta">
       <h3>Los goles</h3>
       <div class="lista-goles">
-        <div><span class="pelota">x4</span><b>Ángel Correa</b>&nbsp;(River)</div>
-        <div><span class="pelota">1</span>Sebastián Driussi (River)</div>
-        <div><span class="pelota">1</span>Lucas Silva (River)</div>
-        <div><span class="pelota">1</span>Santiago Montiel (Independiente)</div>
+        <div><span class="pelota">x4</span><span><b>Ángel Correa</b>, la figura</span></div>
+        <div><span class="pelota">1</span><span>Sebastián Driussi y Lucas Silva</span></div>
+        <div><span class="pelota">1</span><span>Santiago Montiel descontó para el Rojo</span></div>
       </div>
     </div>
-    <div class="destacado"><h3>La figura: Correa</h3><p>Cuatro goles en una semifinal. River jugará la final el sábado contra Rosario Central.</p></div>
   </div>
-  <div class="pie"><div class="fuentes">Fuentes: La Nación, Ámbito, Cadena 3.</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">River es finalista del Clausura</span><span class="h">RUIDO TV</span></div>
 </section>
 
 <!-- 05 BOCA -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">5/14</span></div></div>
-  <div class="titulo">Boca <span class="l">quedó afuera</span></div>
-  <div class="bajada">Semifinal del Torneo Clausura · Gigante de Arroyito, Rosario</div>
+  <div class="foto" style="background-image:url(fotos/boca.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">5/14</span></div></div>
+  <div class="tema">Fútbol · Semifinal</div>
+  <div class="titulo">Boca se quedó <span class="l">en Rosario</span></div>
   <div class="cuerpo">
     <div class="marcador">
       <div class="equipo ganador">Rosario Central<span class="franja" style="background:linear-gradient(90deg,#FFD200 0 50%,#003DA5 50%)"></span></div>
@@ -227,148 +223,147 @@ body { background: #333; font-family: 'Inter', sans-serif; color: var(--blanco);
     <div class="tarjeta">
       <h3>Los goles</h3>
       <div class="lista-goles">
-        <div><span class="pelota">1</span><span><b>Ángel Di María</b>, de penal tras revisión del VAR (1.º tiempo)</span></div>
-        <div><span class="pelota">1</span><span><b>Vicente Pizarro</b> (2.º tiempo)</span></div>
+        <div><span class="pelota">1</span><span><b>Ángel Di María</b>, de penal tras revisión del VAR</span></div>
+        <div><span class="pelota">1</span><span><b>Vicente Pizarro</b>, en el segundo tiempo</span></div>
       </div>
     </div>
-    <div class="destacado"><h3>Boca termina el año</h3><p>Se despidió del Clausura en semifinales. Central jugará la final contra River.</p></div>
   </div>
-  <div class="pie"><div class="fuentes">Fuentes: Infobae, Cadena 3, Canal 26.</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">Gigante de Arroyito · Boca cierra el año</span><span class="h">RUIDO TV</span></div>
 </section>
 
 <!-- 06 LA FINAL -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">6/14</span></div></div>
+  <div class="foto" style="background-image:url(fotos/final.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">6/14</span></div></div>
+  <div class="tema">Fútbol · Torneo Clausura</div>
   <div class="titulo">Se viene <span class="l">la final</span></div>
-  <div class="bajada">Torneo Clausura 2026</div>
   <div class="cuerpo">
     <div class="vs"><div class="e">River</div><div class="x">VS</div><div class="e">Rosario<br>Central</div></div>
     <div class="datos">
       <div class="dato"><div class="k">Cuándo</div><div class="v">Sábado 12<small>de diciembre</small></div></div>
-      <div class="dato"><div class="k">Horario</div><div class="v">A confirmar<small>Lo define la Liga Profesional</small></div></div>
+      <div class="dato"><div class="k">Horario</div><div class="v">A confirmar<small>Lo define la Liga</small></div></div>
       <div class="dato ancho"><div class="k">Dónde</div><div class="v">Estadio Único Diego A. Maradona<small>La Plata</small></div></div>
       <div class="dato ancho"><div class="k">Si empatan</div><div class="v">Alargue y, si sigue igual, penales</div></div>
     </div>
   </div>
-  <div class="pie"><div class="fuentes">Fuentes: Infobae, La Nación, El Gráfico, Cadena 3.</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">Para ver por TV</span><span class="h">RUIDO TV</span></div>
 </section>
 
-<!-- 07 POLÍTICA: JALDO -->
+<!-- 07 POLÍTICA -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">7/14</span></div></div>
-  <div class="titulo">Política: <span class="l">la Corte y Jaldo</span></div>
-  <div class="bajada">Sigue la discusión por una posible <b>reelección del gobernador</b>.</div>
+  <div class="foto" style="background-image:url(fotos/corte.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">7/14</span></div></div>
+  <div class="tema">Política</div>
+  <div class="titulo">La Corte mira <span class="l">a Jaldo</span></div>
   <div class="cuerpo">
-    <div class="tarjeta"><h3 class="l">Qué pasó</h3><p>La <b>Corte Suprema de la Nación</b> aceptó tratar la demanda contra el <b>artículo 90 de la Constitución de Tucumán</b>, que habilitaría a Osvaldo Jaldo a buscar otro mandato en 2027.</p></div>
-    <div class="tarjeta"><h3 class="l">Qué sigue</h3><p>Le dio a la Provincia <b>10 días</b> para presentar un informe y tramita el caso como <b>amparo</b>, que es más rápido. Se apartó del dictamen de la Procuración.</p></div>
-    <div class="tarjeta"><h3 class="l">Lo que todavía no se sabe</h3><p>La Corte <b>no dijo si Jaldo puede o no ser candidato</b>. Demandan Cambia Tucumán, PRO y Fuerza Republicana. Las elecciones provinciales son el <b>9 de mayo de 2027</b>.</p></div>
+    <div class="tarjeta"><h3>Qué pasó</h3><p>La <b>Corte Suprema</b> aceptó tratar la demanda contra el <b>artículo 90</b> de la Constitución de Tucumán, que habilitaría al gobernador a buscar otro mandato en 2027.</p></div>
+    <div class="tarjeta"><h3>Qué sigue</h3><p>La Provincia tiene <b>10 días</b> para presentar un informe. El caso va por la vía rápida del <b>amparo</b>.</p></div>
+    <div class="tarjeta"><h3>Lo que no se sabe</h3><p>La Corte <b>no dijo si Jaldo puede ser candidato</b>. Demandan Cambia Tucumán, PRO y Fuerza Republicana. Se vota el <b>9 de mayo de 2027</b>.</p></div>
   </div>
-  <div class="pie"><div class="fuentes">Fuentes: La Nación, Ámbito, Cadena 3, La Gaceta.</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">Palacio de Justicia de la Nación</span><span class="h">RUIDO TV</span></div>
 </section>
 
 <!-- 08 LEGISLATURA -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">8/14</span></div></div>
-  <div class="titulo">Legislatura: <span class="l">el Presupuesto</span></div>
-  <div class="bajada">Los legisladores tratan en el recinto el Presupuesto 2027 de la Provincia.</div>
+  <div class="foto" style="background-image:url(fotos/legislatura.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">8/14</span></div></div>
+  <div class="tema">Política</div>
+  <div class="titulo">La plata <span class="l">de 2027</span></div>
   <div class="cuerpo">
     <div class="datos">
-      <div class="dato"><div class="k">Cuándo</div><div class="v">Jueves 10<small>desde las 8.30</small></div></div>
-      <div class="dato"><div class="k">Monto</div><div class="v">$7,35 billones<small>gastos previstos para 2027</small></div></div>
+      <div class="dato"><div class="k">Sesión</div><div class="v">Jueves 10<small>desde las 8.30</small></div></div>
+      <div class="dato"><div class="k">Presupuesto</div><div class="v">$7,35 billones<small>gastos previstos</small></div></div>
     </div>
-    <div class="tarjeta"><h3 class="l">Cómo llega</h3><p>Con <b>dictamen de la comisión de Hacienda</b>, que le hizo cambios a varios artículos. En la misma sesión se tratan <b>prórrogas de leyes de emergencia</b>.</p></div>
-    <div class="tarjeta"><h3 class="l">La discusión</h3><p>La oposición cuestiona las <b>facultades que se le dan al Ejecutivo</b> y la presión tributaria. El oficialismo defiende el equilibrio de las cuentas.</p></div>
+    <div class="tarjeta"><h3>Cómo llega</h3><p>Con <b>dictamen de la comisión de Hacienda</b>, que cambió varios artículos. También se votan <b>prórrogas de leyes de emergencia</b>.</p></div>
+    <div class="tarjeta"><h3>La discusión</h3><p>La oposición cuestiona las <b>facultades que se le dan al Ejecutivo</b> y la presión tributaria.</p></div>
   </div>
-  <div class="pie"><div class="fuentes">Fuentes: La Gaceta, Tucumán Despierta, Tucumán a las 7, Enterate Noticias y Contexto Tucumán.</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">Legislatura de Tucumán</span><span class="h">RUIDO TV</span></div>
 </section>
 
 <!-- 09 POLICIALES -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">9/14</span></div></div>
-  <div class="titulo">Policiales</div>
+  <div class="foto" style="min-height:300px; background: linear-gradient(135deg,#3a0c1f,#0A0A0A)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">9/14</span></div></div>
+  <div class="tema" style="color:var(--magenta)">Policiales</div>
+  <div class="titulo">Justicia por <span style="color:var(--magenta)">Constanza</span></div>
   <div class="cuerpo">
-    <div class="tarjeta alerta"><h3>Femicidio en Burruyacú</h3><p><b>Constanza Navarro</b>, de 22 años, fue asesinada a balazos el viernes 4 al mediodía, cuando volvía de trabajar. Detuvieron a su <b>expareja, de 30 años</b>, que después se disparó y está internado en estado crítico.</p></div>
-    <div class="tarjeta"><h3 class="l">Caso Toranzo: un detenido</h3><p>La Policía detuvo a <b>Laionel Lencina</b>, acusado del homicidio de Osvaldo “Coco” Toranzo en Manantial Sur. Estaba prófugo.</p></div>
+    <div class="victima">
+      <div class="retrato" id="foto-constanza">Espacio para la foto de Constanza</div>
+      <div><h3>Femicidio en Burruyacú</h3><p><b>Constanza Navarro</b>, de 22 años, era <b>brigadista de Defensa Civil</b> y combatía incendios forestales en Burruyacú. El viernes 4 al mediodía, cuando volvía de trabajar, su <b>expareja</b> la mató a balazos. El acusado, de 30 años, se disparó después y está internado en estado crítico.</p></div>
+    </div>
+    <div class="tarjeta"><h3>Caso Toranzo: un detenido</h3><p>Detuvieron a <b>Laionel Lencina</b>, acusado del homicidio de Osvaldo “Coco” Toranzo en Manantial Sur. Estaba prófugo.</p></div>
     <div class="ayuda">
-      <div class="tel"><b>144</b><span>Violencia de género · gratis, las 24 horas</span></div>
+      <div class="tel"><b>144</b><span>Violencia de género<br>gratis, las 24 horas</span></div>
       <div class="tel"><b>911</b><span>Emergencias</span></div>
     </div>
   </div>
-  <div class="pie"><div class="fuentes">Fuentes: La Nación, El Tribuno, Notife y Plan B Noticias (femicidio); Contexto Tucumán y Diario Panorama (caso Toranzo).</div><div class="marca">RUIDO TV</div></div>
 </section>
 
 <!-- 10 FERIADO -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">10/14</span></div></div>
-  <div class="titulo">Fin de semana <span class="l">XXL</span></div>
-  <div class="bajada">Hoy es <b>día no laborable</b> (cada empleador decide si se trabaja). Mañana es <b>feriado nacional</b>.</div>
+  <div class="foto" style="background-image:url(fotos/feriado.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">10/14</span></div></div>
+  <div class="tema">Lunes no laborable · martes feriado</div>
+  <div class="titulo">¿Qué abre <span class="l">y qué no?</span></div>
   <div class="cuerpo">
     <table class="tabla">
       <tr><th></th><th class="h">Hoy lun 7</th><th class="mm">Mañana mar 8</th></tr>
-      <tr><td>Comercios</td><td><span class="ok">Abren</span> normal</td><td>Apertura <span class="no">reducida</span>: sobre todo rubros de fiestas</td></tr>
+      <tr><td>Comercios</td><td><span class="ok">Abren</span> normal</td><td>Apertura <span class="no">reducida</span>, sobre todo rubros de fiestas</td></tr>
       <tr><td>Colectivos</td><td>Frecuencia de domingo</td><td>Frecuencia de domingo</td></tr>
-      <tr><td>Basura</td><td><span class="ok">Recolección</span> normal</td><td><span class="no">No pasa.</span> Sacá las bolsas el miércoles</td></tr>
-      <tr><td>Bancos</td><td><span class="no">Cerrados</span></td><td><span class="no">Cerrados</span></td></tr>
-      <tr><td>Municipalidad</td><td>Sin atención al público</td><td>Sin atención al público</td></tr>
+      <tr><td>Basura</td><td><span class="ok">Pasa</span> normal</td><td><span class="no">No pasa.</span> Sacá las bolsas el miércoles</td></tr>
+      <tr><td>Bancos</td><td><span class="no">Cerrados</span></td><td><span class="no">Cerrados</span> · abren el miércoles</td></tr>
+      <tr><td>Municipalidad</td><td>Sin atención</td><td>Sin atención</td></tr>
       <tr><td>Mercado Dorrego</td><td>9 a 15.30 y 18 a 21</td><td><span class="no">Cerrado</span></td></tr>
     </table>
   </div>
-  <div class="pie"><div class="fuentes">San Miguel de Tucumán. Fuentes: Municipalidad de San Miguel de Tucumán, La Gaceta, Tucumán24 y LV12 (servicios y comercio); El Litoral, Infocielo y Agrofy (bancos: reabren el miércoles 9).</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">San Miguel de Tucumán</span><span class="h">RUIDO TV</span></div>
 </section>
 
-<!-- 11 HORARIOS ÚTILES -->
+<!-- 11 HORARIOS -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">11/14</span></div></div>
-  <div class="titulo">Horarios <span class="l">útiles</span></div>
-  <div class="bajada">Lunes 7 y martes 8, en la Capital.</div>
-  <div class="cuerpo" style="gap:14px">
-    <div class="item"><div class="h">24 h</div><div class="t"><b>Asistencia Pública</b><span>Chacabuco 239 · guardias de emergencia, sin consultorios. Llevá DNI.</span></div></div>
-    <div class="item"><div class="h">8 a 12<small>y 15 a 18</small></div><div class="t"><b>Cementerios</b><span>Norte, Oeste y Jardín · sin trámites administrativos</span></div></div>
-    <div class="item"><div class="h">9 a 12.30<small>y 15 a 18.30</small></div><div class="t"><b>Museos municipales</b><span>Casa Natal de Mercedes Sosa, Museo de la Industria Azucarera y Casa Belgraniana. La Casa Museo de la Ciudad está cerrada.</span></div></div>
-    <div class="item"><div class="h">8 a 20</div><div class="t"><b>Información turística</b><span>Congreso 141</span></div></div>
-    <div class="item" style="border-color:var(--lima)"><div class="h">17.30 a 21.30</div><div class="t"><b>Ojo: cambia el horario de los comercios</b><span>Desde el lunes 14 de diciembre y hasta el 13 de febrero, el turno tarde es de 17.30 a 21.30.</span></div></div>
-  </div>
-  <div class="pie"><div class="fuentes">Fuentes: Municipalidad de San Miguel de Tucumán y La Gaceta (servicios); Cámara de Comercio vía Los Primeros y LV12 (horario de verano).</div><div class="marca">RUIDO TV</div></div>
-</section>
-
-<!-- 12 AGENDA NAVIDEÑA -->
-<section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">12/14</span></div></div>
-  <div class="titulo">Sale <span class="l">arbolito</span></div>
-  <div class="bajada">El 8 de diciembre es la fecha tradicional para armar el árbol. Todo esto es <b>gratis</b>.</div>
+  <div class="foto" style="background-image:url(fotos/horarios.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">11/14</span></div></div>
+  <div class="tema">Para tener a mano</div>
+  <div class="titulo">Horarios <span class="l">del finde largo</span></div>
   <div class="cuerpo" style="gap:12px">
-    <div class="seccion">Hoy, lunes 7</div>
-    <div class="item"><div class="h">Desde 18</div><div class="t"><b>Ferias en los parques</b><span>9 de Julio (Soldati al 300), Avellaneda y El Provincial (Av. Roca y Chacabuco)</span></div></div>
-    <div class="seccion">Mañana, martes 8</div>
-    <div class="item"><div class="h">15 a 23</div><div class="t"><b>Mercado Navideño</b><span>Plaza Independencia, sobre 24 de Septiembre</span></div></div>
-    <div class="item"><div class="h">20</div><div class="t"><b>Inauguración del Paseo Navideño</b><span>Calle Congreso, primera cuadra · cierra la Banda Municipal</span></div></div>
-    <div class="item"><div class="h">20</div><div class="t"><b>Inauguración del pesebre</b><span>Plaza Temática, San Lorenzo y Congreso</span></div></div>
-    <div class="item" style="border-color:var(--lima)"><div class="h">20.30</div><div class="t"><b>Se enciende el árbol del Lago San Miguel</b><span>Parque 9 de Julio · con el coro Vocálica</span></div></div>
+    <div class="item"><div class="h">24 h</div><div class="t"><b>Asistencia Pública</b><span>Chacabuco 239 · guardias, sin consultorios. Llevá DNI.</span></div></div>
+    <div class="item"><div class="h">8 a 12<small>y 15 a 18</small></div><div class="t"><b>Cementerios</b><span>Norte, Oeste y Jardín</span></div></div>
+    <div class="item"><div class="h">9 a 12.30<small>y 15 a 18.30</small></div><div class="t"><b>Museos municipales</b><span>Casa Natal de Mercedes Sosa, Industria Azucarera y Casa Belgraniana</span></div></div>
+    <div class="item"><div class="h">8 a 20</div><div class="t"><b>Información turística</b><span>Congreso 141</span></div></div>
+    <div class="item destacado"><div class="h">Desde el 14</div><div class="t"><b>Cambia el horario de los comercios</b><span>Turno tarde de 17.30 a 21.30, hasta el 13 de febrero</span></div></div>
   </div>
-  <div class="pie"><div class="fuentes">Fuentes: Municipalidad de San Miguel de Tucumán, La Gaceta y Tucumán24.</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">Lunes 7 y martes 8 · Capital</span><span class="h">RUIDO TV</span></div>
+</section>
+
+<!-- 12 NAVIDAD -->
+<section class="placa">
+  <div class="foto" style="background-image:url(fotos/agenda.jpg)"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">12/14</span></div></div>
+  <div class="tema">Gratis · al aire libre</div>
+  <div class="titulo">Tucumán se pone <span class="l">navideño</span></div>
+  <div class="cuerpo" style="gap:10px">
+    <div class="seccion">Hoy, lunes 7</div>
+    <div class="item"><div class="h">Desde 18</div><div class="t"><b>Ferias en los parques</b><span>9 de Julio, Avellaneda y El Provincial</span></div></div>
+    <div class="seccion">Mañana, martes 8</div>
+    <div class="item"><div class="h">15 a 23</div><div class="t"><b>Mercado Navideño</b><span>Plaza Independencia</span></div></div>
+    <div class="item"><div class="h">20</div><div class="t"><b>Paseo Navideño y pesebre</b><span>Calle Congreso primera cuadra y Plaza Temática</span></div></div>
+    <div class="item destacado"><div class="h">20.30</div><div class="t"><b>Se enciende el árbol del Lago San Miguel</b><span>Parque 9 de Julio · con el coro Vocálica</span></div></div>
+  </div>
+  <div class="firma"><span class="s">Plaza Independencia</span><span class="h">RUIDO TV</span></div>
 </section>
 
 <!-- 13 SHOWS -->
 <section class="placa">
-  <div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><div class="der"><span class="etiqueta">ARRANQUE DE SEMANA</span><span class="num">13/14</span></div></div>
-  <div class="titulo">Shows de <span class="l">la semana</span></div>
-  <div class="bajada">Para agendar. Confirmá horario y entradas antes de ir.</div>
-  <div class="cuerpo" style="gap:12px" id="shows">
-    <div class="item" style="border-color:var(--lima)"><div class="h">Vie 11<small>21 h</small></div><div class="t"><b>Megaconcierto de Navidad de la UNT</b> <span class="gratis">GRATIS</span><span>Pedro Aznar y Teresa Parodi con la Orquesta Sinfónica de la UNT. Palacio de los Deportes (parque 9 de Julio). Entrada libre, con aporte solidario.</span></div></div>
-    <div class="item"><div class="h">Vie 11<small>21 h</small></div><div class="t"><b>Un mundo en canciones</b><span>Coro de Niños del Ente Cultural. Teatro Orestes Caviglia (San Martín 251). Entradas en culturadetucuman.entradanet.com</span></div></div>
-    <div class="item"><div class="h">Sáb 12<small>21 h</small></div><div class="t"><b>El Cascanueces</b><span>Ballet y Orquesta Estables de la Provincia. Teatro San Martín. Promoción 2x1.</span></div></div>
-    <div class="item"><div class="h">Dom 13<small>20 h</small></div><div class="t"><b>El Cascanueces</b><span>Última función. Teatro San Martín.</span></div></div>
-    <div class="item"><div class="h">Sáb 12<small>hora a confirmar</small></div><div class="t"><b>Para ver por TV: River vs. Rosario Central</b><span>La final del Clausura, desde La Plata.</span></div></div>
+  <div class="foto" style="background-image:url(fotos/shows.jpg); background-position: center 30%"><div class="cabecera"><img src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV"><span class="num">13/14</span></div></div>
+  <div class="tema">Salidas</div>
+  <div class="titulo">Shows <span class="l">para agendar</span></div>
+  <div class="cuerpo" style="gap:12px">
+    <div class="item destacado"><div class="h">Vie 11<small>21 h</small></div><div class="t"><b>Megaconcierto de Navidad de la UNT</b> <span class="gratis">GRATIS</span><span>Pedro Aznar y Teresa Parodi con la Sinfónica de la UNT. Palacio de los Deportes.</span></div></div>
+    <div class="item"><div class="h">Vie 11<small>21 h</small></div><div class="t"><b>Un mundo en canciones</b><span>Coro de Niños del Ente Cultural · Teatro Orestes Caviglia</span></div></div>
+    <div class="item"><div class="h">Sáb 12<small>y dom 13</small></div><div class="t"><b>El Cascanueces</b><span>Ballet y Orquesta Estables · Teatro San Martín · sáb 21 h, dom 20 h</span></div></div>
   </div>
-  <div class="pie"><div class="fuentes">Fuentes: UNT, LV12, Contexto Tucumán, Los Primeros y La Gaceta (Megaconcierto); Ente Cultural y agenda El Tucumano (Caviglia); LV12 y agenda El Tucumano (Cascanueces).</div><div class="marca">RUIDO TV</div></div>
+  <div class="firma"><span class="s">En la foto: Pedro Aznar · Confirmá entradas antes de ir</span><span class="h">RUIDO TV</span></div>
 </section>
 
 <!-- 14 CIERRE -->
 <section class="placa cierre">
-  <div class="check"><svg width="90" height="90" viewBox="0 0 90 90"><path d="M18 47l18 18 36-40" stroke="#0A0A0A" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-  <div class="ya">Ya estás<br><span class="l">al día</span></div>
-  <div class="txt">Si te sirvió, <b>compartilo</b> en tu historia o <b>mandáselo</b> a alguien a quien le pueda interesar.</div>
-  <img class="logo-grande" src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png" alt="RUIDO TV">
+  <div class="ya">Eso fue<br>todo por hoy</div>
+  <div class="txt">¿Te sirvió? <b>Guardalo</b> para tenerlo a mano y <b>pasáselo</b> a quien lo necesite.</div>
+  <div class="acciones"><span>Guardar</span><span>Compartir</span><span>Seguir</span></div>
+  <img class="logo-grande" src="../../../marca/02-logos/v1/logo-principal-transparente-para-fondo-claro.png" alt="RUIDO TV">
   <div class="eslogan">Hacemos ruido.</div>
 </section>
 
