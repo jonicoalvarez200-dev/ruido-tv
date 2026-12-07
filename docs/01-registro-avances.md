@@ -41,3 +41,4 @@
 - El sitio del SMN no se pudo leer de forma automática y la EEAOC no tenía pronóstico publicado: el clima se armó con cinco fuentes, mostrando rangos.
 - No se publicó: espera aprobación.
 - v2 del carrusel, a pedido del dueño: sin fuentes en las placas, una foto por placa (Wikimedia Commons, con créditos en el texto de la publicación), sin la cuenta regresiva y con formato propio para que no se parezca a la síntesis de La Gaceta. Nueva placa "Tu semana de un vistazo". Falta la foto de Constanza Navarro (la manda el dueño; no se sube al repositorio).
+- v3 del carrusel: estilo propio más limpio (barra con logo, foto a lo ancho, títulos y datos con líneas finas, línea lima al pie), sin leyendas al pie ni notas internas, clima con los números del SMN, TV de la final, foto de Constanza aportada por el dueño (fuera del repositorio). 13 placas.

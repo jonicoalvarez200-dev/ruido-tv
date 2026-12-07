@@ -23,3 +23,4 @@
 | 2026-12-07 | El carrusel no copia el formato de la síntesis de La Gaceta (sin cuenta regresiva, cuadrícula ni sus títulos) | Pedido del dueño: contenido propio | Aprobada por el dueño |
 | 2026-12-07 | Fotos de Wikimedia Commons con licencia libre y créditos en el texto de la publicación | No usar fotos de diarios (tienen derechos) | Propuesta |
 | 2026-12-07 | Se puede usar la foto de la víctima en policiales si la aporta el dueño; no se sube al repositorio | Pedido del dueño; el repositorio es público | Aprobada por el dueño |
+| 2026-12-07 | Estilo de placas informativas: barra con logo, foto a lo ancho, volanta lima, título en Archivo Black, datos con líneas finas y línea lima al pie; sin notas internas en las placas | Pedido del dueño: más limpio, profesional y propio | Propuesta (v3, en revisión) |

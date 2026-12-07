@@ -19,3 +19,4 @@
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-07 | Carrusel "Arrancó la semana" (14 placas) | v1 | `redes/publicaciones/2026-12-07-arranque-de-semana/` | Borrador, sin aprobar ni publicar |
 | 2026-12-07 | Carrusel "Arrancó la semana" (14 placas, con fotos y formato propio) | v2 | `redes/publicaciones/2026-12-07-arranque-de-semana/` | Borrador, sin aprobar ni publicar; falta foto de la placa 9 |
+| 2026-12-07 | Carrusel "Arrancó la semana" (13 placas, estilo limpio) | v3 | `redes/publicaciones/2026-12-07-arranque-de-semana/` | Borrador, sin aprobar ni publicar |

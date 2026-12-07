@@ -40,7 +40,7 @@
 - [ ] Sin empezar (ver `CLAUDE.md`)
 
 ## Redes — Carrusel "Arrancó la semana"
-- [ ] Revisar y aprobar el carrusel v2 del 07/12 (`redes/publicaciones/2026-12-07-arranque-de-semana/png/`) y el texto de la publicación
-- [ ] Mandar la foto de Constanza Navarro para la placa 9
+- [ ] Revisar y aprobar el carrusel v3 del 07/12 (`redes/publicaciones/2026-12-07-arranque-de-semana/png/`) y el texto de la publicación
+- [x] Foto de Constanza Navarro para la placa 9 (aportada por el dueño, fuera del repositorio)
 - [ ] Definir si se hace todos los lunes y en qué cuenta se publica
 - [ ] Sumar fútbol tucumano (Atlético y San Martín) cuando haya dos fuentes
