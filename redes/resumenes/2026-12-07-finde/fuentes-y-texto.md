@@ -21,16 +21,11 @@ Las placas y las fotos **no se suben al repositorio** (es público y tienen foto
 
 ## Verificación por placa (dato → fuente)
 
-### 02 Clima (un solo valor por día, sin rangos)
-- Sáb 5: 19°/27°, nublado → Quediario (05/12).
-- Dom 6: 20°/32° → SMN, citado por Examedia y Contexto.
-- Lun 7: 22°/34°, tormentas aisladas a la tarde → SMN, citado por LV12.
-- Mar 8: 18°/27° · Mié 9: 18°/31° · Jue 10: 21°/27° → tabla de pronóstico de LV12 (07/12). Lluvias martes y jueves: Cadena 3 y Detonados.
-- Se sacó el viernes 11 por no tener un dato propio.
-- El sitio del SMN no se pudo consultar en forma automática: conviene mirar smn.gob.ar el día que se publica y corregir si cambió.
-- https://www.lv12.com.ar/diciembre/todo-lo-que-tenes-que-saber-antes-salir-casa-n207694
-- https://quediario.com.ar/2026/12/05/fin-de-semana-largo-en-tucuman-cuando-llegan-las-tormentas-y-que-temperatura-se-espera
-- https://www.contextotucuman.com/nota/430336/como-estara-el-tiempo-en-tucuman-durante-el-fin-de-semana-largo.html
+### 02 Clima — fuente: SMN (smn.gob.ar, San Miguel de Tucumán)
+- Pronóstico de lunes 7 a domingo 13: capturas del sitio del SMN que mandó el dueño el 07/12 a las 8.45.
+  - Lun 7: 34°/22°, tormentas tarde y noche (10–40 %). Mar 8: 27°/22°, tormentas (40–70 % a la mañana). Mié 9: 30°/20°. Jue 10: 29°/21°. Vie 11: 27°/22°, nublado. Sáb 12: 29°/21°. Dom 13: 26°/22°.
+- El finde que pasó: sáb 5 máx 27° (Quediario) y dom 6 máx 32° (SMN, citado por Examedia y Contexto).
+- Los íconos los dibujamos nosotros con los colores de la marca, según el estado del cielo que informa el SMN.
 
 ### 03 Política — Corte y reelección de Jaldo
 - Viernes 4: la Corte (Rosatti, Rosenkrantz, Lorenzetti) declaró su competencia originaria sobre la demanda contra el art. 90. Demandantes: Cambia Tucumán, PRO, Fuerza Republicana (Creo desistió el 9/11). No decidió el fondo. 10 días hábiles para el informe. Listas: 9/4/2027; elección: 9/5/2027.

@@ -86,28 +86,52 @@ S.append(
     f'{pie("Deslizá →")}</section>'
 )
 
-# 02 CLIMA (con gráfico de la semana)
-dias = [
-    ("SÁB 5", "19°", "27°", "Nublado y agradable", 27, False),
-    ("DOM 6", "20°", "32°", "Sol fuerte: el día más caluroso", 32, False),
-    ("LUN 7", "22°", "34°", "Calor y tormentas aisladas a la tarde", 34, True),
-    ("MAR 8", "18°", "27°", "Refresca, con lluvias", 27, True),
-    ("MIÉ 9", "18°", "31°", "Vuelve el calor", 31, False),
-    ("JUE 10", "21°", "27°", "Lluvias por momentos", 27, True),
+# 02 CLIMA — datos del SMN (smn.gob.ar, San Miguel de Tucumán, consultado el 07/12)
+def _sol(cx, cy, r=13):
+    rayos = "".join(
+        f'<line x1="{cx+(r+6)*c:.1f}" y1="{cy+(r+6)*s:.1f}" x2="{cx+(r+12)*c:.1f}" y2="{cy+(r+12)*s:.1f}" '
+        f'stroke="#FFD21F" stroke-width="5" stroke-linecap="round"/>'
+        for c, s in [(1,0),(-1,0),(0,-1),(0,1),(.71,-.71),(-.71,-.71),(.71,.71),(-.71,.71)])
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#FFD21F"/>' + rayos
+
+def _nube(color, dx=0, dy=0, s=1):
+    return (f'<g transform="translate({dx} {dy}) scale({s})" fill="{color}">'
+            '<circle cx="32" cy="54" r="14"/><circle cx="52" cy="44" r="19"/><circle cx="70" cy="56" r="12"/>'
+            '<rect x="32" y="52" width="38" height="16"/></g>')
+
+def _gotas(xs):
+    return "".join(f'<line x1="{x}" y1="76" x2="{x-6}" y2="90" stroke="#7FD3FF" stroke-width="5" stroke-linecap="round"/>' for x in xs)
+
+RAYO = '<path d="M54 66 42 84h10l-6 14 18-21H54l6-11z" fill="#D7FF1F"/>'
+ICONOS = {
+    "sol-nube": _sol(34, 30) + _nube("#F2F2F2", 10, 8, .9),
+    "nube": _nube("#8C8C8C", -10, -10, .85) + _nube("#F2F2F2", 4, 4, .92),
+    "lluvia": _nube("#D9D9D9") + _gotas((38, 54, 70)),
+    "tormenta": _nube("#9A9A9A") + _gotas((34, 76)) + RAYO,
+}
+def icono(k):
+    return f'<svg class="ico" viewBox="0 0 100 100" width="80" height="80">{ICONOS[k]}</svg>'
+
+dias = [  # (día, ícono, máx, mín, texto, lluvia)
+    ("LUN 7", "tormenta", 34, 22, "Calor y tormentas desde la tarde", "10–40%"),
+    ("MAR 8", "tormenta", 27, 22, "Tormentas, más fuertes a la mañana", "hasta 70%"),
+    ("MIÉ 9", "sol-nube", 30, 20, "Nublado, después sale el sol", ""),
+    ("JUE 10", "sol-nube", 29, 21, "Parcialmente nublado", ""),
+    ("VIE 11", "nube", 27, 22, "Nublado", ""),
+    ("SÁB 12", "sol-nube", 29, 21, "Sol y algunas nubes", ""),
+    ("DOM 13", "sol-nube", 26, 22, "Parcialmente nublado", ""),
 ]
 filas = ""
-for d, mn, mx, txt, v, lluvia in dias:
-    pct = (v - 20) / 15 * 100
-    gota = '<i class="gota"></i>' if lluvia else ""
-    filas += (
-        f'<div class="dia"><b>{d}</b><div class="tbar"><span style="width:{pct:.0f}%"></span></div>'
-        f'<strong>{mx}</strong><small>{mn}</small><p>{gota}{txt}</p></div>'
-    )
+for d, ic, mx, mn, txt, ll in dias:
+    lluvia = f'<span class="ll">Lluvia {ll}</span>' if ll else ""
+    filas += (f'<div class="dia"><b>{d}</b>{icono(ic)}<strong>{mx}°</strong><small>{mn}°</small>'
+              f'<p>{txt}{lluvia}</p></div>')
 S.append(
-    f'<section class="slide">{bloque_foto(11, [("clima-c3.jpg","50% 60%")], alto=430)}{barra(2)}'
-    f'<div class="cuerpo" style="top:540px"><div class="tag">CLIMA</div>'
-    f'<h1>DEL HORNO <em>A LA TORMENTA</em></h1><div class="clima">{filas}</div>'
-    f'</div>{pie()}</section>'
+    f'<section class="slide">{bloque_foto(11, [("clima-c3.jpg","50% 60%")], alto=270)}{barra(2)}'
+    f'<div class="cuerpo" style="top:378px"><div class="tag">CLIMA</div>'
+    f'<h1>CALOR Y <em>TORMENTAS</em></h1>'
+    f'<div class="finde">EL FINDE QUE PASÓ <span>SÁB 5 · 27°</span><span>DOM 6 · 32°</span></div>'
+    f'<div class="clima">{filas}</div></div>{pie()}</section>'
 )
 
 # 03 POLÍTICA
@@ -219,13 +243,14 @@ li em{{font-weight:800}}
 .pie{{position:absolute;left:56px;right:56px;bottom:34px;display:flex;justify-content:space-between;font-weight:800;font-size:22px;letter-spacing:.04em;color:#9A9A9A;z-index:3}}
 .pie span:first-child{{color:#fff;font-family:Archivo;font-weight:400}}
 .clima{{display:flex;flex-direction:column;gap:10px}}
-.dia{{display:grid;grid-template-columns:150px 1fr 110px 70px 330px;align-items:center;gap:16px;border-bottom:1px solid #2A2A2A;padding:8px 0 14px}}
-.dia b{{font-family:Archivo;font-weight:400;font-size:32px}}
-.tbar{{height:16px;background:#2A2A2A}} .tbar span{{display:block;height:100%;background:linear-gradient(90deg,#D7FF1F,#FF3B8B)}}
-.dia strong{{font-family:Archivo;font-weight:400;font-size:42px;color:#D7FF1F;white-space:nowrap}}
-.dia small{{white-space:nowrap;font-size:26px;color:#9A9A9A;font-weight:600}}
-.dia p{{font-size:23px;line-height:1.2;color:#E8E8E8;display:flex;align-items:center;gap:8px}}
-.gota{{display:inline-block;flex:none;width:14px;height:14px;background:#7FD3FF;border-radius:0 50% 50% 50%;transform:rotate(45deg)}}
+.dia{{display:grid;grid-template-columns:150px 84px 92px 64px 1fr;align-items:center;gap:14px;border-bottom:1px solid #2A2A2A;padding:2px 0 4px}}
+.dia b{{font-family:Archivo;font-weight:400;font-size:30px}}
+.dia strong{{font-family:Archivo;font-weight:400;font-size:44px;color:#D7FF1F}}
+.dia small{{font-size:28px;color:#9A9A9A;font-weight:600}}
+.dia p{{font-size:24px;line-height:1.2;color:#E8E8E8}}
+.ll{{display:block;font-size:20px;font-weight:800;color:#7FD3FF;margin-top:2px}}
+.finde{{display:flex;gap:14px;align-items:center;font-weight:800;font-size:20px;letter-spacing:.1em;color:#9A9A9A;margin:-6px 0 14px}}
+.finde span{{border:2px solid #D7FF1F;color:#fff;padding:5px 12px;letter-spacing:.04em;font-size:22px}}
 .agenda{{display:flex;flex-direction:column;gap:12px}}
 .ev{{display:grid;grid-template-columns:290px 1fr;gap:20px;align-items:start;border-left:6px solid #D7FF1F;padding:6px 0 6px 18px;background:linear-gradient(90deg,#161616,transparent)}}
 .cuando b{{display:block;font-family:Archivo;font-weight:400;font-size:26px;line-height:1.1}}

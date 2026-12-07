@@ -41,4 +41,5 @@
 - Carrusel de 11 placas 1080x1350: portada, clima, política, femicidio, policiales, seguridad, deportes, bolsillo, otras noticias (clásico, drones UNT, Ruta 9; agregada a pedido del dueño), agenda y cierre. Estilo nuevo: "la foto cortada por el ruido" (borde en forma de onda de sonido).
 - A pedido del dueño se usó la foto de la víctima (Constanza Navarro), con #NiUnaMenos y la Línea 144.
 - Texto para publicar, verificación dato por dato y origen de cada foto: `redes/resumenes/2026-12-07-finde/fuentes-y-texto.md`. Las placas y fotos no se suben al repositorio.
+- Clima rehecho con el pronóstico oficial del SMN (capturas del dueño), lunes 7 a domingo 13, con íconos propios. Sin notas al pie, a pedido del dueño.
 - **Sin publicar: esperando aprobación.**
