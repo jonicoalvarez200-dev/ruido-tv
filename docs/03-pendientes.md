@@ -42,4 +42,5 @@
 ## Efemérides (2026-12-07)
 - [ ] Aprobación del carrusel del 7/12 y publicación.
 - [ ] Armar un calendario de efemérides del mes (`redes/calendario/`) para preparar las placas con anticipación.
-- [ ] Convertir el carrusel en plantilla reutilizable (cambiar fechas, colores e ilustraciones sin tocar el diseño).
+- [ ] Convertir el carrusel en plantilla reutilizable (cambiar fechas, textos y fotos sin tocar el diseño).
+- [ ] Conseguir fotos propias de Tucumán (aeropuerto, comercios, distribuidoras) para tener banco de imágenes locales.

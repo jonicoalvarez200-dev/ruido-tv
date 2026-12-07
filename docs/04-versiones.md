@@ -20,3 +20,4 @@
 
 ## Efemérides 2026-12-07 · v1 (2026-12-07)
 - `redes/efemerides/2026-12-07/placa-1..5.png` + `carrusel.html` + `exportar.js` + `texto-publicacion.md`. Estado: borrador para aprobar.
+- **v2 (2026-12-07):** fotos reales (Commons) y estilo del resumen del finde. `placa-01..05.png`, `generar.py`, `exportar.js`, `fotos/`. Reemplaza a la v1 (ilustraciones), descartada por el dueño.

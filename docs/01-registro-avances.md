@@ -37,3 +37,4 @@
 
 ## 2026-12-07
 - Primera publicación de efemérides: carrusel de 5 placas para el Día Internacional de la Aviación Civil y el Día del Distribuidor Mayorista (`redes/efemerides/2026-12-07/`). Portada con título en diagonal, una placa de saludo y una de historia por cada fecha. Texto del posteo y fuentes en `texto-publicacion.md`. Pendiente de aprobación; no se publicó.
+- **v2 del carrusel de efemérides (mismo día):** el dueño no aprueba piezas sin imágenes reales. Se rehizo con fotos libres de Wikimedia Commons y con el estilo de la placa del clima del resumen del finde (líneas de TV sobre la foto, bordes irregulares de onda de sonido en lima). Portada: avión arriba, camión de reparto abajo y banda diagonal con bordes de onda. Se generan con `generar.py` + `exportar.js`.

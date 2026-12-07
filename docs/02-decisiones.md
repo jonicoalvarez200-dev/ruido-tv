@@ -24,3 +24,5 @@
 - Formato: carrusel 1080x1350. Placa 1 portada ("Hoy saludamos en su día", banda lima en diagonal, una fecha de cada lado); después, por cada fecha, una placa de saludo y una de historia (con 2 fechas = 5 placas).
 - Cada fecha tiene un color propio para distinguirla; el lima sigue siendo el de la marca. Ilustraciones propias en vector, sin fotos de terceros.
 - Datos históricos con fuente anotada; si la fuente es débil, se redacta con cuidado.
+- **Regla del dueño (2026-12-07): todas las piezas llevan imágenes reales**, nada de dibujos. Fotos propias o con licencia libre (Wikimedia Commons), con el autor nombrado en el texto del posteo.
+- **Estilo fijo para redes:** el del resumen del finde (barra con logo arriba, foto real con líneas de TV, borde inferior en onda de sonido lima de picos irregulares, contenido sobre negro, "Hacemos ruido." al pie). Mantenerlo siempre.
