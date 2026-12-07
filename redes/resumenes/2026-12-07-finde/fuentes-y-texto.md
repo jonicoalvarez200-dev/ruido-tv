@@ -10,12 +10,30 @@ Las placas y las fotos **no se suben al repositorio** (es público y tienen foto
 
 ---
 
-## Texto para la publicación (propuesta)
+## Texto para la publicación de Instagram (v2)
 
-> EL FINDE EN TUCUMÁN, EN 11 PLACAS 📡
-> La Corte se mete en la reelección de Jaldo, el femicidio de Constanza en Burruyacu, un muerto en La Bombilla, oro tucumano en Paraguay, la mesa navideña más cara y todo lo que se viene esta semana.
-> Deslizá ➡️ y contanos qué pasó en tu barrio.
-> #Tucumán #RuidoTV #HacemosRuido #NiUnaMenos
+```
+EL FINDE EN TUCUMÁN 📡 Todo lo que pasó, en 11 placas.
+
+🌩️ Calor y tormentas: el lunes llega a 34° y el martes se larga.
+⚖️ La Corte Suprema se mete en la reelección de Jaldo.
+🕯️ Mataron a Constanza, brigadista de Burruyacu. Tenía 22 años.
+🚨 Un muerto en La Bombilla y un joven apuñalado en Trancas.
+👮 5.000 policías para las fiestas y una estafa millonaria con encomiendas.
+🥇 Oro tucumano: Valentina Velárdez y Joaquín Cisneros, campeones.
+🛒 La mesa navideña, 21% más cara.
+⚽ ¿Vuelve el clásico Atlético – San Martín?
+🎭 La agenda: teatro, Cascanueces, Eruca Sativa y lluvia de estrellas.
+
+Deslizá ➡️ y contanos en los comentarios qué pasó en tu barrio.
+Guardalo para tener la agenda a mano y compartilo con quien no se quiere perder nada.
+
+Justicia por Coti. #NiUnaMenos
+
+RUIDO TV · Hacemos ruido.
+
+#Tucumán #SanMiguelDeTucumán #NoticiasTucumán #RuidoTV #HacemosRuido #ResumenSemanal #NiUnaMenos
+```
 
 ---
 
