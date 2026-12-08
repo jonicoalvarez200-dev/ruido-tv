@@ -18,7 +18,7 @@
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-08 | Carrusel noticias + clima (8/12) | v1 | (borrado) | Rechazado: sin fotos |
-| 2026-12-08 | Carrusel noticias + clima (8/12) | v2 | `redes/resumenes/2026-12-08-feriado/` | Borrador, esperando aprobación |
+| 2026-12-08 | Carrusel noticias + clima (8/12) | v2 | `redes/resumenes/2026-12-08-feriado/` | Aprobado; lo publica el dueño |
 | 2026-12-08 | Carrusel efemérides (8/12) | v1 | (borrado) | Rechazado: sin fotos |
-| 2026-12-08 | Carrusel efemérides (8/12) | v2 | `redes/efemerides/2026-12-08/` | Borrador, esperando aprobación |
+| 2026-12-08 | Carrusel efemérides (8/12) | v2 | `redes/efemerides/2026-12-08/` | Aprobado; lo publica el dueño |
 | 2026-12-08 | Plantilla de estilo para carruseles | v1 | `redes/plantillas/estilo_ruido.py` | Basada en el estilo aprobado del 7/12 |

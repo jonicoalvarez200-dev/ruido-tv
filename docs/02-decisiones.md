@@ -22,7 +22,7 @@
 ## 2026-12-08 — Reglas para carruseles (juntadas de las ramas del 7/12 + lo de hoy)
 - **Toda pieza lleva imágenes reales.** Nada de placas solo con texto.
 - **Fotos:** Wikimedia Commons (licencia libre) cuando hay una que coincida con el tema; si no hay o no coincide, la foto que usa el medio en la nota (el dueño asume el riesgo). Las fotos de medios no se suben al repositorio.
-- **Estilo fijo, siempre:** el de las efemérides del 7/12 (barra con logo, foto real con líneas de TV, borde en onda de sonido lima, contenido sobre negro, "Hacemos ruido." al pie). Plantilla: `redes/plantillas/estilo_ruido.py`.
+- **Estilo fijo, siempre (aprobado de nuevo el 08/12 con los carruseles v2):** el de las efemérides del 7/12 (barra con logo, foto real con líneas de TV, borde en onda de sonido lima, contenido sobre negro, "Hacemos ruido." al pie). Plantilla: `redes/plantillas/estilo_ruido.py`.
 - **Noticias:** generales (Tucumán + país + deportes), como el carrusel del lunes 7. Cada dato confirmado en al menos 2 medios. Sin fuentes ni notas al pie en las placas: van en el archivo de fuentes de cada carrusel.
 - **Efemérides:** portada en diagonal y, por cada fecha, una placa de saludo y una de "¿por qué hoy?".
 - Texto de la publicación: gancho en la primera línea, un pedido concreto, máximo 5 hashtags, créditos de fotos al final.

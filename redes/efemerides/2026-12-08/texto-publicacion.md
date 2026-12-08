@@ -1,4 +1,4 @@
-# Efemérides del martes 8/12 — v2, BORRADOR (sin publicar)
+# Efemérides del martes 8/12 — v2, APROBADO (lo publica el dueño)
 
 6 placas 1080x1350. Estilo fijo (`redes/plantillas/estilo_ruido.py`). Regenerar: `python3 generar.py && node ../../plantillas/exportar_carrusel.js .`
 `fotos/arbolito.jpg` (La Nación) y los PNG no están en el repositorio: quedan en Google Drive.

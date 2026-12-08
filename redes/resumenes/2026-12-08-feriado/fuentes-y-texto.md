@@ -1,4 +1,4 @@
-# Noticias del martes 8/12 (feriado) + clima — v2, BORRADOR (sin publicar)
+# Noticias del martes 8/12 (feriado) + clima — v2, APROBADO (lo publica el dueño)
 
 7 placas 1080x1350. Estilo fijo (`redes/plantillas/estilo_ruido.py`). Regenerar: `python3 generar.py && node ../../plantillas/exportar_carrusel.js .`
 **Las fotos de medios y los PNG no están en el repositorio** (es público): quedan en Google Drive.

@@ -41,4 +41,4 @@
 - Noticias generales (como el lunes), 7 placas: `redes/resumenes/2026-12-08-feriado/`. Clima (alerta SMN), Virgen del Valle, final River–Central del sábado, Milei, Silvio Nava. Se sacaron el paro docente, la avenida Roca y los operativos (una sola fuente).
 - Efemérides, 6 placas: `redes/efemerides/2026-12-08/`. Inmaculada Concepción, armado del arbolito (pedido del dueño) y "un día como hoy".
 - Fotos: Wikimedia Commons cuando hay una que coincida; si no, la foto de la nota del medio (pedido del dueño). Las fotos de medios y los PNG no se suben al repositorio.
-- **Sin publicar: esperando aprobación.**
+- **Aprobados por el dueño (v2).** Los publica él.
