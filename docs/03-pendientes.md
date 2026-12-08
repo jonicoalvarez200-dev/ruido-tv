@@ -40,5 +40,6 @@
 - [ ] Sin empezar (ver `CLAUDE.md`)
 
 ## Redes (contenido diario)
-- [ ] Aprobar y publicar los carruseles del 8/12 (noticias + clima, efemérides): `redes/carruseles/2026-12-08/`
-- [ ] Definir si los carruseles diarios pasan a ser una plantilla fija
+- [ ] Aprobar y publicar los carruseles del 8/12: `redes/resumenes/2026-12-08-feriado/` y `redes/efemerides/2026-12-08/`
+- [ ] Subir a Google Drive las fotos de medios y los PNG (no van al repositorio)
+- [ ] Unir a `main` las ramas del 7/12 (efemérides, arranque de semana, resumen del finde): ahí están reglas que los chats nuevos no ven

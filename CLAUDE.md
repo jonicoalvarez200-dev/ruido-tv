@@ -13,7 +13,8 @@ Brief completo del dueño del proyecto: `docs/00-brief.md`. Leerlo antes de trab
    - `docs/02-decisiones.md` (qué se decidió y por qué)
    - `docs/03-pendientes.md` (qué falta)
    - `docs/04-versiones.md` (versiones de entregables)
-5. Escribir en español rioplatense (vos), claro y sin jerga técnica innecesaria.
+5. **Piezas para redes SIEMPRE con imágenes reales** (fotos reales del tema, con crédito). Nunca entregar placas solo con texto.
+6. Escribir en español rioplatense (vos), claro y sin jerga técnica innecesaria.
 
 ## Etapas (ver estado en docs/03-pendientes.md)
 1 Concepto y nombre · 2 Identidad visual · 3 UX · 4 Web · 5 Panel admin · 6 OBS y plataformas · 7 Automatización · 8 Comercial · 9 Pruebas y lanzamiento · 10 Expansión

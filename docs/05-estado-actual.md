@@ -48,5 +48,6 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 6. **El repositorio es PÚBLICO:** pasarlo a privado antes de cargar contratos, precios o datos de clientes. Las fotos de personas no se suben al repositorio.
 
 ## Cómo trabajar
+- **Regla del dueño: las piezas para redes llevan SIEMPRE imágenes reales.** Nada de placas solo con texto. Estilo fijo y reglas de carruseles: `docs/02-decisiones.md` (2026-12-08) y plantilla `redes/plantillas/estilo_ruido.py`.
 - Seguir `CLAUDE.md`: pedir aprobación antes de los cambios grandes, nada de datos inventados, costos mínimos y registro al día.
 - Video y audio pesado van a Google Drive, no al repositorio.

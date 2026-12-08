@@ -35,5 +35,10 @@
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
 
-## 2026-12-08 — Carruseles del día (noticias + clima, efemérides)
-- Se armaron 2 carruseles de 8 placas (1080x1350) con la identidad v1: noticias de Tucumán + clima (alerta amarilla del SMN) y efemérides del 8 de diciembre. Con textos sugeridos y fuentes: `redes/carruseles/2026-12-08/`. **Borrador, sin publicar: esperando aprobación.**
+## 2026-12-08 — Carruseles del día: noticias + clima y efemérides
+- v1 (solo texto, sin fotos): **rechazada por el dueño**. Ya había dicho el 7/12 que no acepta piezas sin imágenes reales; esa regla estaba en otras ramas y no había llegado a `main`. Se borró.
+- v2 con el estilo fijo de las efemérides del 7/12 (foto real, líneas de TV, borde en onda lima). Ese estilo ahora es una plantilla común: `redes/plantillas/estilo_ruido.py` + `exportar_carrusel.js`.
+- Noticias generales (como el lunes), 7 placas: `redes/resumenes/2026-12-08-feriado/`. Clima (alerta SMN), Virgen del Valle, final River–Central del sábado, Milei, Silvio Nava. Se sacaron el paro docente, la avenida Roca y los operativos (una sola fuente).
+- Efemérides, 6 placas: `redes/efemerides/2026-12-08/`. Inmaculada Concepción, armado del arbolito (pedido del dueño) y "un día como hoy".
+- Fotos: Wikimedia Commons cuando hay una que coincida; si no, la foto de la nota del medio (pedido del dueño). Las fotos de medios y los PNG no se suben al repositorio.
+- **Sin publicar: esperando aprobación.**
