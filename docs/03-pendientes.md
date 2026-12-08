@@ -38,3 +38,7 @@
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
+
+## Redes (contenido diario)
+- [ ] Aprobar y publicar los carruseles del 8/12 (noticias + clima, efemérides): `redes/carruseles/2026-12-08/`
+- [ ] Definir si los carruseles diarios pasan a ser una plantilla fija

@@ -17,3 +17,5 @@
 | 2026-12-05 | Marco horizontal con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en OBS) |
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
+| 2026-12-08 | Carrusel noticias + clima (8/12) | v1 | `redes/carruseles/2026-12-08/noticias/` | Borrador, esperando aprobación |
+| 2026-12-08 | Carrusel efemérides (8/12) | v1 | `redes/carruseles/2026-12-08/efemerides/` | Borrador, esperando aprobación |

@@ -34,3 +34,6 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-08 — Carruseles del día (noticias + clima, efemérides)
+- Se armaron 2 carruseles de 8 placas (1080x1350) con la identidad v1: noticias de Tucumán + clima (alerta amarilla del SMN) y efemérides del 8 de diciembre. Con textos sugeridos y fuentes: `redes/carruseles/2026-12-08/`. **Borrador, sin publicar: esperando aprobación.**
