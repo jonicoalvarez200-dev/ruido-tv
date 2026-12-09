@@ -1,7 +1,7 @@
 # Efemérides del miércoles 9/12 — v1, BORRADOR (esperando aprobación)
 
 6 placas 1080x1350. Estilo fijo (`redes/plantillas/estilo_ruido.py`). Regenerar: `python3 generar.py && node ../../plantillas/exportar_carrusel.js .`
-Todas las fotos son de Wikimedia Commons (dominio público), así que pueden quedar en el repositorio. Los PNG van a Google Drive.
+Fotos de Wikimedia Commons (dominio público), salvo la de Independiente (Infobae), que no se sube al repositorio. Los PNG van a Google Drive.
 
 ## Texto para Instagram
 ¿Quién es el informático de tu familia? 💻 Hoy, 9 de diciembre, es el Día de la Informática.
@@ -31,4 +31,4 @@ Te contamos por qué se celebra hoy (spoiler: una polilla y Grace Hopper), la ba
 | 1, 4 | ayacucho.jpg | Batalla de Ayacucho, Martín Tovar y Tovar |
 | 4 | sucre.jpg | Antonio José de Sucre, Martín Tovar y Tovar |
 | 5 | juntas.jpg | Juicio a las Juntas.jpg (Télam) |
-| 6 | independiente.png | Copa Intercontinental 1984 - Independiente.png |
+| 6 | independiente.jpg | Infobae (nota del 09/12/2013). Wikimedia no dejó bajar la suya (límite de descargas) |

@@ -1,6 +1,6 @@
 # Carrusel de efemérides del miércoles 9/12. Estilo fijo: redes/plantillas/estilo_ruido.py
 # Uso: python3 generar.py && node ../../plantillas/exportar_carrusel.js .
-# Todas las fotos son de Wikimedia Commons, dominio público (ver texto-publicacion.md)
+# Fotos de Wikimedia Commons (dominio público), salvo independiente.jpg (Infobae, no se sube) (ver texto-publicacion.md)
 import sys
 from pathlib import Path
 AQUI = Path(__file__).resolve().parent
@@ -45,6 +45,6 @@ c.placa("📅 UN DÍA COMO HOY", "TAMBIÉN PASÓ UN *9 DE DICIEMBRE*", hitos([
     ("1984", "*Independiente* le gana *1 a 0 al Liverpool* en Tokio, con gol de *Percudani*, y es campeón Intercontinental."),
     ("2003", "Se firma en México la *Convención de la ONU contra la Corrupción*: por eso hoy es su *Día Internacional*."),
 ]) + '<div class="cierre">¡FELIZ MIÉRCOLES!</div>',
-    [("independiente.png", "50% 35%")], alto=500, seed=67, pie_txt="Seguinos para más 🔊")
+    [("independiente.jpg", "50% 40%")], alto=500, seed=67, pie_txt="Seguinos para más 🔊")
 
 c.guardar(AQUI / "carrusel.html", "Efemérides 09/12")
