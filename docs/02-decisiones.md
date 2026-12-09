@@ -27,3 +27,7 @@
 - **Efemérides:** portada en diagonal y, por cada fecha, una placa de saludo y una de "¿por qué hoy?".
 - Texto de la publicación: gancho en la primera línea, un pedido concreto, máximo 5 hashtags, créditos de fotos al final.
 - No se muestra ruidotv.com ni @usuarios en las placas (no hay sitio y las cuentas no están renombradas). Cierre: "Seguinos para más 🔊".
+
+## 2026-12-09 — Ajustes a las reglas de carruseles (pedido del dueño)
+- **Sin créditos de fotos** en el texto de la publicación (reemplaza la regla del 08/12). El origen de cada foto se sigue anotando en el archivo de fuentes de cada carrusel.
+- **Fotos:** evitar las de **La Gaceta**; usarlas solo si no hay otra. Orden: Wikimedia Commons → otros medios → La Gaceta.

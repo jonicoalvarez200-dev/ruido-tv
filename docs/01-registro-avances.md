@@ -42,3 +42,10 @@
 - Efemérides, 6 placas: `redes/efemerides/2026-12-08/`. Inmaculada Concepción, armado del arbolito (pedido del dueño) y "un día como hoy".
 - Fotos: Wikimedia Commons cuando hay una que coincida; si no, la foto de la nota del medio (pedido del dueño). Las fotos de medios y los PNG no se suben al repositorio.
 - **Aprobados por el dueño (v2).** Los publica él.
+
+## 2026-12-09 — Carruseles del día: noticias + clima y efemérides
+- Noticias, 7 placas: `redes/resumenes/2026-12-09/`. Clima (sigue la alerta amarilla), Duki en el Palacio de los Deportes (4/4/2027), reforma del Banco Central, árbitro y entradas de la final River–Central, posible clásico tucumano en enero.
+- Efemérides, 6 placas: `redes/efemerides/2026-12-09/`. Día de la Informática (Grace Hopper), Batalla de Ayacucho (1824), sentencia del Juicio a las Juntas (1985), Independiente campeón Intercontinental (1984) y Día contra la Corrupción.
+- Pedidos del dueño: **sin créditos de fotos** en el texto de la publicación y **evitar fotos de La Gaceta** (solo si no hay otra). Hoy no se usó ninguna de La Gaceta.
+- Se agregó el ícono "parcialmente nublado" a la plantilla.
+- Estado: **borrador v1, esperando aprobación.**

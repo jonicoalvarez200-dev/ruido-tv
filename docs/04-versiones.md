@@ -22,3 +22,5 @@
 | 2026-12-08 | Carrusel efemérides (8/12) | v1 | (borrado) | Rechazado: sin fotos |
 | 2026-12-08 | Carrusel efemérides (8/12) | v2 | `redes/efemerides/2026-12-08/` | Aprobado; lo publica el dueño |
 | 2026-12-08 | Plantilla de estilo para carruseles | v1 | `redes/plantillas/estilo_ruido.py` | Basada en el estilo aprobado del 7/12 |
+| 2026-12-09 | Carrusel noticias + clima (9/12) | v1 | `redes/resumenes/2026-12-09/` | Borrador, esperando aprobación |
+| 2026-12-09 | Carrusel efemérides (9/12) | v1 | `redes/efemerides/2026-12-09/` | Borrador, esperando aprobación |

@@ -189,7 +189,8 @@ def _gotas(xs):
 
 _RAYO = '<path d="M54 66 42 84h10l-6 14 18-21H54l6-11z" fill="#D7FF1F"/>'
 ICONOS = {"lluvia": _nube("#D9D9D9") + _gotas((38, 54, 70)),
-          "tormenta": _nube("#9A9A9A") + _gotas((34, 76)) + _RAYO}
+          "tormenta": _nube("#9A9A9A") + _gotas((34, 76)) + _RAYO,
+          "parcial": '<circle cx="66" cy="34" r="16" fill="#D7FF1F"/>' + _nube("#D9D9D9", 0, 10)}
 
 
 def icono(k, tam=70):
