@@ -19,3 +19,5 @@
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-11 | Clips verticales programa 1 (1, 2, 3, 4, 6 y 7) | v1 | Entregados en el chat (subir a Drive) | Formato aprobado; falta revisión del dueño y de Charly |
 | 2026-12-11 | Clips verticales del aire (8 a 13) | v1 | Entregados en el chat (subir a Drive) | Falta revisión del dueño |
+| 2026-12-11 | Personaje animado "estilo Charly" | v2 | `contenido/clips/sabado-de-glorias/personaje-animado/` | Aprobado por el dueño, falta OK de Charly |
+| 2026-12-11 | Clips 8 a 13 en formato animado | v2 | Entregados en el chat | Falta revisión |

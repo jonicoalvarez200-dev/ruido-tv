@@ -22,3 +22,4 @@
 | 2026-12-11 | No usar en clips los temas personales de Charly sin su permiso | Respeto y cuidado de la relación con el conductor | Propuesta |
 | 2026-12-11 | Para los tramos con una sola cámara: cámara grande al centro y fondo desenfocado | Mantiene el formato vertical sin bordes negros | Propuesta técnica |
 | 2026-12-11 | Si se usa un personaje animado de Charly: dibujo de caricatura (no imitación realista), con cartel "VERSIÓN ANIMADA" y permiso de Charly | Regla "nada falso": que nadie lo confunda con un video real | Propuesta |
+| 2026-12-11 | Clips con desfase: caricatura animada de Charly + su foto real en el rincón, sin el texto "voz real" | Elección del dueño; evita mostrar la boca fuera de sincronía | Aprobada por el dueño (falta OK de Charly) |

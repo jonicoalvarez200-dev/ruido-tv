@@ -40,7 +40,7 @@
 - [x] Formato vertical v1 aprobado; clips 1, 2, 3, 4 y 6 del programa 1 hechos
 - [ ] Clip 5 (promo): confirmar el usuario definitivo de Kick
 - [x] Clip "sábado, sábado, sábado" (clip 8) y otros 5 del aire (9 a 13)
-- [ ] Elegir formato para los clips con desfase: foto real + onda de sonido, o caricatura animada (muestras entregadas)
+- [x] Formato para clips con desfase: caricatura animada + foto real de Charly en el rincón (clips 8 a 13 hechos)
 - [ ] OK de Charly (por escrito) para usar su foto y su caricatura animada
 - [ ] Pedirle a Charly la foto original en buena calidad (la actual sale de una captura del afiche)
 - [ ] Encontrar el momento "y mueve, y mueve" (no está en las grabaciones subidas)
