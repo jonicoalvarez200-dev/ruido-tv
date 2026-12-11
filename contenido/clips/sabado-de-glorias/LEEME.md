@@ -40,3 +40,19 @@ Si cambia el marco de OBS o la fuente del video, hay que volver a medir los reco
 - En el clip 5 Charly dice el usuario de Kick de memoria; el canal de Kick hoy se llama radiotv-ok y se va a cambiar a Ruido TV. Confirmar el usuario final antes de subtitular.
 - Faltan momentos "al aire" (más entretenidos): "sábado, sábado, sábado" y "y mueve, y mueve". Están en el vivo completo de Kick, no en esta grabación. El dueño va a grabar esos tramos y subirlos a Drive.
 - Nombre del operador de LV7 que saluda Charly: sin confirmar; se dejó fuera de los subtítulos.
+
+## Videos del 2026-12-11 (grabaciones de pantalla del vivo en Kick)
+**Ojo: en estas grabaciones la voz va adelantada respecto de la imagen.** Se midió entre 2,5 y 3,5 s (varía). Se corrigió atrasando la voz: 3,0 s en el video largo y 3,4 s en los otros. Si en algún clip se nota, ajustar el número y volver a armarlo.
+
+Durante el programa cambia el diseño de pantalla: a veces dos cámaras, a veces una sola (recuadro x 606, y 142, 1248x702) y a veces una cámara agrandada. Para una sola cámara se usa `render_una_camara.sh` (cámara grande en el centro, fondo desenfocado y subtítulos abajo). Para dos cámaras se usa `render_dos_camaras.sh`.
+
+| # | Momento | Video | Duración | Música con derechos |
+|---|---|---|---|---|
+| 8 | "Bienvenidos a ¡sábado, sábado, sábado!" (cierre) | largo | 36 s | Revisar |
+| 9 | "Del exilio he regresado" | largo | 36 s | Revisar |
+| 10 | Promo "un viaje imaginario" | largo | 28 s | Revisar |
+| 11 | "A ver las palmas, ¡arriba!" (cuarteto de Gary) | largo | 35 s | **Sí: solo Kick/TikTok** |
+| 12 | "El cassette y las cartas a la radio" | 2:49 | 47 s | Revisar (cortina de fondo) |
+| 13 | "Ya se vienen los lentos" | 2:10 | 26 s | Revisar |
+
+- El video de 21 s (Charly cantando) no tiene voz que se pueda transcribir: es música. Falta encontrar "y mueve, y mueve".

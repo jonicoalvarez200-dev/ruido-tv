@@ -7,13 +7,17 @@ LIME=(215,255,31,255); W,H=1080,1920
 words_file,title,out=sys.argv[1],sys.argv[2],sys.argv[3]
 # --- placa (fondo negro, huecos para cámaras en y=160..964 y 964..1768)
 im=Image.new('RGBA',(W,H),(10,10,10,255)); d=ImageDraw.Draw(im)
-for y0 in (160,964): d.rectangle([0,y0,W-1,y0+803],fill=(0,0,0,0))
+import os
+SINGLE=os.environ.get('LAYOUT')=='single'
+if SINGLE: d.rectangle([0,160,W-1,1767],fill=(0,0,0,0))
+else:
+  for y0 in (160,964): d.rectangle([0,y0,W-1,y0+803],fill=(0,0,0,0))
 logo=Image.open(R+'marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png')
 logo=logo.resize((300,int(300*logo.height/logo.width))); im.alpha_composite(logo,(40,(160-logo.height)//2))
 ft=ImageFont.truetype(F+'ArchivoBlack-Regular.ttf',40); fs=ImageFont.truetype(F+'Inter-SemiBold.ttf',26)
 d.text((W-40,62),'SÁBADO DE GLORIAS',font=ft,fill=(255,255,255),anchor='rs')
 d.text((W-40,104),'Música del recuerdo',font=fs,fill=LIME,anchor='rs')
-d.line([0,963,W,963],fill=LIME,width=4)
+if not SINGLE: d.line([0,963,W,963],fill=LIME,width=4)
 # barra inferior
 d.rounded_rectangle([40,1790,470,1880],radius=14,fill=LIME)
 d.text((255,1835),'CHARLY MORENO',font=ImageFont.truetype(F+'ArchivoBlack-Regular.ttf',36),fill=(10,10,10),anchor='mm')
@@ -45,4 +49,4 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: C,Archivo Black,74,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,0,0,1,7,2,5,60,60,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-""" + '\n'.join(ev).replace(',C,,0,0,0,,',',C,,0,0,0,,{\\pos(540,964)}')+'\n')
+""" + '\n'.join(ev).replace(',C,,0,0,0,,',',C,,0,0,0,,{\\pos(540,'+('1460' if SINGLE else '964')+')}')+'\n')
