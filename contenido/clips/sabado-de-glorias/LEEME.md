@@ -1,0 +1,36 @@
+# Clips de Sábado de Glorias
+
+Los videos van a Google Drive (carpeta Ruido TV / Sábados de Gloria), no a este repositorio.
+
+## Formato vertical v1 (TikTok / Reels / Shorts, 1080x1920)
+- Arriba: logo RUIDO TV + "SÁBADO DE GLORIAS".
+- Las dos cámaras del estudio, una arriba de la otra, con una línea lima en el medio.
+- Subtítulos grandes en Archivo Black, blanco con borde negro; la palabra clave en lima.
+- Abajo: "CHARLY MORENO" en lima + "Sábados 14 a 18 h · LV7 Radio Tucumán · Kick · TikTok".
+- Audio normalizado a -14 LUFS (volumen estándar de redes).
+
+## Cómo se arma (para repetirlo)
+1. Pasar el tramo a texto con tiempos por palabra (faster-whisper, modelo `small`, español) → archivo JSON `[inicio, fin, palabra]`. **Revisar a mano** los nombres propios.
+2. `python3 armar_placa_y_subtitulos.py palabras.json x clipN` → genera `clipN_placa.png` y `clipN.ass`.
+3. Componer con ffmpeg (recortes calculados para la grabación de pantalla 2352x1080 del 2026-12-05):
+```
+ffmpeg -ss INICIO -to FIN -i video.mp4 -i clipN_placa.png -filter_complex "\
+[0:v]split[a][b];[a]crop=720:536:494:270,scale=1080:804[top];[b]crop=720:536:1448:270,scale=1080:804[bot];\
+color=c=0x0A0A0A:s=1080x1920:r=30[bg];[bg][top]overlay=0:160:shortest=1[t1];[t1][bot]overlay=0:964[t2];[t2][1:v]overlay=0:0,\
+ass=clipN.ass:fontsdir=assets/fuentes,format=yuv420p[v];[0:a]loudnorm=I=-14:TP=-1.5[au]" \
+-map "[v]" -map "[au]" -c:v libx264 -crf 20 -r 30 -c:a aac -b:a 160k -ar 48000 -movflags +faststart clipN.mp4
+```
+Si cambia el marco de OBS o la fuente del video, hay que volver a medir los recortes.
+
+## Programa 1 (2026-12-05) — charla de cierre con Charly (grabación de 11 min)
+| # | Momento | Desde–hasta | Estado |
+|---|---|---|---|
+| 1 | "Se siente volver a casa" | 01:02–01:57 | Propuesto |
+| 2 | "Siempre hay revancha" | 03:22–04:13 | **Clip de prueba hecho, esperando aprobación** |
+| 3 | "Lo disfruto como si fuera el último programa" | 04:47–05:37 | Propuesto |
+| 4 | "Gracias de corazón" | 06:05–07:18 | Propuesto (consultar con Charly) |
+| 5 | Promo: dónde ver el programa | 07:20–08:24 | Propuesto |
+| 6 | "Simplemente feliz" | 09:41–10:00 | Propuesto |
+
+- 02:46–03:20: tema personal de Charly. **No usar sin su permiso.**
+- Desde 10:28 suena música con derechos: no usar.

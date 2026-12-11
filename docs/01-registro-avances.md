@@ -34,3 +34,8 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-11 — Primeros clips de Sábado de Glorias
+- Se bajó de Drive la grabación de 11 min (charla de cierre del programa 1), se pasó a texto y se propusieron 6 momentos para clips: `contenido/clips/sabado-de-glorias/LEEME.md`.
+- Clip de prueba vertical con subtítulos: "Siempre hay revancha" (51 s). **Esperando aprobación del dueño.** El video no se sube al repo.
+- El video completo del vivo (2 h 27 min) figura en Kick (radiotv-ok), pero Kick no entrega el archivo para descargar desde acá.

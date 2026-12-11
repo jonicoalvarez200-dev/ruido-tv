@@ -36,5 +36,12 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## Clips para redes
+- [ ] Aprobar el clip de prueba "Siempre hay revancha" (formato vertical v1)
+- [ ] Armar el resto de los clips aprobados del programa 1
+- [ ] Pedirle permiso a Charly antes de usar momentos personales
+- [ ] Nombre correcto del operador de LV7 que saluda Charly (para subtítulos)
+- [ ] Conseguir el video completo del vivo: grabar en OBS ("Iniciar grabación") además de transmitir, o subir el VOD a Drive
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
