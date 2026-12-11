@@ -17,4 +17,4 @@
 | 2026-12-05 | Marco horizontal con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en OBS) |
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
-| 2026-12-11 | Clips verticales programa 1 (1, 2, 3, 4 y 6) | v1 | Entregados en el chat (subir a Drive) | Formato aprobado; falta revisión del dueño y de Charly |
+| 2026-12-11 | Clips verticales programa 1 (1, 2, 3, 4, 6 y 7) | v1 | Entregados en el chat (subir a Drive) | Formato aprobado; falta revisión del dueño y de Charly |

@@ -32,7 +32,11 @@ Si cambia el marco de OBS o la fuente del video, hay que volver a medir los reco
 | 5 | Promo: dónde ver el programa | 07:20–08:24 | Pendiente: confirmar usuario de Kick para el subtítulo |
 | 6 | "Simplemente feliz" | 09:41–10:00 | Hecho (19 s) |
 
+| 7 | Despedida al aire: "¡Vamos a cuartetear!" | 10:00–10:34 | Hecho (34 s). Corta justo al anunciar el tema |
+
 - 02:46–03:20: tema personal de Charly. **No usar sin su permiso.**
 - Desde 10:28 suena música con derechos: no usar.
 
 - En el clip 5 Charly dice el usuario de Kick de memoria; el canal de Kick hoy se llama radiotv-ok y se va a cambiar a Ruido TV. Confirmar el usuario final antes de subtitular.
+- Faltan momentos "al aire" (más entretenidos): "sábado, sábado, sábado" y "y mueve, y mueve". Están en el vivo completo de Kick, no en esta grabación. El dueño va a grabar esos tramos y subirlos a Drive.
+- Nombre del operador de LV7 que saluda Charly: sin confirmar; se dejó fuera de los subtítulos.

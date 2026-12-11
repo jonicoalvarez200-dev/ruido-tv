@@ -39,6 +39,7 @@
 ## Clips para redes
 - [x] Formato vertical v1 aprobado; clips 1, 2, 3, 4 y 6 del programa 1 hechos
 - [ ] Clip 5 (promo): confirmar el usuario definitivo de Kick
+- [ ] Conseguir la grabación de "sábado, sábado, sábado" y "y mueve, y mueve" (vivo completo) y armar esos clips
 - [ ] Renombrar el canal de Kick (hoy radiotv-ok) a Ruido TV
 - [ ] Pedirle permiso a Charly antes de usar momentos personales
 - [ ] Nombre correcto del operador de LV7 que saluda Charly (para subtítulos)

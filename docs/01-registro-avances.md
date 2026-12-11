@@ -40,3 +40,4 @@
 - Clip de prueba vertical con subtítulos: "Siempre hay revancha" (51 s). **Esperando aprobación del dueño.** El video no se sube al repo.
 - El video completo del vivo (2 h 27 min) figura en Kick (radiotv-ok), pero Kick no entrega el archivo para descargar desde acá.
 - El dueño aprobó el formato. Se armaron los clips 1, 2, 3, 4 y 6 (verticales con subtítulos). El clip 5 espera confirmar el usuario de Kick: el dueño aclaró que el nombre correcto es Ruido TV y el de Kick está mal.
+- Clip 7 "¡Vamos a cuartetear!" (despedida al aire, 34 s). El dueño pidió clips más entretenidos, del aire: "sábado, sábado, sábado" y "y mueve, y mueve". Están en el vivo completo y hay que conseguir esa grabación.
