@@ -43,4 +43,6 @@
 - [x] Aprobar los carruseles del 8/12 (los publica el dueño): `redes/resumenes/2026-12-08-feriado/` y `redes/efemerides/2026-12-08/`
 - [ ] Subir a Google Drive las fotos de medios y los PNG (no van al repositorio)
 - [ ] Unir a `main` las ramas del 7/12 (efemérides, arranque de semana, resumen del finde): ahí están reglas que los chats nuevos no ven
-- [ ] Aprobar los carruseles del 9/12: `redes/resumenes/2026-12-09/` y `redes/efemerides/2026-12-09/`
+- [x] Carruseles del 9/12: no se publicaron (el dueño no subió nada el miércoles ni el jueves)
+- [ ] Aprobar el carrusel del viernes 11/12 (la semana + clima del finde): `redes/resumenes/2026-12-11-finde/`
+- [ ] Opcional: mandar captura del pronóstico del SMN para ajustar el clima del finde

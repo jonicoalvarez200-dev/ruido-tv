@@ -31,3 +31,7 @@
 ## 2026-12-09 — Ajustes a las reglas de carruseles (pedido del dueño)
 - **Sin créditos de fotos** en el texto de la publicación (reemplaza la regla del 08/12). El origen de cada foto se sigue anotando en el archivo de fuentes de cada carrusel.
 - **Fotos:** evitar las de **La Gaceta**; usarlas solo si no hay otra. Orden: Wikimedia Commons → otros medios → La Gaceta.
+
+## 2026-12-11 — Carrusel de los viernes
+- Lo que no se publicó en la semana se junta el viernes en un solo carrusel, junto con el clima y la agenda del finde. Propuesta (borrador v1), a confirmar por el dueño.
+- Si un dato sale solo en una fuente oficial (por ejemplo, el Gobierno) y en ningún medio, queda afuera hasta que lo levante otro medio.

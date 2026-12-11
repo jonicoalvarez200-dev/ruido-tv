@@ -49,3 +49,12 @@
 - Pedidos del dueño: **sin créditos de fotos** en el texto de la publicación y **evitar fotos de La Gaceta** (solo si no hay otra). Hoy no se usó ninguna de La Gaceta.
 - Se agregó el ícono "parcialmente nublado" a la plantilla.
 - Estado: **borrador v1, esperando aprobación.**
+
+## 2026-12-11 — Juntada de la semana + clima del finde
+- El dueño avisó que el miércoles 9 y el jueves 10 no se publicó nada; solo lo del martes 8.
+- Carrusel de 8 placas que junta lo de la semana y el finde: `redes/resumenes/2026-12-11-finde/`. Clima del finde (hoy 28°, sábado 29° con calor, domingo 29° con tormentas desde la tarde), Presupuesto 2027 aprobado, tres años de Milei, entradas de Duki hoy a las 16, final River–Central, agenda del finde (Cascanueces, Orquestas Populares, Ciclo Esquinas, Gemínidas) y cierre.
+- Todas las fotos son reales, de las notas de los medios (Wikimedia no dejó descargar). Ninguna de La Gaceta. Se cortó el logo de Los Primeros de su foto.
+- El sitio del SMN no se pudo leer desde acá: el clima del finde sale de La Nación y El Ocho (citan al SMN) y de Cadena 3, Los Primeros y Ruralnet.
+- Quedó afuera el Operativo Felices Fiestas (por ahora solo lo publicó el Gobierno).
+- Estado: **borrador v1, esperando aprobación.**
+
