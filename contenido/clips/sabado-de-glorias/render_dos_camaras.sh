@@ -2,8 +2,8 @@
 # uso: render2.sh palabras.json video.mp4 inicio_audio fin_audio desfase "RESALTADOS" salida
 # desfase: segundos que la voz va ADELANTADA respecto de la imagen
 set -e
-cd "${TRABAJO:-.}"
 P=$(cd "$(dirname "$0")" && pwd)
+cd "${TRABAJO:-.}"
 python3 -I $P/armar_placa_y_subtitulos.py $1 x $7 "$6"
 D=$(python3 -c "print($4-$3)"); VS=$(python3 -c "print($3+$5)")
 ffmpeg -nostdin -v error -y -ss $VS -t $D -i $2 -ss $3 -t $D -i $2 -i $7_placa.png -filter_complex "\
