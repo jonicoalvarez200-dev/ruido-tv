@@ -18,5 +18,5 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
-| 2026-12-11 | Clips verticales: dos cámaras apiladas, subtítulos grandes, marca arriba y Charly abajo | Aprovecha las dos cámaras del estudio y se lee sin sonido | Propuesta (clip de prueba) |
+| 2026-12-11 | Clips verticales: dos cámaras apiladas, subtítulos grandes, marca arriba y Charly abajo | Aprovecha las dos cámaras del estudio y se lee sin sonido | Aprobada por el dueño |
 | 2026-12-11 | No usar en clips los temas personales de Charly sin su permiso | Respeto y cuidado de la relación con el conductor | Propuesta |

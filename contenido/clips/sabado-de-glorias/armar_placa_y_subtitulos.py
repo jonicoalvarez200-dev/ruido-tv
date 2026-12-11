@@ -26,12 +26,14 @@ for w in ws:
   cur.append(w)
   if len(cur)==3 or w[2][-1] in '.,?…' : groups.append(cur); cur=[]
 if cur: groups.append(cur)
-HL={'REVANCHA','REVANCHA,','REVANCHA.'}
+import re
+HL=set(sys.argv[4].upper().split(',')) if len(sys.argv)>4 else set()
+def key(w): return re.sub(r'[^\wÁÉÍÓÚÑÜ_\-]','',w.upper())
 def t(s): return f"0:{int(s//60):02d}:{s%60:05.2f}"
 ev=[]
 for i,g in enumerate(groups):
   st=g[0][0]; en=min(g[-1][1]+0.4, groups[i+1][0][0] if i+1<len(groups) else g[-1][1]+0.8)
-  txt=' '.join(('{\\c&H1FFFD7&}'+x[2].upper()+'{\\c&HFFFFFF&}') if x[2].upper() in HL else x[2].upper() for x in g)
+  txt=' '.join(('{\\c&H1FFFD7&}'+x[2].upper()+'{\\c&HFFFFFF&}') if key(x[2]) in HL else x[2].upper() for x in g)
   txt=txt.replace('...','').replace('…','')
   ev.append(f"Dialogue: 0,{t(st)},{t(en)},C,,0,0,0,,{txt}")
 open(out+'.ass','w').write(f"""[Script Info]

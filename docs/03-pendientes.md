@@ -37,8 +37,9 @@
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
 ## Clips para redes
-- [ ] Aprobar el clip de prueba "Siempre hay revancha" (formato vertical v1)
-- [ ] Armar el resto de los clips aprobados del programa 1
+- [x] Formato vertical v1 aprobado; clips 1, 2, 3, 4 y 6 del programa 1 hechos
+- [ ] Clip 5 (promo): confirmar el usuario definitivo de Kick
+- [ ] Renombrar el canal de Kick (hoy radiotv-ok) a Ruido TV
 - [ ] Pedirle permiso a Charly antes de usar momentos personales
 - [ ] Nombre correcto del operador de LV7 que saluda Charly (para subtítulos)
 - [ ] Conseguir el video completo del vivo: grabar en OBS ("Iniciar grabación") además de transmitir, o subir el VOD a Drive

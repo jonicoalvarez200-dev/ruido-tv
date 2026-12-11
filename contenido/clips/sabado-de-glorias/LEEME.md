@@ -11,7 +11,7 @@ Los videos van a Google Drive (carpeta Ruido TV / Sábados de Gloria), no a este
 
 ## Cómo se arma (para repetirlo)
 1. Pasar el tramo a texto con tiempos por palabra (faster-whisper, modelo `small`, español) → archivo JSON `[inicio, fin, palabra]`. **Revisar a mano** los nombres propios.
-2. `python3 armar_placa_y_subtitulos.py palabras.json x clipN` → genera `clipN_placa.png` y `clipN.ass`.
+2. `python3 armar_placa_y_subtitulos.py palabras.json x clipN "PALABRA1,PALABRA2"` (las palabras van resaltadas en lima) → genera `clipN_placa.png` y `clipN.ass`.
 3. Componer con ffmpeg (recortes calculados para la grabación de pantalla 2352x1080 del 2026-12-05):
 ```
 ffmpeg -ss INICIO -to FIN -i video.mp4 -i clipN_placa.png -filter_complex "\
@@ -25,12 +25,14 @@ Si cambia el marco de OBS o la fuente del video, hay que volver a medir los reco
 ## Programa 1 (2026-12-05) — charla de cierre con Charly (grabación de 11 min)
 | # | Momento | Desde–hasta | Estado |
 |---|---|---|---|
-| 1 | "Se siente volver a casa" | 01:02–01:57 | Propuesto |
-| 2 | "Siempre hay revancha" | 03:22–04:13 | **Clip de prueba hecho, esperando aprobación** |
-| 3 | "Lo disfruto como si fuera el último programa" | 04:47–05:37 | Propuesto |
-| 4 | "Gracias de corazón" | 06:05–07:18 | Propuesto (consultar con Charly) |
-| 5 | Promo: dónde ver el programa | 07:20–08:24 | Propuesto |
-| 6 | "Simplemente feliz" | 09:41–10:00 | Propuesto |
+| 1 | "Se siente volver a casa" | 01:02–01:57 | Hecho (55 s) |
+| 2 | "Siempre hay revancha" | 03:22–04:13 | Aprobado como formato · hecho (51 s) |
+| 3 | "Lo disfruto como si fuera el último programa" | 04:47–05:37 | Hecho (50 s) |
+| 4 | "Gracias de corazón" | 06:05–07:18 | Hecho (73 s) · consultar con Charly |
+| 5 | Promo: dónde ver el programa | 07:20–08:24 | Pendiente: confirmar usuario de Kick para el subtítulo |
+| 6 | "Simplemente feliz" | 09:41–10:00 | Hecho (19 s) |
 
 - 02:46–03:20: tema personal de Charly. **No usar sin su permiso.**
 - Desde 10:28 suena música con derechos: no usar.
+
+- En el clip 5 Charly dice el usuario de Kick de memoria; el canal de Kick hoy se llama radiotv-ok y se va a cambiar a Ruido TV. Confirmar el usuario final antes de subtitular.
