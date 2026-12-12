@@ -18,3 +18,4 @@
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-12 | Clip vertical "Stand by Me" (historia contada por Charly) | v1 | `contenido/clips/stand-by-me/` (MP4 entregado por chat; va en Drive) | Borrador, en revisión |
+| 2026-12-12 | Clip vertical "Stand by Me": gancho cambiado | v2 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |

@@ -39,3 +39,4 @@
 - Se armó un recorte vertical de 1 min 29 s a partir de `Stand by me.mp4` (Drive), con los momentos clave de la historia que cuenta Charly. Arranca con un gancho y tiene subtítulos y la marca de RUIDO TV. Detalle: `contenido/clips/stand-by-me/LEEME.md`.
 - El video original no tiene la canción. El cierre es una placa "John Lennon · Stand by Me" sin audio, a la espera de que el dueño decida cómo poner el tema.
 - No se pudo subir el resultado a Drive desde acá (el límite es de 7 MB). Se le entregó al dueño por el chat.
+- v2 del clip: a pedido del dueño, el gancho pasó a ser la parte de "cuando llegan los momentos difíciles... necesitamos a alguien que permanezca a nuestro lado" (antes estaba en el 0:34). Misma duración (1 min 29 s).

@@ -3,7 +3,7 @@ D='/tmp/claude-0/s/354127616315/scratchpad/sbm'
 REPO='/home/user/ruido-tv'
 W=json.load(open(f'{D}/words.json'))
 # (inicio, fin) en segundos del video original
-CLIPS=[(106.95,120.98),(195.45,197.06),(198.38,202.98),(238.40,242.25),(245.05,249.78),(265.00,269.32),(275.18,285.10),
+CLIPS=[(265.00,269.32),(275.18,285.10),(106.95,120.98),(195.45,197.06),(198.38,202.98),(238.40,242.25),(245.05,249.78),
        (317.45,330.90),(331.38,348.62),(358.20,367.35)]
 FIX={'aquí no':'a quién no','Benny King':'Ben E. King','una homenaje':'un homenaje',
      'Stand By Me':'Stand by Me','sino una':'sino un'}
@@ -32,7 +32,8 @@ TOTAL=off+END
 full='\n'.join(e[2] for e in ev)
 for k,v in FIX.items(): full=full.replace(k,v).replace(k.replace(' ','\n'),v.replace(' ','\n',1) if False else v)
 for e,t in zip(ev,full.split('\n')): e[2]=t
-ev[0][2]=ev[0][2][0].upper()+ev[0][2][1:]
+for i,e in enumerate(ev):
+    if i==0 or ev[i-1][2].rstrip()[-1] in '.?!': e[2]=e[2][0].upper()+e[2][1:]
 for i in range(len(ev)-1):
     if ev[i+1][0]-ev[i][1]<0.6: ev[i][1]=ev[i+1][0]
 ass=f"""[Script Info]
@@ -86,6 +87,6 @@ fc.append(f"[ca]apad=whole_dur={TOTAL:.3f},highpass=f=80,loudnorm=I=-14:TP=-1.5:
 cmd=['ffmpeg','-v','error','-y','-i',f'{D}/standbyme.mp4','-loop','1','-i',f'{REPO}/marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png',
      '-filter_complex',';'.join(fc),'-map','[vout]','-map','[aout]','-t',f'{TOTAL:.3f}',
      '-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',
-     f'{D}/out/stand-by-me-reel-v1.mp4']
+     f'{D}/out/stand-by-me-reel-v2.mp4']
 subprocess.run(cmd,check=True)
 print('total',TOTAL); [print(f'{s:6.2f}-{e:6.2f} {t}') for s,e,t in ev]
