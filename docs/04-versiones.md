@@ -21,3 +21,4 @@
 | 2026-12-12 | Clip vertical "Stand by Me": gancho cambiado | v2 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |
 | 2026-12-12 | Clip vertical "Stand by Me": con la canción al final y cortes disimulados | v3 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |
 | 2026-12-12 | Clip vertical "Stand by Me": nuevo orden, canción recortada y sin marca de TikTok, cortes más suaves | v4 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |
+| 2026-12-12 | Clip vertical "Stand by Me": sin crédito en pantalla | v5 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |

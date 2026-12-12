@@ -1,8 +1,8 @@
-# Clip "Stand by Me": la historia contada por Charly (v4, BORRADOR)
+# Clip "Stand by Me": la historia contada por Charly (v5, BORRADOR)
 
 - **Fuente:** `Stand by me.mp4` en Google Drive (6 min 12 s, Sábado de Glorias). Ese video no incluye la canción.
-- **Canción:** tramo 0:25,2 a 0:38,6 de un video que mandó el dueño por WhatsApp (edición de TikTok de @chierryss). Se recorta la franja de abajo para sacar la marca de agua de TikTok y se le da crédito en pantalla.
-- **Resultado:** `stand-by-me-reel-v4.mp4`, vertical 1080x1920, 1 min 36 s. Pesa 25 MB, así que va en Drive y no en el repositorio.
+- **Canción:** tramo 0:25,2 a 0:38,6 de un video que mandó el dueño por WhatsApp (edición de TikTok de @chierryss). Se recorta la franja de abajo para sacar la marca de agua de TikTok. **El crédito a @chierryss va en la descripción de la publicación, no en el video** (pedido del dueño).
+- **Resultado:** `stand-by-me-reel-v5.mp4`, vertical 1080x1920, 1 min 36 s. Pesa 25 MB, así que va en Drive y no en el repositorio.
 
 ## Orden (v4)
 1. **Gancho:** "¿A quién no le gustaría que una canción compuesta por vos la interprete una leyenda como John Lennon?", con el cartel rosa "STAND BY ME NO ES DE JOHN LENNON".

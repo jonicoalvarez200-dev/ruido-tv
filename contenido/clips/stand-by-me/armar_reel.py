@@ -2,7 +2,7 @@ import json,subprocess
 D='/tmp/claude-0/s/354127616315/scratchpad/sbm'
 WA='/tmp/claude-0/s/354127616315/scratchpad/wa/wa.mp4'
 REPO='/home/user/ruido-tv'
-OUT=f'{D}/out/stand-by-me-reel-v4.mp4'
+OUT=f'{D}/out/stand-by-me-reel-v5.mp4'
 W=json.load(open(f'{D}/words.json'))
 # (inicio de la primera palabra, fin de la última). Orden de la historia:
 RAW=[(107.72,119.68),   # GANCHO: ¿a quién no le gustaría que... la interprete una leyenda como John Lennon?
@@ -72,7 +72,6 @@ ass+=L(0,main,'Low1','CHARLY MORENO · SÁBADO DE GLORIAS')+L(0,main,'Low2','Sá
 ass+=L(0.15,4.6,'Hook','{\\pos(540,1240)\\fad(150,200)}STAND BY ME\\NNO ES DE JOHN LENNON',1)
 for s,e,t in ev: ass+=L(s,e,'Sub',t.upper().replace('\\H','\\h'))
 ass+=L(main,TOTAL,'Kicker','{\\fad(400,0)}JOHN LENNON · 1975')+L(main,TOTAL,'Title','{\\fad(400,0)}STAND BY ME')
-ass+=L(main+0.5,TOTAL,'Low2','{\\fad(400,0)}Edición del video: @chierryss (TikTok)')
 open(f'{D}/subs4.ass','w').write(ass)
 fc=[];n=len(CLIPS)
 for i,(a,b) in enumerate(CLIPS):
