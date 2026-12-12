@@ -44,3 +44,6 @@
 - Se bajaron 4 grabaciones nuevas del vivo (Drive). La voz venía adelantada unos 3 s: se midió con la boca de Charly y con el grito de "¡sábado!", y se corrigió. Se armaron los clips 8 a 13 (cierre "¡sábado, sábado, sábado!", "Del exilio he regresado", promo "viaje imaginario", "A ver las palmas", "El cassette", "Ya se vienen los lentos"). Se agregó un formato para cuando hay una sola cámara.
 - La voz de las grabaciones de pantalla no coincide bien con la cara. Se probaron dos alternativas con el clip "¡sábado!": (1) foto real de Charly (tomada del afiche que mandó el dueño) con onda de sonido y subtítulos; (2) caricatura animada "estilo Charly" dibujada por código, con la boca movida por el volumen de su voz y el cartel "VERSIÓN ANIMADA". Ambas son muestras: falta elegir y el OK de Charly. Las fotos no se suben al repo.
 - El dueño eligió: caricatura animada de Charly + su foto real en el rincón (sin cartel "voz real"). Se rehicieron los clips 8 a 13 con ese formato. Scripts del personaje en `contenido/clips/sabado-de-glorias/personaje-animado/`.
+
+## 2026-12-12
+- Promo "Los espero este sábado" (28 s) en formato animado: une dos frases reales de Charly del programa 1 (la invitación de 14 a 18 h y el cierre "¡sábado, sábado, sábado!") y lleva la banda "ESTE SÁBADO · 14 A 18 H". No se inventó ninguna frase.

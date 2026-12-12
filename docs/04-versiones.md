@@ -21,3 +21,4 @@
 | 2026-12-11 | Clips verticales del aire (8 a 13) | v1 | Entregados en el chat (subir a Drive) | Falta revisión del dueño |
 | 2026-12-11 | Personaje animado "estilo Charly" | v2 | `contenido/clips/sabado-de-glorias/personaje-animado/` | Aprobado por el dueño, falta OK de Charly |
 | 2026-12-11 | Clips 8 a 13 en formato animado | v2 | Entregados en el chat | Falta revisión |
+| 2026-12-12 | Promo "Los espero este sábado" (animada) | v1 | Entregada en el chat | Falta revisión y OK de Charly |
