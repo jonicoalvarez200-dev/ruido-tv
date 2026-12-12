@@ -20,3 +20,4 @@
 | 2026-12-12 | Clip vertical "Stand by Me" (historia contada por Charly) | v1 | `contenido/clips/stand-by-me/` (MP4 entregado por chat; va en Drive) | Borrador, en revisión |
 | 2026-12-12 | Clip vertical "Stand by Me": gancho cambiado | v2 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |
 | 2026-12-12 | Clip vertical "Stand by Me": con la canción al final y cortes disimulados | v3 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |
+| 2026-12-12 | Clip vertical "Stand by Me": nuevo orden, canción recortada y sin marca de TikTok, cortes más suaves | v4 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |

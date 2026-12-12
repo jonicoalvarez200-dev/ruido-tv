@@ -1,14 +1,23 @@
-# Clip "Stand by Me": la historia contada por Charly (v3, BORRADOR)
+# Clip "Stand by Me": la historia contada por Charly (v4, BORRADOR)
 
-- **Fuente:** `Stand by me.mp4` en Google Drive (6 min 12 s, Sábado de Glorias). El video **no incluye la canción**: termina cuando Charly dice "...así como la vamos a disfrutar por LV7 Radio Tucumán".
-- **Resultado:** `stand-by-me-reel-v3.mp4`, vertical 1080x1920, 1 min 43 s. Pesa 20 MB, así que va en Drive y no en el repositorio.
-- **Estructura:** gancho elegido por el dueño ("Cuando llegan los momentos difíciles... necesitamos a alguien que permanezca a nuestro lado") → "¿A quién no le gustaría que una leyenda como John Lennon cante tu canción?" → no la escribió Lennon → la original es de 1961, de Ben E. King → el disco *Rock and Roll* de Lennon → era una de sus favoritas de los bailes de Liverpool → "la vamos a disfrutar por LV7" → la canción: "So I won't be afraid... stand by me" (unos 20 s).
-- **Cierre con la canción:** tramo 0:19,8 a 0:39,6 de un video que mandó el dueño por WhatsApp. Es una edición de TikTok de @chierryss (trae la marca de agua de TikTok y la letra en español). Se le da crédito en pantalla. Ojo: el tema y las imágenes tienen derechos, y en Instagram la marca de agua de TikTok baja el alcance.
-- **Cortes disimulados:** se alterna el encuadre (plano normal y plano más cerrado) en cada corte, como si fueran dos cámaras, y el audio entra y sale suave.
-- **Subtítulos:** salen de la transcripción automática, con correcciones a mano ("a quién no", "Ben E. King", "un homenaje").
+- **Fuente:** `Stand by me.mp4` en Google Drive (6 min 12 s, Sábado de Glorias). Ese video no incluye la canción.
+- **Canción:** tramo 0:25,2 a 0:38,6 de un video que mandó el dueño por WhatsApp (edición de TikTok de @chierryss). Se recorta la franja de abajo para sacar la marca de agua de TikTok y se le da crédito en pantalla.
+- **Resultado:** `stand-by-me-reel-v4.mp4`, vertical 1080x1920, 1 min 36 s. Pesa 25 MB, así que va en Drive y no en el repositorio.
 
-## Cortes (segundos del video original)
-265,00–269,32 · 275,18–285,10 (gancho) · 106,95–120,98 · 195,45–197,06 · 198,38–202,98 · 238,40–242,25 · 245,05–249,78 · 317,45–330,90 · 331,38–348,62 · 358,20–367,35
+## Orden (v4)
+1. **Gancho:** "¿A quién no le gustaría que una canción compuesta por vos la interprete una leyenda como John Lennon?", con el cartel rosa "STAND BY ME NO ES DE JOHN LENNON".
+2. "No es una canción escrita por él, sino un homenaje a la música que lo acompañó... Liverpool."
+3. "La canción original, allá por 1961, cuando Ben E. King la compuso."
+4. "El mensaje era sencillo, pero profundo: cuando llegan los momentos difíciles... necesitamos a alguien que permanezca a nuestro lado."
+5. "A comienzos de los 70, Lennon atravesaba una etapa complicada. Decidió volver a sus raíces: así nació el álbum *Rock and Roll*..."
+6. "Stand by Me era una de sus favoritas... de los bailes de Liverpool."
+7. "John Lennon se dio el gusto de cantarla, así como la vamos a disfrutar por LV7 Radio Tucumán."
+8. La canción: "...no, I won't be afraid... just as long as you stand, stand by me" (13 s, la música baja de a poco).
+
+## Cómo se disimulan los cortes
+- Se alterna el encuadre en cada corte (plano normal y plano más cerrado), como si hubiera dos cámaras.
+- Cada plano tiene un acercamiento lento, así la imagen nunca está quieta.
+- En el audio, cada corte cae en el silencio natural entre frases y las uniones se funden en unos 0,1 s, sin golpes.
 
 ## Cómo volver a armarlo
 `armar_reel.py` (necesita ffmpeg con libass, `words.json` de faster-whisper, el MP4 original y el video de la canción). Las rutas de las carpetas de trabajo están escritas al principio del script: cambialas antes de usarlo.

@@ -37,8 +37,8 @@
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
 ## Contenido / redes
-- [ ] Clip "Stand by Me" v3: revisarlo y aprobarlo (ojo con los derechos de la canción y la marca de agua de TikTok) (`contenido/clips/stand-by-me/`)
-- [ ] Subir `stand-by-me-reel-v3.mp4` a Drive (pesa más de lo que acepta la conexión)
+- [ ] Clip "Stand by Me" v4: revisarlo y aprobarlo (ojo con los derechos de la canción y la marca de agua de TikTok) (`contenido/clips/stand-by-me/`)
+- [ ] Subir `stand-by-me-reel-v4.mp4` a Drive (pesa más de lo que acepta la conexión)
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
