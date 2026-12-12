@@ -18,4 +18,4 @@
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-12 | Video "Fe de erratas" (Nico retada) | v2 | `contenido/clips/2026-12-12-fe-de-erratas/` | v2 (1:54) enviada, falta aprobar |
-| 2026-12-12 | Video "Fe de erratas" versión 1 minuto | v1 | `contenido/clips/2026-12-12-fe-de-erratas/` | Enviada (0:53), falta aprobar |
+| 2026-12-12 | Video "Fe de erratas" versión 1 minuto | v1 + subtítulos | `contenido/clips/2026-12-12-fe-de-erratas/` | Enviada (0:53, con subtítulos), falta aprobar |

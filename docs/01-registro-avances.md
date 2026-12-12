@@ -41,3 +41,4 @@
 - **Problema detectado:** "NICO RETADA.mp4" (grabación de OBS, 8 min) tiene la pista de audio vacía. Revisar en OBS qué pista graba la salida de grabación.
 - v2: a pedido del dueño, el apellido del dueño se tapa con un "piiip" (2 veces; verificado volviendo a transcribir) y el cierre explica la fe de erratas: "Perdón, Charly, los dos tenían razón: en Kick, por los próximos 55 días, el canal va a figurar como RADIO TV, pero somos RUIDO TV".
 - Versión de 1 minuto (0:53), sin la parte de Florencia (pedido del dueño): `PIIIP="149.1-149.75 306.2-306.95" TRAMOS="147.4-152.6 294.8-312.0 461.1-472.5 503.7-508.4"`. Mismo cierre con el perdón.
+- Subtítulos para la versión de 1 minuto: palabra por palabra, en mayúsculas, la palabra que se dice va en lima; el apellido figura como "[PIIIP]". Tiempos sacados con Whisper y texto corregido a mano: `palabras-1min.txt` → `python3 subtitular.py palabras-1min.txt sub.ass` → ffmpeg `subtitles=sub.ass:fontsdir=assets/fuentes`.
