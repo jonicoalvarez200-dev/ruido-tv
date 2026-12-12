@@ -19,3 +19,4 @@
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
 | 2026-12-12 | Clips para redes: efectos de sonido (rebobinado, golpes) generados por código, sin música con derechos | Evitar silenciados y reclamos en redes | Propuesta |
+| 2026-12-12 | No mostrar ni decir el apellido del dueño en piezas públicas (se tapa con "piiip"); como mucho "Nico/Nicolás" | Pedido del dueño | Aprobada |

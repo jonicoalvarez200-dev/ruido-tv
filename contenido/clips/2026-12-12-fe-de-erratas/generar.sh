@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Video "Fe de erratas" (Sábado de Glorias, 12/12/2026).
-# Uso: TRAMOS="147.5-152.5 286-312 455.3-513" RECORTE="836:476:222:92" bash generar.sh <entrada> <salida.mp4>
+# Uso: PIIIP="149.1-149.75 306.2-306.95" TRAMOS="147.5-152.5 286-312 455.3-513" RECORTE="836:476:222:92" bash generar.sh <entrada> <salida.mp4>
 # Todos los sonidos (rebobinado, golpe) se generan acá mismo: sin música con derechos.
 set -euo pipefail
 IN="$1"; OUT="$2"
@@ -33,7 +33,7 @@ ffmpeg -v error -y -f lavfi -i "color=c=$NEGRO:s=${W}x${H}:r=$FPS:d=2.4" -i "$T/
 
 # 2) CLIP: los tramos elegidos, recortando la cámara del marco del vivo (grabación 1280x720)
 # TRAMOS="inicio-fin inicio-fin ..." en segundos; RECORTE = cámara dentro del marco (ancho:alto:x:y)
-TRAMOS="${TRAMOS:-0-9999}"; RECORTE="${RECORTE:-iw:ih:0:0}"
+TRAMOS="${TRAMOS:-0-9999}"; PIIIP="${PIIIP:-}"; RECORTE="${RECORTE:-iw:ih:0:0}"
 rebobinado 0.5 "$T/a_rew_corto.wav"
 rebobinado 1.0 "$T/a_rew.wav"
 glitch() { # $1 = video de entrada, $2 = duración final, $3 = audio, $4 = salida  (últimos segundos al revés, a 3x)
@@ -48,7 +48,16 @@ glitch() { # $1 = video de entrada, $2 = duración final, $3 = audio, $4 = salid
 N=0; LISTA_CLIP=""
 for tramo in $TRAMOS; do
   N=$((N+1)); A=${tramo%-*}; B=${tramo#*-}
-  ffmpeg -v error -y -ss "$A" -to "$B" -i "$IN" -filter_complex "
+  # Arma el "piiip" de este tramo (tiempos relativos al inicio del tramo)
+  COND="0"
+  for p in $PIIIP; do
+    PA=${p%-*}; PB=${p#*-}
+    COND="$COND+between(t,$(awk "BEGIN{print $PA-$A}"),$(awk "BEGIN{print $PB-$A}"))"
+  done
+  ffmpeg -v error -y -ss "$A" -to "$B" -i "$IN" -f lavfi -i "aevalsrc='0.35*sin(2*PI*1000*t)*gt($COND,0)':s=48000" -filter_complex "
+    [0:a]volume=0:enable='gt($COND,0)',aformat=channel_layouts=stereo,aresample=48000[voz];
+    [1:a]aformat=channel_layouts=stereo[pi];
+    [voz][pi]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-16:TP=-1.5,aresample=48000[a];
     [0:v]crop=$RECORTE,split[c1][c2];
     [c1]scale=$W:$H:force_original_aspect_ratio=increase,crop=$W:$H,boxblur=30:2,eq=brightness=-0.3[fondo];
     [c2]scale=$W:-2[frente];
@@ -60,7 +69,7 @@ for tramo in $TRAMOS; do
     drawtext=fontfile=$F_TIT:text='CHARLY MORENO':fontcolor=white:fontsize=54:x=70:y=1330,
     drawtext=fontfile=$F_TXT:text='Conducción':fontcolor=$LIMA:fontsize=40:x=70:y=1400[v0];
     movie=$LOGO,scale=360:-1[logo];[v0][logo]overlay=(W-w)/2:H-h-150,fps=$FPS[v]" \
-    -map "[v]" -map 0:a -af "loudnorm=I=-16:TP=-1.5,aformat=channel_layouts=stereo,aresample=48000" $ENC "$T/2_$N.mp4"
+    -map "[v]" -map "[a]" $ENC "$T/2_$N.mp4"
   [ -n "$LISTA_CLIP" ] && LISTA_CLIP="$LISTA_CLIP $T/g_$((N-1)).mp4"
   LISTA_CLIP="$LISTA_CLIP $T/2_$N.mp4"
   glitch "$T/2_$N.mp4" 0.5 "$T/a_rew_corto.wav" "$T/g_$N.mp4"
@@ -69,19 +78,22 @@ done
 # 3) REBOBINADO final: últimos 3 s del último tramo, al revés y a 3x
 glitch "$T/2_$N.mp4" 1.0 "$T/a_rew.wav" "$T/3.mp4"
 
-# 4) CIERRE: mensaje + logo (8 s)
-ffmpeg -v error -y -f lavfi -i "aevalsrc='0.6*sin(2*PI*55*t)*exp(-4*t)':s=48000:d=8" -af "adelay=4200|4200,aformat=channel_layouts=stereo,atrim=0:8" "$T/a_fin.wav"
-ffmpeg -v error -y -f lavfi -i "color=c=$NEGRO:s=${W}x${H}:r=$FPS:d=8" -i "$T/a_fin.wav" -i "$LOGO" -filter_complex "
-  [2]scale=760:-1[logo];
-  [0]drawtext=fontfile=$F_TXT:text='EN KICK, POR LOS PRÓXIMOS':fontcolor=white:fontsize=56:x=(w-tw)/2:y=360:enable='gte(t,0.2)',
-  drawtext=fontfile=$F_TXT:text='55 DÍAS VAMOS A FIGURAR COMO':fontcolor=white:fontsize=56:x=(w-tw)/2:y=440:enable='gte(t,0.6)',
-  drawtext=fontfile=$F_TIT:text='RADIO TV':fontcolor=white@0.55:fontsize=130:x=(w-tw)/2:y=550:enable='gte(t,1.2)',
-  drawbox=x=230:y=600:w=620:h=16:color=$LIMA:t=fill:enable='gte(t,2.6)',
-  drawtext=fontfile=$F_TXT:text='PERO SOMOS':fontcolor=white:fontsize=64:x=(w-tw)/2:y=800:enable='gte(t,3.4)'[t];
-  [t][logo]overlay=(W-w)/2:900:enable='gte(t,4.2)',
-  drawtext=fontfile=$F_TIT:text='¡VOLVIMOS CON CHARLY!':fontcolor=white:fontsize=64:x=(w-tw)/2:y=1380:enable='gte(t,5.2)',
-  drawtext=fontfile=$F_TIT:text='¡VOLVIMOS HACIENDO RUIDO!':fontcolor=$LIMA:fontsize=60:x=(w-tw)/2:y=1490:enable='gte(t,6.0)',
-  fade=t=out:st=7.6:d=0.4[v]" -map "[v]" -map 1:a -t 8 $ENC "$T/4.mp4"
+# 4) CIERRE: fe de erratas + logo (10 s)
+ffmpeg -v error -y -f lavfi -i "aevalsrc='0.6*sin(2*PI*55*t)*exp(-4*t)':s=48000:d=10" -af "adelay=5600|5600,aformat=channel_layouts=stereo,atrim=0:10" "$T/a_fin.wav"
+ffmpeg -v error -y -f lavfi -i "color=c=$NEGRO:s=${W}x${H}:r=$FPS:d=10" -i "$T/a_fin.wav" -i "$LOGO" -filter_complex "
+  [2]scale=700:-1[logo];
+  [0]drawbox=x=(iw-700)/2:y=200:w=700:h=110:color=$LIMA:t=fill,
+  drawtext=fontfile=$F_TIT:text='FE DE ERRATAS':fontcolor=$NEGRO:fontsize=72:x=(w-tw)/2:y=220,
+  drawtext=fontfile=$F_TIT:text='PERDÓN, CHARLY':fontcolor=white:fontsize=66:x=(w-tw)/2:y=390:enable='gte(t,0.4)',
+  drawtext=fontfile=$F_TIT:text='LOS DOS TENÍAN RAZÓN':fontcolor=white:fontsize=66:x=(w-tw)/2:y=470:enable='gte(t,0.9)',
+  drawtext=fontfile=$F_TXT:text='En Kick, por los próximos 55 días,':fontcolor=white:fontsize=50:x=(w-tw)/2:y=620:enable='gte(t,1.8)',
+  drawtext=fontfile=$F_TXT:text='el canal va a figurar como':fontcolor=white:fontsize=50:x=(w-tw)/2:y=690:enable='gte(t,1.8)',
+  drawtext=fontfile=$F_TIT:text='RADIO TV':fontcolor=white@0.6:fontsize=120:x=(w-tw)/2:y=780:enable='gte(t,2.6)',
+  drawtext=fontfile=$F_TXT:text='pero somos':fontcolor=white:fontsize=60:x=(w-tw)/2:y=980:enable='gte(t,4.6)'[t];
+  [t][logo]overlay=(W-w)/2:1070:enable='gte(t,5.6)',
+  drawtext=fontfile=$F_TIT:text='¡VOLVIMOS CON CHARLY!':fontcolor=white:fontsize=64:x=(w-tw)/2:y=1500:enable='gte(t,6.8)',
+  drawtext=fontfile=$F_TIT:text='¡VOLVIMOS HACIENDO RUIDO!':fontcolor=$LIMA:fontsize=60:x=(w-tw)/2:y=1600:enable='gte(t,7.6)',
+  fade=t=out:st=9.6:d=0.4[v]" -map "[v]" -map 1:a -t 10 $ENC "$T/4.mp4"
 
 # Unir todo
 printf "file '%s'\n" "$T/1.mp4" $LISTA_CLIP "$T/3.mp4" "$T/4.mp4" > "$T/lista.txt"
