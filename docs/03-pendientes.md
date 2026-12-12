@@ -37,7 +37,8 @@
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
 ## Clips y redes
-- [ ] Video "Fe de erratas": compartir "Retada a nico jaj.mp4" con enlace para hacer el render final y aprobarlo
+- [ ] Video "Fe de erratas" v1: aprobar, subir a Drive y publicar; después volver a poner privados los archivos compartidos con enlace
+- [ ] OBS: la grabación "NICO RETADA.mp4" salió sin audio; revisar pistas de audio de la grabación antes del próximo sábado
 - [ ] Borrar en Drive el archivo vacío "2026-12-05 17-36-14.mp4" y los 2 duplicados del 12/12
 
 ## Etapas 3 a 10
