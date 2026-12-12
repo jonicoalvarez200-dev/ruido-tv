@@ -36,5 +36,9 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## Contenido / redes
+- [ ] Clip "Stand by Me" v1: revisarlo y aprobarlo, y decidir el cierre con la canción (`contenido/clips/stand-by-me/`)
+- [ ] Subir `stand-by-me-reel-v1.mp4` a Drive (pesa más de lo que acepta la conexión)
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

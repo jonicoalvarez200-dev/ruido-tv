@@ -18,3 +18,5 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-12 | Clips para redes de Sábado de Glorias en vertical 9:16, con gancho al inicio y subtítulos grandes | Pedido del dueño ("que quede atractivo, con gancho") | Propuesta (v1 en revisión) |
+| 2026-12-12 | No pegar la grabación original de canciones con derechos dentro del clip: sumarla desde la biblioteca de música de cada red | Evita silenciamientos o reclamos de derechos | Propuesta |

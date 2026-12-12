@@ -34,3 +34,8 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-12 — Clip "Stand by Me" (Sábado de Glorias)
+- Se armó un recorte vertical de 1 min 29 s a partir de `Stand by me.mp4` (Drive), con los momentos clave de la historia que cuenta Charly. Arranca con un gancho y tiene subtítulos y la marca de RUIDO TV. Detalle: `contenido/clips/stand-by-me/LEEME.md`.
+- El video original no tiene la canción. El cierre es una placa "John Lennon · Stand by Me" sin audio, a la espera de que el dueño decida cómo poner el tema.
+- No se pudo subir el resultado a Drive desde acá (el límite es de 7 MB). Se le entregó al dueño por el chat.
