@@ -40,3 +40,4 @@
 - El video original no tiene la canción. El cierre es una placa "John Lennon · Stand by Me" sin audio, a la espera de que el dueño decida cómo poner el tema.
 - No se pudo subir el resultado a Drive desde acá (el límite es de 7 MB). Se le entregó al dueño por el chat.
 - v2 del clip: a pedido del dueño, el gancho pasó a ser la parte de "cuando llegan los momentos difíciles... necesitamos a alguien que permanezca a nuestro lado" (antes estaba en el 0:34). Misma duración (1 min 29 s).
+- v3 del clip: cierra con unos 20 s de "Stand by Me" (de un video de TikTok que mandó el dueño, con crédito a @chierryss). Para disimular los cortes se alterna el encuadre en cada corte y el audio entra y sale suave. Dura 1 min 43 s.

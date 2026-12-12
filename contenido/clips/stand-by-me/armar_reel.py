@@ -7,7 +7,8 @@ CLIPS=[(265.00,269.32),(275.18,285.10),(106.95,120.98),(195.45,197.06),(198.38,2
        (317.45,330.90),(331.38,348.62),(358.20,367.35)]
 FIX={'aquí no':'a quién no','Benny King':'Ben E. King','una homenaje':'un homenaje',
      'Stand By Me':'Stand by Me','sino una':'sino un'}
-END=6.0  # placa final
+SONG=(19.8,39.6)
+END=SONG[1]-SONG[0]  # tramo de la canción
 def ts(t):
     h=int(t//3600);m=int(t%3600//60);s=t%60
     return f"{h}:{m:02d}:{s:05.2f}"
@@ -65,28 +66,35 @@ ass+=L(0,main,'Low1','CHARLY MORENO · SÁBADO DE GLORIAS')
 ass+=L(0,main,'Low2','Sábados de 14 a 18 h · RUIDO TV y LV7 Radio Tucumán')
 for s,e,t in ev: ass+=L(s,e,'Sub',t.upper())
 E0=main
-ass+=L(E0,TOTAL,'EndMid','{\\pos(540,700)\\fad(300,0)}JOHN LENNON')
-ass+=L(E0,TOTAL,'EndBig','{\\pos(540,840)\\fad(300,0)}STAND\\NBY ME')
-ass+=L(E0+0.4,TOTAL,'EndSm','{\\pos(540,1100)\\fad(300,0)}Escuchala en Sábado de Glorias')
-ass+=L(E0+0.4,TOTAL,'EndSm','{\\pos(540,1160)\\fad(300,0)}Sábados de 14 a 18 h · RUIDO TV y LV7')
+ass+=L(E0,TOTAL,'Kicker','{\\fad(400,0)}JOHN LENNON · 1975')
+ass+=L(E0,TOTAL,'Title','{\\fad(400,0)}STAND BY ME')
+ass+=L(E0+0.5,TOTAL,'Low2','{\\fad(400,0)}Edición del video: @chierryss (TikTok)')
 open(f'{D}/subs.ass','w').write(ass)
 # filtro
 fc=[];n=len(CLIPS)
 for i,(a,b) in enumerate(CLIPS):
     d=b-a
-    fc.append(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,crop=640:396:222:84,scale=1080:-2,setsar=1[v{i}]")
-    fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={d-0.06:.3f}:d=0.06[a{i}]")
-fc.append(''.join(f"[v{i}][a{i}]" for i in range(n))+f"concat=n={n}:v=1:a=1[cv][ca]")
+    cr="crop=640:396:222:84" if i%2==0 else "crop=530:328:262:92"
+    fc.append(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,{cr},scale=1080:668,setsar=1[v{i}]")
+    fc.append(f"[0:a]atrim={a-0.03}:{b+0.03},asetpts=PTS-STARTPTS,afade=t=in:d=0.08:curve=qsin,afade=t=out:st={d-0.06:.3f}:d=0.12:curve=qsin,atrim=0:{d:.3f}[a{i}]")
+fc.append(''.join(f"[v{i}][a{i}]" for i in range(n))+f"concat=n={n}:v=1:a=1[cv0][ca0]")
+fc.append(f"[cv0]fade=t=out:st={main-0.3:.3f}:d=0.3[cv]")
+fc.append(f"[ca0]highpass=f=80,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[ca]")
+sa,sb=SONG
+fc.append(f"[2:v]trim={sa}:{sb},setpts=PTS-STARTPTS,fps=30,scale=1000:1000,setsar=1,fade=t=in:d=0.4,fade=t=out:st={END-1.2:.2f}:d=1.2[sv]")
+fc.append(f"[2:a]atrim={sa}:{sb},asetpts=PTS-STARTPTS,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,afade=t=in:d=0.5,afade=t=out:st={END-2.5:.2f}:d=2.5[sa]")
 fc.append(f"color=c=0x0A0A0A:s=1080x1920:r=30:d={TOTAL:.3f}[bg]")
 fc.append("[1:v]scale=300:-1[logo]")
-fc.append("[bg][cv]overlay=0:620:eof_action=pass[b1]")
+fc.append("[bg][cv]overlay=0:620:eof_action=pass[b0]")
+fc.append(f"[sv]setpts=PTS+{main:.3f}/TB[svd]")
+fc.append("[b0][svd]overlay=40:600:eof_action=pass[b1]")
 fc.append(f"[b1]drawbox=x=0:y=614:w=1080:h=6:c=0xD7FF1F:t=fill:enable='lt(t,{main:.2f})',drawbox=x=0:y=1288:w=1080:h=6:c=0xD7FF1F:t=fill:enable='lt(t,{main:.2f})'[b2]")
-fc.append(f"[b2][logo]overlay=(W-w)/2:150[b3]")
+fc.append("[b2][logo]overlay=(W-w)/2:150[b3]")
 fc.append(f"[b3]ass={D}/subs.ass:fontsdir={REPO}/assets/fuentes,fade=t=in:st=0:d=0.3[vout]")
-fc.append(f"[ca]apad=whole_dur={TOTAL:.3f},highpass=f=80,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
-cmd=['ffmpeg','-v','error','-y','-i',f'{D}/standbyme.mp4','-loop','1','-i',f'{REPO}/marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png',
+fc.append("[ca][sa]concat=n=2:v=0:a=1[aout]")
+cmd=['ffmpeg','-v','error','-y','-i',f'{D}/standbyme.mp4','-loop','1','-i',f'{REPO}/marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png','-i',f'{D}/../wa/wa.mp4',
      '-filter_complex',';'.join(fc),'-map','[vout]','-map','[aout]','-t',f'{TOTAL:.3f}',
      '-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',
-     f'{D}/out/stand-by-me-reel-v2.mp4']
+     f'{D}/out/stand-by-me-reel-v3.mp4']
 subprocess.run(cmd,check=True)
 print('total',TOTAL); [print(f'{s:6.2f}-{e:6.2f} {t}') for s,e,t in ev]
