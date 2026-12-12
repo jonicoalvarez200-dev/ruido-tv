@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Video "Fe de erratas" (Sábado de Glorias, 12/12/2026).
-# Uso: bash generar.sh <video-de-entrada.mp4> <salida.mp4>
+# Uso: TRAMOS="147.5-152.5 286-312 455.3-513" RECORTE="836:476:222:92" bash generar.sh <entrada> <salida.mp4>
 # Todos los sonidos (rebobinado, golpe) se generan acá mismo: sin música con derechos.
 set -euo pipefail
 IN="$1"; OUT="$2"
@@ -31,27 +31,43 @@ ffmpeg -v error -y -f lavfi -i "color=c=$NEGRO:s=${W}x${H}:r=$FPS:d=2.4" -i "$T/
        drawbox=y='mod(t*900,ih)':w=iw:h=14:color=white@0.25:t=fill" \
   -shortest $ENC "$T/1.mp4"
 
-# 2) CLIP: el video original, vertical con fondo desenfocado
-ffmpeg -v error -y -i "$IN" -filter_complex "
-  [0:v]scale=$W:$H:force_original_aspect_ratio=increase,crop=$W:$H,boxblur=30:2,eq=brightness=-0.25[fondo];
-  [0:v]scale=$W:-2[frente];
-  [fondo][frente]overlay=(W-w)/2:(H-h)/2,
-  drawbox=x=70:y=150:w=360:h=90:color=$LIMA:t=fill,
-  drawtext=fontfile=$F_TIT:text='BLOOPER':fontcolor=$NEGRO:fontsize=58:x=90:y=163,
-  drawtext=fontfile=$F_TIT:text='NICO, RETADA':fontcolor=white:fontsize=92:x=70:y=270:borderw=4:bordercolor=$NEGRO,
-  drawtext=fontfile=$F_TXT:text='SÁBADO DE GLORIAS · 12/12':fontcolor=white:fontsize=40:x=70:y=390[v0];
-  movie=$LOGO,scale=360:-1[logo];[v0][logo]overlay=(W-w)/2:H-h-150,fps=$FPS[v]" \
-  -map "[v]" -map 0:a -af "aformat=channel_layouts=stereo,aresample=48000" $ENC "$T/2.mp4"
-
-# 3) REBOBINADO: últimos 3 s del clip, al revés y a 3x
-DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$T/2.mp4")
-ST=$(awk "BEGIN{d=$DUR-3; print (d>0?d:0)}")
+# 2) CLIP: los tramos elegidos, recortando la cámara del marco del vivo (grabación 1280x720)
+# TRAMOS="inicio-fin inicio-fin ..." en segundos; RECORTE = cámara dentro del marco (ancho:alto:x:y)
+TRAMOS="${TRAMOS:-0-9999}"; RECORTE="${RECORTE:-iw:ih:0:0}"
+rebobinado 0.5 "$T/a_rew_corto.wav"
 rebobinado 1.0 "$T/a_rew.wav"
-ffmpeg -v error -y -ss "$ST" -i "$T/2.mp4" -i "$T/a_rew.wav" -filter_complex "
-  [0:v]reverse,setpts=PTS/3,noise=alls=40:allf=t,rgbashift=rh=12:bh=-12,eq=saturation=0.6,
-  drawbox=y='mod(t*1800,ih)':w=iw:h=24:color=white@0.3:t=fill,
-  drawtext=fontfile=$F_TIT:text='<<':fontcolor=white:fontsize=140:x=70:y=h-420,fps=$FPS[v]" \
-  -map "[v]" -map 1:a -t 1.0 $ENC "$T/3.mp4"
+glitch() { # $1 = video de entrada, $2 = duración final, $3 = audio, $4 = salida  (últimos segundos al revés, a 3x)
+  local D; D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$1")
+  local ST; ST=$(awk "BEGIN{d=$D-$2*3; print (d>0?d:0)}")
+  ffmpeg -v error -y -ss "$ST" -i "$1" -i "$3" -filter_complex "
+    [0:v]reverse,setpts=PTS/3,noise=alls=40:allf=t,rgbashift=rh=12:bh=-12,eq=saturation=0.6,
+    drawbox=y='mod(t*1800,ih)':w=iw:h=24:color=white@0.3:t=fill,
+    drawtext=fontfile=$F_TIT:text='<<':fontcolor=white:fontsize=140:x=70:y=h-420,fps=$FPS[v]" \
+    -map "[v]" -map 1:a -t "$2" $ENC "$4"
+}
+N=0; LISTA_CLIP=""
+for tramo in $TRAMOS; do
+  N=$((N+1)); A=${tramo%-*}; B=${tramo#*-}
+  ffmpeg -v error -y -ss "$A" -to "$B" -i "$IN" -filter_complex "
+    [0:v]crop=$RECORTE,split[c1][c2];
+    [c1]scale=$W:$H:force_original_aspect_ratio=increase,crop=$W:$H,boxblur=30:2,eq=brightness=-0.3[fondo];
+    [c2]scale=$W:-2[frente];
+    [fondo][frente]overlay=(W-w)/2:(H-h)/2,
+    drawbox=x=70:y=150:w=360:h=90:color=$LIMA:t=fill,
+    drawtext=fontfile=$F_TIT:text='BLOOPER':fontcolor=$NEGRO:fontsize=58:x=90:y=163,
+    drawtext=fontfile=$F_TIT:text='NICO, RETADA':fontcolor=white:fontsize=92:x=70:y=270:borderw=4:bordercolor=$NEGRO,
+    drawtext=fontfile=$F_TXT:text='SÁBADO DE GLORIAS · 12/12':fontcolor=white:fontsize=40:x=70:y=390,
+    drawtext=fontfile=$F_TIT:text='CHARLY MORENO':fontcolor=white:fontsize=54:x=70:y=1330,
+    drawtext=fontfile=$F_TXT:text='Conducción':fontcolor=$LIMA:fontsize=40:x=70:y=1400[v0];
+    movie=$LOGO,scale=360:-1[logo];[v0][logo]overlay=(W-w)/2:H-h-150,fps=$FPS[v]" \
+    -map "[v]" -map 0:a -af "loudnorm=I=-16:TP=-1.5,aformat=channel_layouts=stereo,aresample=48000" $ENC "$T/2_$N.mp4"
+  [ -n "$LISTA_CLIP" ] && LISTA_CLIP="$LISTA_CLIP $T/g_$((N-1)).mp4"
+  LISTA_CLIP="$LISTA_CLIP $T/2_$N.mp4"
+  glitch "$T/2_$N.mp4" 0.5 "$T/a_rew_corto.wav" "$T/g_$N.mp4"
+done
+
+# 3) REBOBINADO final: últimos 3 s del último tramo, al revés y a 3x
+glitch "$T/2_$N.mp4" 1.0 "$T/a_rew.wav" "$T/3.mp4"
 
 # 4) CIERRE: mensaje + logo (8 s)
 ffmpeg -v error -y -f lavfi -i "aevalsrc='0.6*sin(2*PI*55*t)*exp(-4*t)':s=48000:d=8" -af "adelay=4200|4200,aformat=channel_layouts=stereo,atrim=0:8" "$T/a_fin.wav"
@@ -68,6 +84,6 @@ ffmpeg -v error -y -f lavfi -i "color=c=$NEGRO:s=${W}x${H}:r=$FPS:d=8" -i "$T/a_
   fade=t=out:st=7.6:d=0.4[v]" -map "[v]" -map 1:a -t 8 $ENC "$T/4.mp4"
 
 # Unir todo
-printf "file '%s'\n" "$T/1.mp4" "$T/2.mp4" "$T/3.mp4" "$T/4.mp4" > "$T/lista.txt"
+printf "file '%s'\n" "$T/1.mp4" $LISTA_CLIP "$T/3.mp4" "$T/4.mp4" > "$T/lista.txt"
 ffmpeg -v error -y -f concat -safe 0 -i "$T/lista.txt" -c copy -movflags +faststart "$OUT"
 echo "Listo: $OUT"
