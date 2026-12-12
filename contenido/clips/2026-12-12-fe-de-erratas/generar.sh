@@ -1,0 +1,73 @@
+#!/usr/bin/env bash
+# Video "Fe de erratas" (Sábado de Glorias, 12/12/2026).
+# Uso: bash generar.sh <video-de-entrada.mp4> <salida.mp4>
+# Todos los sonidos (rebobinado, golpe) se generan acá mismo: sin música con derechos.
+set -euo pipefail
+IN="$1"; OUT="$2"
+REPO="$(cd "$(dirname "$0")/../../.." && pwd)"
+F_TIT="$REPO/assets/fuentes/ArchivoBlack-Regular.ttf"
+F_TXT="$REPO/assets/fuentes/Inter-ExtraBold.ttf"
+LOGO="$REPO/marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png"
+LIMA="0xD7FF1F"; NEGRO="0x0A0A0A"
+T="$(mktemp -d)"; trap 'rm -rf "$T"' EXIT
+W=1080; H=1920; FPS=30
+ENC="-c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -r $FPS -c:a aac -b:a 160k -ar 48000 -ac 2"
+
+# --- Sonido de rebobinado (cinta VHS) ---
+rebobinado() { # $1 = duración
+  ffmpeg -v error -y \
+    -f lavfi -i "aevalsrc='0.25*sin(2*PI*(300*t+900*t*t))*(0.6+0.4*sin(2*PI*31*t))':s=48000:d=$1" \
+    -f lavfi -i "anoisesrc=d=$1:c=pink:a=0.35:r=48000" \
+    -filter_complex "[1]highpass=f=1500,lowpass=f=7000,tremolo=f=22:d=0.8[n];[0][n]amix=inputs=2:normalize=0,afade=t=in:d=0.05,afade=t=out:st=$(awk "BEGIN{print $1-0.15}"):d=0.15,aformat=channel_layouts=stereo" "$2"
+}
+
+# 1) INTRO: FE DE ERRATAS (2.4 s)
+rebobinado 2.4 "$T/a_intro.wav"
+ffmpeg -v error -y -f lavfi -i "color=c=$NEGRO:s=${W}x${H}:r=$FPS:d=2.4" -i "$T/a_intro.wav" \
+  -vf "drawtext=fontfile=$F_TXT:text='<<  REBOBINANDO':fontcolor=white:fontsize=48:x=70:y=110:enable='lt(mod(t,0.6),0.4)',
+       drawtext=fontfile=$F_TIT:text='FE DE':fontcolor=white:fontsize=120:x=(w-tw)/2:y=h/2-260,
+       drawtext=fontfile=$F_TIT:text='ERRATAS':fontcolor=$LIMA:fontsize=190:x=(w-tw)/2+6*sin(t*40):y=h/2-90,
+       noise=alls=35:allf=t,rgbashift=rh=8:bh=-8,
+       drawbox=y='mod(t*900,ih)':w=iw:h=14:color=white@0.25:t=fill" \
+  -shortest $ENC "$T/1.mp4"
+
+# 2) CLIP: el video original, vertical con fondo desenfocado
+ffmpeg -v error -y -i "$IN" -filter_complex "
+  [0:v]scale=$W:$H:force_original_aspect_ratio=increase,crop=$W:$H,boxblur=30:2,eq=brightness=-0.25[fondo];
+  [0:v]scale=$W:-2[frente];
+  [fondo][frente]overlay=(W-w)/2:(H-h)/2,
+  drawbox=x=70:y=150:w=360:h=90:color=$LIMA:t=fill,
+  drawtext=fontfile=$F_TIT:text='BLOOPER':fontcolor=$NEGRO:fontsize=58:x=90:y=163,
+  drawtext=fontfile=$F_TIT:text='NICO, RETADA':fontcolor=white:fontsize=92:x=70:y=270:borderw=4:bordercolor=$NEGRO,
+  drawtext=fontfile=$F_TXT:text='SÁBADO DE GLORIAS · 12/12':fontcolor=white:fontsize=40:x=70:y=390[v0];
+  movie=$LOGO,scale=360:-1[logo];[v0][logo]overlay=(W-w)/2:H-h-150,fps=$FPS[v]" \
+  -map "[v]" -map 0:a -af "aformat=channel_layouts=stereo,aresample=48000" $ENC "$T/2.mp4"
+
+# 3) REBOBINADO: últimos 3 s del clip, al revés y a 3x
+DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$T/2.mp4")
+ST=$(awk "BEGIN{d=$DUR-3; print (d>0?d:0)}")
+rebobinado 1.0 "$T/a_rew.wav"
+ffmpeg -v error -y -ss "$ST" -i "$T/2.mp4" -i "$T/a_rew.wav" -filter_complex "
+  [0:v]reverse,setpts=PTS/3,noise=alls=40:allf=t,rgbashift=rh=12:bh=-12,eq=saturation=0.6,
+  drawbox=y='mod(t*1800,ih)':w=iw:h=24:color=white@0.3:t=fill,
+  drawtext=fontfile=$F_TIT:text='<<':fontcolor=white:fontsize=140:x=70:y=h-420,fps=$FPS[v]" \
+  -map "[v]" -map 1:a -t 1.0 $ENC "$T/3.mp4"
+
+# 4) CIERRE: mensaje + logo (8 s)
+ffmpeg -v error -y -f lavfi -i "aevalsrc='0.6*sin(2*PI*55*t)*exp(-4*t)':s=48000:d=8" -af "adelay=4200|4200,aformat=channel_layouts=stereo,atrim=0:8" "$T/a_fin.wav"
+ffmpeg -v error -y -f lavfi -i "color=c=$NEGRO:s=${W}x${H}:r=$FPS:d=8" -i "$T/a_fin.wav" -i "$LOGO" -filter_complex "
+  [2]scale=760:-1[logo];
+  [0]drawtext=fontfile=$F_TXT:text='EN KICK, POR LOS PRÓXIMOS':fontcolor=white:fontsize=56:x=(w-tw)/2:y=360:enable='gte(t,0.2)',
+  drawtext=fontfile=$F_TXT:text='55 DÍAS VAMOS A FIGURAR COMO':fontcolor=white:fontsize=56:x=(w-tw)/2:y=440:enable='gte(t,0.6)',
+  drawtext=fontfile=$F_TIT:text='RADIO TV':fontcolor=white@0.55:fontsize=130:x=(w-tw)/2:y=550:enable='gte(t,1.2)',
+  drawbox=x=230:y=600:w=620:h=16:color=$LIMA:t=fill:enable='gte(t,2.6)',
+  drawtext=fontfile=$F_TXT:text='PERO SOMOS':fontcolor=white:fontsize=64:x=(w-tw)/2:y=800:enable='gte(t,3.4)'[t];
+  [t][logo]overlay=(W-w)/2:900:enable='gte(t,4.2)',
+  drawtext=fontfile=$F_TIT:text='¡VOLVIMOS CON CHARLY!':fontcolor=white:fontsize=64:x=(w-tw)/2:y=1380:enable='gte(t,5.2)',
+  drawtext=fontfile=$F_TIT:text='¡VOLVIMOS HACIENDO RUIDO!':fontcolor=$LIMA:fontsize=60:x=(w-tw)/2:y=1490:enable='gte(t,6.0)',
+  fade=t=out:st=7.6:d=0.4[v]" -map "[v]" -map 1:a -t 8 $ENC "$T/4.mp4"
+
+# Unir todo
+printf "file '%s'\n" "$T/1.mp4" "$T/2.mp4" "$T/3.mp4" "$T/4.mp4" > "$T/lista.txt"
+ffmpeg -v error -y -f concat -safe 0 -i "$T/lista.txt" -c copy -movflags +faststart "$OUT"
+echo "Listo: $OUT"

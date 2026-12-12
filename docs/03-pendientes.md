@@ -36,5 +36,9 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## Clips y redes
+- [ ] Video "Fe de erratas": compartir "Retada a nico jaj.mp4" con enlace para hacer el render final y aprobarlo
+- [ ] Borrar en Drive el archivo vacío "2026-12-05 17-36-14.mp4" y los 2 duplicados del 12/12
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

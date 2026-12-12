@@ -34,3 +34,7 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-12 — Material del programa y video "Fe de erratas"
+- El dueño subió a Drive (Ruido tv › Sábados de Gloria) 29 videos del programa del 12/12 (14:30 a 17:56) y 6 de los días 4 y 5/12. Hay 2 duplicados ("San francisco…" = "15-49-10", "Stand by me" = "15-57-45"). Además, "2026-12-05 17-36-14" pesa 1,7 KB (está vacío) y "14-49-58" es una prueba de unos segundos.
+- Se armó la edición del video "Fe de erratas" (vertical 1080x1920): intro "FE DE ERRATAS" con rebobinado VHS, clip "Nico, retada" con etiqueta BLOOPER, rebobinado y cierre con el mensaje "en Kick por los próximos 55 días vamos a figurar como RADIO TV, pero somos RUIDO TV. ¡Volvimos con Charly, volvimos haciendo ruido!". Los sonidos se generan por código, sin música con derechos. Script: `contenido/clips/2026-12-12-fe-de-erratas/generar.sh`. Se probó con un video de prueba; falta el render con el clip real (el archivo de Drive es privado y no se puede bajar desde acá).
