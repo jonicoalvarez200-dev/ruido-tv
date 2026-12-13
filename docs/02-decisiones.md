@@ -20,4 +20,4 @@
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
 | 2026-12-13 | Clips de redes en vertical 9:16, con subtítulos grandes y la cámara recortada del marco del vivo | Pedido del dueño; la mayoría mira sin sonido | Aprobada por el dueño (formato) |
 | 2026-12-13 | Clip de "San Francisco": 86 s en vez de 45–60 s | La historia completa (Phillips, Monterey, 20 minutos, corona de flores) no entra bien en menos | Propuesta, falta el visto bueno del dueño |
-
+| 2026-12-13 | En el clip de San Francisco, la canción entra recién en "así nació San Francisco" | El clip trae solo 41 s de canción; así acompaña el momento justo y termina a pleno con la placa | Propuesta, en revisión |

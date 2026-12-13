@@ -1,6 +1,6 @@
 # Clip: "¿Cómo nació San Francisco?" — Charly Moreno (Sábado de Glorias)
 
-Video resumen vertical 9:16 (1080x1920, 86 s) para Reels, TikTok y Shorts. Armado el 2026-12-13.
+Video resumen vertical 9:16 (1080x1920). v1: 86 s, solo Charly. **v2: 99 s, con el videoclip y la placa final** para Reels, TikTok y Shorts. Armado el 2026-12-13.
 **El MP4 no está en este repositorio** (es pesado): se entregó por el chat y va a Google Drive.
 
 ## Fuentes (Google Drive, carpeta de los videos del programa)
@@ -32,3 +32,12 @@ Video resumen vertical 9:16 (1080x1920, 86 s) para Reels, TikTok y Shorts. Armad
 
 ## Ojo con la música
 "San Francisco" (Scott McKenzie) tiene derechos. Si se le pega la canción al final: en TikTok e Instagram conviene usar su biblioteca de música; en YouTube y Facebook puede llevar reclamo.
+
+## v2 (2026-12-13): videoclip + placa final
+Fuente extra: un clip vertical de "San Francisco" con imágenes de 1967 que mandó el dueño (de TikTok, cuenta @franklafey; tiene la marca de agua de TikTok).
+- **Primera parte:** Charly sigue hablando y en momentos puntuales entran imágenes de 1967 dentro del cuadro: "himno de una generación", "Monterey", "llegada de los hippies", "viajar a California", las flores y la corona, "toda una época".
+- **La canción entra justo cuando Charly dice "así nació San Francisco"** y queda bajita debajo de su voz. El "be sure to wear some flowers in your hair" coincide con la historia de la corona de flores.
+- **Cuando Charly termina** (en el segundo 86), la canción sube a pleno y el videoclip pasa a pantalla completa, con "Scott McKenzie · San Francisco · 1967" y la letra traducida ("Vas a conocer gente amable allá").
+- **Placa final** (desde el segundo 94): logo, "Hacemos ruido.", Sábado de Glorias, sábados 14 a 18 h, también en LV7 Radio Tucumán, "Seguinos para más historias".
+- La música no suena en toda la primera mitad porque el clip trae solo 41 segundos de canción.
+- Script: `armar_video_v2.py` (necesita además `clip/vc.mp4`).

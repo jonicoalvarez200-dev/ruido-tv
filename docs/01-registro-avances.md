@@ -39,4 +39,4 @@
 - Se armó un video resumen vertical 9:16 (86 s) con dos videos de Charly hablando de "San Francisco" (Scott McKenzie), tomados de Google Drive. Gancho, historia y cierre que lleva a la canción, con subtítulos y la marca RUIDO TV. Detalle y guion: `contenido/clips/2026-12-13-san-francisco/LEEME.md`.
 - De los "tres" videos, dos eran el mismo archivo duplicado; se usaron los dos distintos.
 - El MP4 no se subió al repositorio (es pesado). Falta sumarle la canción al final y publicarlo.
-
+- v2 del clip: se sumó el videoclip de "San Francisco" que mandó el dueño (imágenes de 1967 que entran mientras habla Charly, la canción desde "así nació San Francisco", final a pleno con la letra traducida) y la placa de RUIDO TV al cierre. 99 s.
