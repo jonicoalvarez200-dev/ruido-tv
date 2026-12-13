@@ -40,7 +40,7 @@
 - [ ] Clip "Stand by Me" v5: revisarlo y aprobarlo; al publicar, poner el crédito a @chierryss en la descripción (`contenido/clips/stand-by-me/`)
 - [ ] Subir `stand-by-me-reel-v5.mp4` a Drive (pesa más de lo que acepta la conexión)
 
-- [ ] Clip "Saludo" v1: revisarlo; confirmar FM 102.7, AM 930 y el usuario de Kick ("RUIDOTV_OK"); decidir si se suman los nombres del equipo
+- [ ] Clip "Saludo" v2: revisarlo y aprobarlo; confirmar las frecuencias FM 102.7 y AM 930
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

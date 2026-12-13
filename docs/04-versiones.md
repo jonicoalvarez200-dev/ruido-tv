@@ -23,3 +23,4 @@
 | 2026-12-12 | Clip vertical "Stand by Me": nuevo orden, canción recortada y sin marca de TikTok, cortes más suaves | v4 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |
 | 2026-12-12 | Clip vertical "Stand by Me": sin crédito en pantalla | v5 | `contenido/clips/stand-by-me/` (MP4 entregado por chat) | Borrador, en revisión |
 | 2026-12-13 | Clip vertical "Saludo" (cierre del programa) | v1 | `contenido/clips/saludo/` (MP4 entregado por chat) | Borrador, en revisión |
+| 2026-12-13 | Clip vertical "Saludo": nuevo orden, placa con info, fondo desenfocado | v2 | `contenido/clips/saludo/` (MP4 entregado por chat) | Borrador, en revisión |

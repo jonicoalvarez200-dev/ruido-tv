@@ -22,3 +22,6 @@
 | 2026-12-12 | No pegar la grabación original de canciones con derechos dentro del clip: sumarla desde la biblioteca de música de cada red | Evita silenciamientos o reclamos de derechos | Propuesta |
 | 2026-12-12 | Disimular los cortes alternando el encuadre (plano normal y plano más cerrado) | Pedido del dueño; con una sola cámara es la forma más simple de que no se noten los saltos | Propuesta (v3) |
 | 2026-12-12 | Clips con orden narrativo: gancho, dato sorpresa, origen, mensaje, contexto y remate con la canción | Pedido del dueño: en la v2/v3 los conectores no tenían sentido | Propuesta (v4) |
+| 2026-12-13 | Usuario de Kick: **RadioTV_ok** | Lo confirmó el dueño | Aprobada |
+| 2026-12-13 | En los clips de Sábado de Glorias, el "sábado, sábado, sábado" de Charly va entero | Es parte de la identidad del programa (dueño) | Aprobada |
+| 2026-12-13 | Fondo de los clips verticales: imagen del estudio desenfocada en lugar de negro liso | Pedido del dueño | Propuesta (v2) |

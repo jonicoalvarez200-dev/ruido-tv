@@ -46,3 +46,4 @@
 
 ## 2026-12-13 — Clip "Saludo" (cierre de Sábado de Glorias)
 - Resumen vertical de 1 min 21 s a partir de `Saludo.mp4` (Drive). Tiene gancho, qué es el programa, agradecimiento, invitación al próximo sábado y una placa final. Detalle y dudas para confirmar: `contenido/clips/saludo/LEEME.md`.
+- v2 del clip "Saludo": arranca con la invitación, deja entero el "sábado, sábado, sábado" del final (identidad del programa) y cierra con una placa con toda la info (horario, LV7 FM 102.7 / AM 930, Kick RadioTV_ok). El fondo dejó de ser negro: ahora es la imagen del estudio desenfocada. Dura 1 min 32 s.
