@@ -20,13 +20,13 @@ F_INT_SB = REPO + "/assets/fuentes/Inter-SemiBold.ttf"
 
 # ---- Edición: (entrada, salida, capítulo) en segundos del original ----
 CHAPTERS = [
-    ("LA CANCIÓN QUE MARADONA HIZO ETERNA", "LO QUE NADIE TE CONTÓ"),
-    ("CÓMO NACIÓ «LIVE IS LIFE»", "CAPÍTULO 1"),
-    ("1984 · AUSTRIA", "CAPÍTULO 2"),
-    ("LA FALLA QUE LA HIZO HISTÓRICA", "CAPÍTULO 3"),
-    ("1985 · ÉXITO MUNDIAL", "CAPÍTULO 4"),
-    ("19 DE ABRIL DE 1989", "CAPÍTULO 5"),
-    ("EL BAILE DE DIEGO", "CAPÍTULO 6"),
+    ("MARADONA Y «LIVE IS LIFE»", None),
+    ("IBIZA", None),
+    ("AUSTRIA, 1984", None),
+    ("LA GRABACIÓN", None),
+    ("1985", None),
+    ("19 DE ABRIL DE 1989", None),
+    ("NAPOLI vs. BAYERN", None),
 ]
 SEGS = [
     (99.20, 105.22, 0),
@@ -189,7 +189,18 @@ pulse_tt = pulse.copy(); pulse_tt[p0:] = 0
 bed_tt = (pad * np.where(tt >= T_SPEECH, 0.3, 1.0) + pulse_tt + fx)[:, None] * np.ones((1, 2))
 mix_tt = voice + bed_tt; mix_tt[p0:p0 + m] += song
 mix_tt = np.clip(mix_tt, -1, 1)
-for path, mx in ((OUT_A, mix_base), (OUT_A.replace(".wav", "_tiktok.wav"), mix_tt)):
+# canción también debajo del adelanto, baja, sin el colchón sintetizado
+raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", "17.0", "-i", CLIP_SRC, "-t", str(starts[1] + 0.6),
+                      "-vn", "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+hs = np.frombuffer(raw, np.float32).reshape(-1, 2).copy(); hm = min(len(hs), n)
+hts = np.arange(hm) / SR; hook_end_s = starts[1]
+henv = np.clip(hts / 0.05, 0, 1) * np.where(hts < HOOK_END, 0.18, np.clip((hook_end_s + 0.4 - hts) / 0.9, 0, 1) * 0.18)
+hs = hs[:hm] / (np.abs(hs).max() + 1e-6) * henv[:, None]
+padmask = np.where(tt < starts[1] + 0.5, 0.0, 1.0)
+bed_tt = (pad * padmask * np.where(tt >= T_SPEECH, 0.3, 1.0) + pulse_tt + fx)[:, None] * np.ones((1, 2))
+mix_tt = voice + bed_tt; mix_tt[p0:p0 + m] += song; mix_tt[:hm] += hs
+mix_tt = np.clip(mix_tt, -1, 1)
+for path, mx in ((OUT_A, mix_tt),):
     with wave.open(path, "wb") as wf:
         wf.setnchannels(2); wf.setsampwidth(2); wf.setframerate(SR)
         wf.writeframes((mx * 32767).astype(np.int16).tobytes())
@@ -263,7 +274,7 @@ def name_tag():
     m = Image.new("L", (78, 78), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 77, 77], 14, fill=255)
     im.paste(iso, (20, 20), m)
     dd.text((114, 14), "CHARLY MORENO", font=fN, fill=BLACK)
-    dd.text((116, 70), "Conducción · Sábado de Glorias", font=fR, fill=(60, 60, 60))
+    dd.text((116, 70), "Sábado de Glorias", font=fR, fill=(60, 60, 60))
     return im
 NAME = name_tag()
 
@@ -280,14 +291,10 @@ def headline(title, label):
     for size in (84, 78, 72, 66):
         fT = font(F_TIT, size); lines = wrap(title, fT, 1000)
         if len(lines) <= 2: break
-    lab = pill(label, fL, BLACK, WHITE, padx=20, pady=8)
-    hgt = lab.height + 18 + len(lines) * 100
+    hgt = 40 + len(lines) * 100
     im = Image.new("RGBA", (W, hgt + 10), (0, 0, 0, 0))
-    # etiqueta con borde negro
-    im.paste(lab, ((W - lab.width) // 2, 0), lab)
     dd = ImageDraw.Draw(im)
-    dd.rounded_rectangle([(W - lab.width) // 2, 0, (W + lab.width) // 2 - 1, lab.height - 1], radius=lab.height // 2, outline=BLACK, width=4)
-    y = lab.height + 14
+    y = 40 if len(lines) == 1 else 10
     for ln in lines:
         lw = fT.getlength(ln); dd.text(((W - lw) / 2, y), ln, font=fT, fill=BLACK); y += int(size * 1.14)
     return im
@@ -308,10 +315,9 @@ def make_clip_overlay():
     x0, y0, w, h = 708, 232, 318, 232
     d.rounded_rectangle([x0 + 12, y0 + 12, x0 + w + 12, y0 + h + 12], 26, fill=BLACK)
     d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=LIME, outline=BLACK, width=6)
-    fb = font(F_TIT, 78); fs = font(F_INT, 28)
+    fb = font(F_TIT, 84)
     for i, tx in enumerate(["19.04", "1989"]):
-        d.text((x0 + (w - fb.getlength(tx)) / 2, y0 + 8 + i * 84), tx, font=fb, fill=BLACK)
-    tx = "NAPOLI vs. BAYERN"; d.text((x0 + (w - fs.getlength(tx)) / 2, y0 + 182), tx, font=fs, fill=BLACK)
+        d.text((x0 + (w - fb.getlength(tx)) / 2, y0 + 18 + i * 96), tx, font=fb, fill=BLACK)
     # sticker abajo a la derecha (tapa TikTok: x 819-1069, y 1443-1624)
     x0, y0, w, h = 790, 1410, 276, 250
     d.rounded_rectangle([x0 - 10, y0 + 10, x0 + w - 10, y0 + h + 10], 26, fill=LIME)
@@ -320,9 +326,7 @@ def make_clip_overlay():
     for i, tx in enumerate(["LIVE", "IS", "LIFE"]):
         d.text((x0 + (w - fl.getlength(tx)) / 2, y0 + 14 + i * 74), tx, font=fl, fill=LIME if tx != "IS" else WHITE)
     # texto abajo a la izquierda
-    p1 = pill("EL BAILE DE DIEGO", font(F_TIT, 44), BLACK, LIME, padx=28, pady=14)
-    ov.paste(p1, (44, 1700), p1)
-    d.text((50, 1800), "Precalentamiento del Napoli · Copa UEFA 1989", font=font(F_INT, 32), fill=WHITE)
+
     # marco lima
     d.rectangle([0, 0, W - 1, H - 1], outline=LIME, width=14)
     return ov
@@ -355,14 +359,11 @@ def make_hook_overlay():
     ov.paste(LOGO_W, (50, 60), LOGO_W)
     # sticker ADELANTO (tapa el logo de AFA)
     x0, y0, w, h = 708, 232, 318, 232
-    d.rounded_rectangle([x0 + 12, y0 + 12, x0 + w + 12, y0 + h + 12], 26, fill=LIME)
-    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=BLACK)
-    fa = font(F_TIT, 48); fs = font(F_INT, 28)
-    tx = "ADELANTO"; d.text((x0 + (w - fa.getlength(tx)) / 2, y0 + 22), tx, font=fa, fill=LIME)
-    tx = "DEL FINAL"; d.text((x0 + (w - fa.getlength(tx)) / 2, y0 + 88), tx, font=fa, fill=WHITE)
-    tx = "miralo completo"; tw = fs.getlength(tx) + 30; tx0 = x0 + (w - tw) / 2
-    d.text((tx0, y0 + 166), tx, font=fs, fill=LIME)
-    ax = tx0 + tw - 18; d.polygon([(ax - 11, y0 + 180), (ax + 11, y0 + 180), (ax, y0 + 196)], fill=LIME)
+    d.rounded_rectangle([x0 + 12, y0 + 12, x0 + w + 12, y0 + h + 12], 26, fill=BLACK)
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=LIME, outline=BLACK, width=6)
+    fb = font(F_TIT, 84)
+    for i, tx in enumerate(["19.04", "1989"]):
+        d.text((x0 + (w - fb.getlength(tx)) / 2, y0 + 18 + i * 96), tx, font=fb, fill=BLACK)
     # sticker LIVE IS LIFE (tapa TikTok)
     x0, y0, w, h = 790, 1410, 276, 250
     d.rounded_rectangle([x0 - 10, y0 + 10, x0 + w - 10, y0 + h + 10], 26, fill=LIME)
@@ -371,7 +372,7 @@ def make_hook_overlay():
     for i, tx in enumerate(["LIVE", "IS", "LIFE"]):
         d.text((x0 + (w - fl.getlength(tx)) / 2, y0 + 14 + i * 74), tx, font=fl, fill=LIME if tx != "IS" else WHITE)
     # título del video
-    ft = font(F_TIT, 64); lines = ["LA CANCIÓN QUE", "MARADONA HIZO ETERNA"]
+    ft = font(F_TIT, 64); lines = ["MARADONA Y", "«LIVE IS LIFE»"]
     bw = int(max(ft.getlength(x) for x in lines)) + 60
     bx = (W - bw) // 2; by = 1700
     d.rounded_rectangle([bx + 10, by + 10, bx + bw + 10, by + 170 + 10], 22, fill=BLACK)
@@ -485,9 +486,7 @@ for f in frames:
     t = f / FPS
     img = BASE.copy()
     # marquesina de fondo
-    for i, (y0, dirn) in enumerate(MQ_ROWS):
-        off = int((t * 60 * (1 + 0.15 * (i % 3))) * dirn) % mq_w
-        img.paste(MQ, (-off, y0), MQ)
+    pass
     d = ImageDraw.Draw(img)
     end_p = 0
     # barras de audio reales (abajo)
@@ -588,9 +587,6 @@ for f in frames:
         img.alpha_composite(HOOK_OV)
         d = ImageDraw.Draw(img)
         # punto que titila + "ADELANTO" arriba
-        if int(t * 2.5) % 2 == 0:
-            d.ellipse([60, 178, 84, 202], fill=LIME)
-        d.text((96, 170), "ADELANTO", font=font(F_TIT, 34), fill=WHITE)
         draw_caption(img, t, on_video=True, y0=1180)
     if HOOK_END - 0.1 < t < starts[1] + 0.25:
         x = (t - HOOK_END) / (starts[1] + 0.25 - HOOK_END)

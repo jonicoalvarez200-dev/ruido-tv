@@ -1,11 +1,14 @@
-# "Live is Life" — resumen para redes (v4) · PARA REVISAR
+# "Live is Life" — resumen para redes (v5) · PARA REVISAR
 
 - **Origen:** `live is life.mp4` (Google Drive, 2 min, Sábado de Glorias con Charly Moreno).
-- **Resultado (97 s, vertical 1080x1920, 30 fps):**
-  - `ruido-tv-live-is-life-resumen-v4_tiktok.mp4`: con la canción original en el video de Diego (TikTok/Kick).
-  - `ruido-tv-live-is-life-resumen-v4.mp4`: sin la canción (YouTube/Facebook, según la decisión de audio por plataforma).
-  - Audio audio a -14 LUFS (lo que piden Reels, TikTok y Shorts).
+- **Resultado:** `ruido-tv-live-is-life-resumen-v5.mp4`, vertical 1080x1920, 30 fps, 97 s, audio a -14 LUFS. Una sola versión, con la canción (los créditos van en el comentario).
   El MP4 **no va en este repositorio**: subirlo a Google Drive.
+
+## Primer comentario (créditos) — pegar al publicar
+> 🎵 "Live Is Life" — Opus (1984).
+> 🎥 Imágenes del precalentamiento de Diego Maradona con el Napoli (19/04/1989), tomadas de @AFASeleccionEN en TikTok.
+> 🎙️ Charly Moreno en Sábado de Glorias, sábados de 14 a 18 h por LV7 Radio Tucumán y en kick.com/RadioTV_ok.
+> Los derechos de la música y las imágenes pertenecen a sus dueños.
 
 ## Cómo está armado
 1. **Gancho (0–6 s):** "Y Diego empezó a hacer jueguitos, a bailar… con los cordones desatados" + título "La canción que Maradona hizo eterna". Golpe de sonido y destello blanco para pasar a la historia.
@@ -18,6 +21,11 @@
 - Placa final: se agregó **KICK · kick.com/RadioTV_ok**.
 - Subtítulos y título: "Life is Life" → **"Live is Life"** (nombre correcto de la canción).
 - Al final, 10,5 s del video de Diego en el precalentamiento (archivo de WhatsApp que pasó el dueño, segundos 55 a 65,5; va en `trabajo/wa/clip.mp4`). Se usa a pantalla completa y **sin los créditos ni la placa de TikTok**: las marcas de agua (TikTok y AFA, fijas en ese tramo) quedan tapadas por dos carteles de RUIDO TV ("19.04 1989 · Napoli vs. Bayern" y "Live is Life"). Sin el audio original (es la canción con derechos); suena el latido propio.
+
+## Cambios v5 (2026-12-13)
+- Lleva la canción: baja debajo de la voz de Charly en el arranque y completa en el video de Diego del final. Una sola versión.
+- Textos más limpios: sin "Capítulo N", sin "lo que nadie te contó", sin "adelanto", sin fondo con "HACEMOS RUIDO" repetido. Títulos cortos: Maradona y «Live is Life» · Ibiza · Austria, 1984 · La grabación · 1985 · 19 de abril de 1989 · Napoli vs. Bayern.
+- Los carteles que tapan las marcas de agua ahora solo dicen "19.04 1989" y "Live is Life".
 
 ## Cambios v4 (2026-12-13)
 - Se sacó la placa "Empecemos por el principio" (no le gustó al dueño). Del adelanto con Diego se pasa a la historia con el destello blanco del primer video.
