@@ -11,7 +11,7 @@ SEGS = [
     (167.60, 170.30, "LOS HITS DE", "EDUARDO FRANCO"),
     (175.35, 186.30, "LOS HITS DE", "EDUARDO FRANCO"),
 ]
-END_SRC = (145.70, 151.50)  # archivo: "Tú me diste amor, amor y fe, tú me diste fe, amor y fe" (canción original)
+END_SRC = (145.70, 155.60)  # archivo: "Tú me diste amor, amor y fe, tú me diste fe, amor y fe" (canción original)
 
 FIX = {"Rodillas": "rodillas", "a@178.70": "de"}
 LIME_WORDS = {"BEATLES", "SUDAMERICANOS", "IRACUNDOS", "AMÉRICA", "LATINA",
@@ -92,7 +92,7 @@ sw = [(w["s"] - END_SRC[0] + E, w["w"].strip()) for w in wa if END_SRC[0] <= w["
 groups = [[0, 1, 2, 3], [4, 5, 6], [7, 8, 9, 10], [11, 12, 13]]
 for gi, g in enumerate(groups):
     st = sw[g[0]][0]
-    en = sw[groups[gi + 1][0]][0] if gi + 1 < len(groups) else TOTAL - 0.3
+    en = sw[groups[gi + 1][0]][0] if gi + 1 < len(groups) else sw[g[-1]][0] + 0.9
     txt = " ".join(sw[k][1] for k in g).upper().rstrip(",")
     txt = txt.replace("AMOR", r"{\c&H1FFFD7&}AMOR{\c&HFFFFFF&}").replace("FE", r"{\c&H1FFFD7&}FE{\c&HFFFFFF&}")
     ev.append(f"Dialogue: 2,{t(st)},{t(en)},Cap,,0,0,0,,{{\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}}{txt}")
@@ -150,20 +150,21 @@ for i, (a, b, *_) in enumerate(SEGS):
 a, b = END_SRC
 k = add_input(ARCH, a, b)
 look_end = look.replace("0.05*t/3", "0.03*t/3")
-fc.append(f"[{k}:v]trim=0:{END_LEN},setpts=PTS-STARTPTS,crop=621:520:330:0,{look_end},fade=t=in:d=0.15:color=white[v{n}]")
-fc.append(f"[{k}:a]atrim=0:{END_LEN},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume=-17dB,afade=t=in:d=0.08,afade=t=out:st={END_LEN-0.9}:d=0.9[a{n}]")
+fc.append(f"[{k}:v]trim=0:{END_LEN},setpts=PTS-STARTPTS,crop=573:480:355:0,{look_end},fade=t=in:d=0.15:color=white[v{n}]")
+fc.append(f"[{k}:a]atrim=0:{END_LEN},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume=-17dB,afade=t=in:d=0.08,afade=t=out:st={END_LEN-2.4}:d=2.4[a{n}]")
 fc.append("".join(f"[v{i}][a{i}]" for i in range(n + 1)) + f"concat=n={n+1}:v=1:a=1[cv0][ca]")
 for j, (a2, b2, x2) in enumerate(BR):
     k = add_input(ARCH, a2, b2)
     fc.append(f"[{k}:v]trim=0:{b2-a2},setpts=PTS-STARTPTS,crop=621:520:{x2}:0,{look}" + (",fade=t=in:d=0.12:color=white" if j == 0 else "") + f"[br{j}]")
 fc.append("".join(f"[br{j}]" for j in range(len(BR))) + f"concat=n={len(BR)}:v=1:a=0,setpts=PTS+{BR_AT}/TB[brall]")
 fc.append("[cv0][brall]overlay=0:0:eof_action=pass[cv]")
-fc.append(f"color=c=0x0A0A0A:s=1080x1920:r=30:d={TOTAL}[bg]")
-fc.append("[cv]pad=1092:916:6:6:color=0xD7FF1F[cvb]")  # marco lima
+fc.append("[cv]split[cvf][cvbg]")
+fc.append("[cvbg]scale=-2:480,crop=270:480,boxblur=luma_radius=14:luma_power=2:chroma_radius=14:chroma_power=2,scale=1080:1920:flags=bicubic,colorlevels=romax=0.5:gomax=0.5:bomax=0.5,eq=saturation=1.15[bg]")
+fc.append("[cvf]pad=1092:916:6:6:color=0xD7FF1F[cvb]")  # marco lima
 fc.append("[bg][cvb]overlay=-6:629[b1]")
 fc.append("[0:v]scale=300:-1[logo]")
 fc.append("[b1][logo]overlay=(W-w)/2:62[b2]")
-fc.append(f"[b2]ass={S}/caps.ass:fontsdir={REPO}/assets/fuentes,format=yuv420p[vout]")
+fc.append(f"[b2]ass={S}/caps.ass:fontsdir={REPO}/assets/fuentes,fade=t=out:st={TOTAL-1.8}:d=1.8,format=yuv420p[vout]")
 fc.append("[ca]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
 
 cmd = ["ffmpeg", "-v", "error", "-y", *inputs,

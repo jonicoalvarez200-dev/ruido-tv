@@ -20,3 +20,4 @@
 | 2026-12-13 | Reel "Los Iracundos" (vertical, 42 s) | v1 | `contenido/clips/2026-12-13-los-iracundos/` (MP4 en Drive) | Propuesta, esperando aprobación |
 | 2026-12-13 | Reel "Los Iracundos" con imágenes de archivo | v2 | `contenido/clips/2026-12-13-los-iracundos/` (MP4 en Drive) | Propuesta, esperando aprobación |
 | 2026-12-13 | Reel "Los Iracundos" con cierre cantado | v3 | `contenido/clips/2026-12-13-los-iracundos/` (MP4 en Drive) | Propuesta, esperando aprobación |
+| 2026-12-13 | Reel "Los Iracundos" fondo desenfocado + final con desvanecido | v4 | `contenido/clips/2026-12-13-los-iracundos/` (MP4 en Drive) | Propuesta, esperando aprobación |

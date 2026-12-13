@@ -41,3 +41,4 @@
 - Guion y script: `contenido/clips/2026-12-13-los-iracundos/`.
 - v2 del reel: se sumaron 6 s de imágenes de archivo de la banda (video que pasó el dueño), recortadas para que no salga la marca de TikTok y con estilo vintage. **Esperando aprobación.**
 - v3 del reel: cierra con 5 s de Los Iracundos cantando "Tú me diste amor, amor y fe…" (audio e imagen del video de archivo, sincronizados), a pedido del dueño. **Esperando aprobación.**
+- v4 del reel: fondo con la imagen desenfocada en vez de negro, y final más largo con desvanecido (pedido del dueño). **Esperando aprobación.**
