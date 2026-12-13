@@ -39,3 +39,5 @@
 - Se tomaron del Drive los dos videos de Elvis del vivo de Sábado de Glorias y se armó un clip vertical de 1 min 20 s: "El tema de Elvis que habla de una relación tóxica" (la historia real de "Suspicious Minds" contada por Charly). Subtítulos palabra por palabra y marca de RUIDO TV.
 - Se verificó que el clip no lleva música con derechos (Charly habla sin música de fondo; en los últimos segundos se quitó la canción).
 - Ficha, cortes y scripts: `contenido/clips/2026-12-elvis-suspicious-minds/`. El MP4 va al Drive, no al repositorio. **Esperando aprobación; no se publicó.**
+- El dueño aprobó la v1 del clip de Elvis. Se hizo la v2: final con Elvis en vivo cantando "Suspicious Minds", sin la marca de TikTok y con la letra subtitulada en español.
+- Corrección pedida por el dueño: los horarios van con "hs" ("de 14 a 18 hs"). Quedó como regla en `CLAUDE.md` y se corrigió en fichas, estado actual, textos de KickBot y el clip. Falta regenerar los gráficos ya exportados (ver pendientes).

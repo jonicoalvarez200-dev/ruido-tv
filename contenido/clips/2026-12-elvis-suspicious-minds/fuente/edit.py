@@ -4,7 +4,8 @@ AUDIO = sys.argv[1] if len(sys.argv)>1 else SRC
 OUT = sys.argv[2] if len(sys.argv)>2 else 'elvis-suspicious-minds-v1.mp4'
 SEG=[(94.60,112.00),(113.05,119.30),(122.60,133.90),(139.35,143.80),(151.55,163.75),
      (168.50,173.80),(174.55,179.30),(197.05,207.20),(238.80,244.20)]
-OUTRO=3.5
+import os
+OUTRO=float(os.environ.get('OUTRO','3.5'))
 # palabras con tiempos
 words=[]
 for line in open('../elvis/words2.txt'):
@@ -70,10 +71,10 @@ fc.append(''.join(f"[v{i}][a{i}]" for i in range(n))+f"concat=n={n}:v=1:a=1[cv][
 fc.append(f"color=c=0x0A0A0A:s=1080x1920:r=30:d={total:.3f}[bg]")
 fc.append("[bg][cv]overlay=0:460:shortest=1[b1]")
 fc.append("[b1][2:v]overlay=0:0,subtitles=subs.ass:fontsdir=/home/user/ruido-tv/assets/fuentes,format=yuv420p,fade=t=in:d=0.25[main]")
-fc.append(f"[3:v]scale=1080:1920,fps=30,format=yuv420p,trim=0:{OUTRO},setpts=PTS-STARTPTS,fade=t=in:d=0.3[ov]")
-fc.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{OUTRO}[sil]")
+if OUTRO>0: fc.append(f"[3:v]scale=1080:1920,fps=30,format=yuv420p,trim=0:{OUTRO},setpts=PTS-STARTPTS,fade=t=in:d=0.3[ov]")
+if OUTRO>0: fc.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{OUTRO}[sil]")
 fc.append("[ca]aformat=sample_rates=48000:channel_layouts=stereo,loudnorm=I=-14:TP=-1.5:LRA=11[can]")
-fc.append("[main][can][ov][sil]concat=n=2:v=1:a=1[V][A]")
+fc.append("[main][can][ov][sil]concat=n=2:v=1:a=1[V][A]" if OUTRO>0 else "[main]null[V];[can]anull[A]")
 cmd=['ffmpeg','-v','error','-y','-i',SRC,'-i',AUDIO,'-i','overlay.png','-loop','1','-i','outro.png',
      '-filter_complex',';'.join(fc),'-map','[V]','-map','[A]','-c:v','libx264','-preset','medium','-crf','19',
      '-profile:v','high','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',OUT]

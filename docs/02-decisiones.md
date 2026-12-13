@@ -23,3 +23,5 @@
 - Formato: vertical 9:16, subtítulos grandes palabra por palabra, gancho escrito arriba, logo y horario abajo, placa final. Dejar libre la franja de abajo para los botones de las redes.
 - Los clips se arman **sin música con derechos**: así sirven para todas las redes. Si se quiere música, se agrega desde la biblioteca de cada red.
 - Para elegir qué recortar se prioriza una historia o dato curioso que se entienda sin haber visto el programa.
+- **Horarios con "hs"** ("de 14 a 18 hs"), nunca "h". Pedido del dueño; regla 6 de `CLAUDE.md`.
+- Clip de Elvis v2 con música y video originales de Elvis al final: el dueño lo pidió para darle más gancho. Queda la v1 (sin música con derechos) como opción para YouTube y Facebook.

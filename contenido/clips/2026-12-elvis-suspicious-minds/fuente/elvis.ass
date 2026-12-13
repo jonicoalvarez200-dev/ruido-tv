@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Archivo Black,64,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H99000000,0,0,0,0,100,100,0,0,1,5,3,2,90,90,500,1
+Style: K,Inter ExtraBold,34,&H001FFFD7,&H00FFFFFF,&H000A0A0A,&H99000000,0,0,0,0,100,100,3,0,1,3,0,8,60,60,170,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:28.40,K,,0,0,0,,♪ SUSPICIOUS MINDS · ELVIS PRESLEY
+Dialogue: 0,0:00:01.90,0:00:05.45,S,,0,0,0,,NO PODEMOS SEGUIR JUNTOS
+Dialogue: 0,0:00:05.45,0:00:08.50,S,,0,0,0,,CON MENTES {\c&H1FFFD7&}DESCONFIADAS
+Dialogue: 0,0:00:08.65,0:00:12.95,S,,0,0,0,,Y NO PODEMOS CONSTRUIR NUESTROS SUEÑOS
+Dialogue: 0,0:00:12.95,0:00:16.20,S,,0,0,0,,SOBRE MENTES {\c&H1FFFD7&}DESCONFIADAS
+Dialogue: 0,0:00:17.20,0:00:22.80,S,,0,0,0,,AY, QUE NUESTRO AMOR SOBREVIVA
+Dialogue: 0,0:00:23.05,0:00:28.20,S,,0,0,0,,VOY A SECAR LAS LÁGRIMAS DE TUS OJOS

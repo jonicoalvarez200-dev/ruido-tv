@@ -25,7 +25,8 @@
 ## Redes actuales
 - [ ] Kick: subir avatar y banners de RUIDO TV (listos en `marca/05-redes-sociales/v1/kick/`) y cambiar identificador y biografía
 - [ ] Cuando se apruebe el nombre: decidir si se publican los teasers (borradores en vidIQ) y cambiar nombre, usuario, foto y bio en TikTok, Instagram y YouTube
-- [ ] Clip de Elvis v1 (`contenido/clips/2026-12-elvis-suspicious-minds/`): aprobar o pedir cambios, subir el MP4 al Drive y decidir en qué redes y cuándo se publica.
+- [ ] Clip de Elvis v2 (`contenido/clips/2026-12-elvis-suspicious-minds/`): visto bueno, subir v1 y v2 al Drive y decidir en qué redes y cuándo se publica (v2 tiene música con derechos: mejor v1 para YouTube y Facebook).
+- [ ] Cambiar "14 a 18 h" por "14 a 18 hs" en los gráficos ya exportados y volver a generarlos: marcos de OBS v1 y v2 (`streaming/obs/overlays/`), video de espera (`streaming/obs/escenas/v1/`), piezas de Kick (`marca/05-redes-sociales/v1/kick/`) y `marca/02-logos/generar_identidad.py`.
 
 ## Etapa 6 — OBS (adelantada por Sábado de Glorias)
 - [ ] Responder las preguntas del plan técnico (audio de LV7, cámara, velocidad de subida, versión de OBS): `streaming/obs/plan-tecnico-sabado-de-glorias-v1.md`

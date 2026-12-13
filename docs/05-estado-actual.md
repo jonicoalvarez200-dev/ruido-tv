@@ -17,7 +17,7 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 
 ## Programa: Sábado de Glorias (datos reales)
 - Conductor: Carlos Moreno; **en pantalla figura como "Charly Moreno"**.
-- Sábados de 14 a 18 h, por LV7 Radio Tucumán. Música del recuerdo, poco fútbol; se va a ampliar.
+- Sábados de 14 a 18 hs, por LV7 Radio Tucumán. Música del recuerdo, poco fútbol; se va a ampliar.
 - **LV7 autorizó** retransmitir el programa en video (falta tenerlo por escrito).
 - Ficha: `contenido/programas/sabado-de-glorias/ficha.md`.
 - Música y derechos: `contenido/programas/sabado-de-glorias/musica-y-derechos.md`. Spotify y YouTube no sirven como fuente; la música del recuerdo famosa no es libre.

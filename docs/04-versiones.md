@@ -17,4 +17,5 @@
 | 2026-12-05 | Marco horizontal con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en OBS) |
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
-| 2026-12-13 | Clip vertical "El tema de Elvis que habla de una relación tóxica" | v1 | `contenido/clips/2026-12-elvis-suspicious-minds/` (MP4 en Drive) | Propuesta, esperando aprobación |
+| 2026-12-13 | Clip vertical "El tema de Elvis que habla de una relación tóxica" | v1 | `contenido/clips/2026-12-elvis-suspicious-minds/` (MP4 en Drive) | Aprobada |
+| 2026-12-13 | Clip vertical Elvis + final con Elvis en vivo subtitulado | v2 | `contenido/clips/2026-12-elvis-suspicious-minds/` (MP4 en Drive) | Esperando visto bueno |

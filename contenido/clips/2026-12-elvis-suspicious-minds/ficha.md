@@ -1,9 +1,17 @@
-# Clip: "El tema de Elvis que habla de una relación tóxica" — v1 (PROPUESTA)
+# Clip: "El tema de Elvis que habla de una relación tóxica" — v2
 
 - **Programa:** Sábado de Glorias (Charly Moreno), grabación del vivo.
 - **Fuente:** Google Drive, `elvis2.mp4` (4 min 11 s). También está `elvis 1.mp4` (3 min), que es la previa tipo adivinanza ("el blanco con voz de negro") y termina con la canción sonando: no se usó.
 - **Resultado:** vertical 1080x1920, 30 fps, 1 min 20 s (77 s de Charly + 3,5 s de placa final). Pesa ~27 MB. **El MP4 no va en el repositorio**: subirlo al Drive.
-- **Estado:** propuesta, esperando aprobación del dueño. No se publicó en ningún lado.
+- **Estado:** v1 aprobada por el dueño ("está perfecto"). v2 = v1 + final con Elvis en vivo (pedido del dueño), esperando visto bueno. No se publicó en ningún lado.
+
+## v2 (2026-12-13)
+- Después de "la leyenda Elvis Presley" entran 28,5 s de Elvis cantando "Suspicious Minds" en vivo (video que mandó el dueño por WhatsApp; es un repost de la cuenta de TikTok @rockelvispresley).
+- Se borró la marca de agua de TikTok (arriba a la izquierda hasta el segundo 5, después abajo a la derecha) y se cortó la placa final de TikTok.
+- Subtítulos en español de la letra (traducción propia): "No podemos seguir juntos / con mentes desconfiadas / Y no podemos construir nuestros sueños / sobre mentes desconfiadas / Ay, que nuestro amor sobreviva / voy a secar las lágrimas de tus ojos".
+- Horario corregido a "14 a 18 hs".
+- Duración total: 1 min 49 s (77 s Charly + 28,5 s Elvis + 3,5 s placa). Pasos: `edit.py` con `OUTRO=0` (parte de Charly), `elvis.ass` + comando de ffmpeg con `delogo` (parte de Elvis), placa y unión.
+- **Ojo derechos:** la v2 SÍ tiene música y video con derechos (grabación original de Elvis y la filmación del recital). En YouTube y Facebook es casi seguro que lo detecten (pueden silenciarlo, ponerle publicidad a favor del dueño de los derechos o bloquearlo); en TikTok e Instagram puede pasar o quedar silenciado. Para YouTube y Facebook conviene usar la v1, que no tiene música.
 
 ## Qué se hizo
 - Se eligió la parte donde Charly cuenta la historia real de "Suspicious Minds" (Mark James, 1968, triángulo amoroso). Gancho: "relación tóxica", que es lo que hace frenar a alguien que scrollea.
@@ -19,7 +27,7 @@
 - Resultado: **el clip no tiene música con derechos**; sirve para TikTok, Instagram, YouTube Shorts y Facebook. Si se quiere música, conviene agregarla desde la biblioteca de cada red.
 
 ## Texto sugerido para la publicación (borrador)
-> ¿Sabías que "Suspicious Minds" no la escribió Elvis? 🎙️ Charly Moreno cuenta la historia real detrás del tema en #SábadoDeGlorias. Sábados de 14 a 18 h, también en LV7 Radio Tucumán. #Elvis #ElvisPresley #MúsicaDelRecuerdo #Tucumán #RuidoTV
+> ¿Sabías que "Suspicious Minds" no la escribió Elvis? 🎙️ Charly Moreno cuenta la historia real detrás del tema en #SábadoDeGlorias. Sábados de 14 a 18 hs, también en LV7 Radio Tucumán. #Elvis #ElvisPresley #MúsicaDelRecuerdo #Tucumán #RuidoTV
 
 ## Cómo regenerarlo
 En `fuente/`: `node shot.js` (gráficos) y `python3 edit.py <audio> <salida.mp4>`. Los scripts esperan los videos de Drive y la transcripción en una carpeta `../elvis/` (ver rutas al principio de `edit.py`); la transcripción se hizo con faster-whisper (modelo "small").
