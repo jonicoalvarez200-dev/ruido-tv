@@ -18,3 +18,5 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-13 | Los horarios se escriben con **HS** ("14 a 18 HS"), no "h" | Pedido del dueño | Aprobada. Aplicada en el clip de Quinceañera; falta corregir marcos de OBS, video de espera, Kick y KickBot |
+| 2026-12-13 | En los clips para redes no se incluye la música con derechos: solo la voz del conductor | Evita bloqueos y reclamos en YouTube/Facebook/Instagram | Propuesta técnica |

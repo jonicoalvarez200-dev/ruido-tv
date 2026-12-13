@@ -34,3 +34,10 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Clip para redes: "La historia de Quinceañera" (Grupo Caricia)
+- Se tomó `caricia1.mp4` de Drive (carpeta "Sábados de Gloria", 3:43, Charly contando la historia del tema "Quinceañera").
+- Se transcribió el audio (faster-whisper, en la compu de trabajo, gratis) y se eligieron 6 tramos: el gancho "no nació como vals", la llegada desde Perú, el disco de oro y platino, el detalle de los ruleros y el cierre.
+- Se armó un clip vertical 1080x1920 de 54 s: título "LA HISTORIA DE QUINCEAÑERA", carteles de capítulo, subtítulos grandes con la palabra actual en lima, barra de progreso y ficha del programa con "Sábados de 14 a 18 HS".
+- **Se dejó afuera el tramo donde suena la canción** (derechos de autor). Debajo de la voz no se detectó música, pero conviene escucharlo antes de subirlo a YouTube o Facebook.
+- Script para regenerarlo: `redes/videos/caricia-quinceanera/armar.py`. El MP4 no va al repositorio (va a Drive). **Borrador, sin publicar: espera aprobación.**
