@@ -55,3 +55,6 @@ Fuente extra: un clip vertical de "San Francisco" con imágenes de 1967 que mand
 - Se comprobó que el audio original de Charly no trae música de fondo (en las pausas solo hay ambiente del estudio).
 - Arreglo: con demucs (separador de voces gratuito) se sacó la voz de Scott y quedó solo la música. Bajo Charly va **solo el instrumental**, unos 14 dB más bajo que su voz. Cuando Charly termina, pasa sin corte a la canción completa a pleno.
 - Para regenerar: `pip install demucs` y `python3 -m demucs -n htdemucs --two-stems=vocals -o sep/out sep/cancion.wav` (donde `cancion.wav` es el audio del clip limpio). Script: `armar_video_v4.py`.
+
+## v5 (2026-12-13): Kick en la placa final — versión final
+- Se sumó "Seguinos en vivo en Kick" + kick.com/nico_pompier (botón verde) en la placa final. Es el canal real; cuando se renombre la cuenta a RUIDO TV, cambiar `KICK_URL` en `armar_video_v5.py` y volver a generar.

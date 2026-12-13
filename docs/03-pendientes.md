@@ -40,7 +40,8 @@
 - [ ] Sin empezar (ver `CLAUDE.md`)
 
 ## Clips de redes
-- [ ] Revisar el clip "¿Cómo nació San Francisco?" (`contenido/clips/2026-12-13-san-francisco/`) y aprobarlo o pedir cambios (¿versión de 60 s?)
+- [x] Clip "¿Cómo nació San Francisco?" terminado (v5)
+- [ ] Cuando se renombre el Kick a RUIDO TV, regenerar la placa del clip con el nuevo usuario
 - [x] Sumarle la canción y el videoclip (v2)
 - [ ] Subir el MP4 final a Google Drive
 - [x] Sacar la marca de agua de TikTok (v3; queda un crédito chico a @franklafey en la placa)
