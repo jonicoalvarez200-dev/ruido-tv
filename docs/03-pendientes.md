@@ -36,5 +36,9 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## Clips para redes
+- [ ] Revisar y aprobar el resumen "Live is Life" v1; subir el MP4 a Drive
+- [ ] Decidir si se publica y en qué redes (con la cuenta ya renombrada)
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

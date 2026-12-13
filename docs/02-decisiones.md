@@ -18,3 +18,5 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-13 | Clips de resumen en vertical 1080x1920 con fondo lima, subtítulos palabra por palabra y capítulos | Sirve igual para Reels, TikTok y Shorts; pedido de "sin fondo negro" | Propuesta, en revisión |
+| 2026-12-13 | No usar la canción original en los clips; fondo sonoro propio sintetizado | La música del recuerdo famosa tiene derechos (ver musica-y-derechos.md) | Propuesta |

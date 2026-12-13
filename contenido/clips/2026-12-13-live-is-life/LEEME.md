@@ -1,0 +1,30 @@
+# "Live is Life" — resumen para redes (v1) · PARA REVISAR
+
+- **Origen:** `live is life.mp4` (Google Drive, 2 min, Sábado de Glorias con Charly Moreno).
+- **Resultado:** `ruido-tv-live-is-life-resumen-v1.mp4`, vertical 1080x1920, 30 fps, 85 s, audio a -14 LUFS (lo que piden Reels, TikTok y Shorts).
+  El MP4 **no va en este repositorio**: subirlo a Google Drive.
+
+## Cómo está armado
+1. **Gancho (0–6 s):** "Y Diego empezó a hacer jueguitos, a bailar… con los cordones desatados" + título "La canción que Maradona hizo eterna". Golpe de sonido y destello blanco para pasar a la historia.
+2. **Historia en 6 capítulos**, en orden: cómo nació la canción · 1984 Austria · la falla de la cinta que la hizo histórica · 1985 éxito mundial · 19/04/1989 · el baile de Diego. Cierra con "lo siguen haciendo" y la placa final (logo, "Hacemos ruido.", Sábado de Glorias, sábados 14 a 18 h, LV7).
+3. **Cortes que no se notan:** cada corte cae en un silencio entre palabras (medido en el audio), con fundido de sonido de 12 ms y fundido de imagen de 0,2 s. Además cada tramo tiene un encuadre distinto (acercamiento suave hacia la cara), así parece otra cámara.
+4. **Diseño:** fondo lima de marca con "HACEMOS RUIDO" en movimiento (sin negro), cámara con borde negro, zócalo de Charly Moreno, subtítulos palabra por palabra (Archivo Black), barras de audio que siguen la voz real y barra de progreso.
+5. **Sonido de fondo:** acorde grave y latido sintetizados por código (propios, sin derechos). No se usó la canción "Live is Life" (tiene derechos).
+
+## Tramos usados (segundos del original)
+99.2–105.2 (gancho) · 0.0–1.4 · 3.0–4.5 · 4.5–9.9 · 24.7–27.5 · 29.3–35.6 · 35.6–42.2 · 46.0–55.1 · 66.3–70.9 · 76.0–82.2 · 82.5–97.0 · 97.4–107.7 · 108.8–116.0
+
+Subtítulos corregidos a mano: "Cueva de Agüefa" → "Copa UEFA", "el ritmo" → "al ritmo".
+
+## Cómo regenerarlo
+Requiere ffmpeg, Python con Pillow, numpy y faster-whisper.
+```
+mkdir -p trabajo/src trabajo/out   # poner el video como trabajo/src/live.mp4
+ffmpeg -i trabajo/src/live.mp4 -vn -ac 1 -ar 16000 trabajo/src/audio.wav
+python3 transcribir.py trabajo/src/audio.wav trabajo/src/tr.json
+(cd trabajo && python3 ../silencios.py -38)
+TRABAJO=trabajo python3 render.py           # "preview" para ver 8 cuadros sueltos
+ffmpeg -i trabajo/out/video_only.mp4 -i trabajo/out/audio.wav -map 0:v -map 1:a -c:v copy \
+  -af "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=10:release=150,loudnorm=I=-14:TP=-1.5:LRA=9" \
+  -c:a aac -b:a 192k -movflags +faststart -shortest ruido-tv-live-is-life-resumen-v1.mp4
+```

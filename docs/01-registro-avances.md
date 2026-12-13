@@ -34,3 +34,9 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Video resumen "Live is Life"
+- Pedido del dueño: resumen del video "live is life" (Drive) con gancho, sin que se noten los cortes, diseño RUIDO TV sin fondo negro.
+- Se transcribió el audio, se eligieron 13 tramos y se armó un vertical de 85 s: gancho con Maradona, 6 capítulos y placa final. Fondo lima de marca, subtítulos palabra por palabra, barras de audio reales.
+- Cortes en silencios entre palabras + fundido corto + cambio de encuadre en cada tramo. Fondo sonoro sintetizado (sin derechos); no se usó la canción.
+- Scripts y detalle: `contenido/clips/2026-12-13-live-is-life/LEEME.md`. El MP4 se entregó en el chat; falta subirlo a Drive. **En revisión, no publicado.**
