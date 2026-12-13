@@ -29,3 +29,8 @@ El pasado vuelve cada sábado 🎶
 ¿Qué canción querés escuchar este sábado? Dejala en los comentarios 👇
 
 #SabadoDeGlorias #MusicaDelRecuerdo #RadioEnVivo #LV7 #Tucuman
+
+## Versiones cortas (v1, mismo estilo lima)
+- **Historias, `saludo-historias-60s-v1.mp4` (59 s):** "El próximo sábado te invito... RadioTV_ok. Allí nos vas a escuchar, mirar, encontrar" → "Solamente en Sábado de Glorias traemos de regreso el pasado..." → "Mi nombre es Charly Moreno... para hacer sábado, sábado" → placa con la info. Se arma con `armar_historias_60s.py`.
+- **Corta, `saludo-corto-25s-v1.mp4` (28 s):** gancho "Solamente en Sábado de Glorias traemos de regreso el pasado..." → "El próximo sábado te invito... a partir de las dos de la tarde" → "para hacer sábado, sábado, sábado" → placa. Se arma con `armar_corto_25s.py`.
+- En historias, la parte de arriba (logo y cartel) puede quedar tapada por el nombre de la cuenta. Hay que revisarlo al subirla.

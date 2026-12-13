@@ -48,3 +48,4 @@
 - Resumen vertical de 1 min 21 s a partir de `Saludo.mp4` (Drive). Tiene gancho, qué es el programa, agradecimiento, invitación al próximo sábado y una placa final. Detalle y dudas para confirmar: `contenido/clips/saludo/LEEME.md`.
 - v2 del clip "Saludo": arranca con la invitación, deja entero el "sábado, sábado, sábado" del final (identidad del programa) y cierra con una placa con toda la info (horario, LV7 FM 102.7 / AM 930, Kick RadioTV_ok). El fondo dejó de ser negro: ahora es la imagen del estudio desenfocada. Dura 1 min 32 s.
 - v3 del clip "Saludo" con el estilo que pasó el dueño de referencia: fondo lima con "HACEMOS RUIDO", carteles negros, cámara con borde redondeado y sombra, subtítulos con la palabra resaltada y ecualizador abajo que sigue el audio.
+- Versiones cortas del clip "Saludo": una para historias (59 s) y una corta (28 s), con el estilo lima de la v3.

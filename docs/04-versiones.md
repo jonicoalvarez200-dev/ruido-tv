@@ -25,3 +25,5 @@
 | 2026-12-13 | Clip vertical "Saludo" (cierre del programa) | v1 | `contenido/clips/saludo/` (MP4 entregado por chat) | Borrador, en revisión |
 | 2026-12-13 | Clip vertical "Saludo": nuevo orden, placa con info, fondo desenfocado | v2 | `contenido/clips/saludo/` (MP4 entregado por chat) | Borrador, en revisión |
 | 2026-12-13 | Clip vertical "Saludo": estilo lima "HACEMOS RUIDO" (según referencia del dueño) | v3 | `contenido/clips/saludo/` (MP4 entregado por chat) | Borrador, en revisión |
+| 2026-12-13 | Clip "Saludo" para historias (59 s) | v1 | `contenido/clips/saludo/` (MP4 entregado por chat) | Borrador, en revisión |
+| 2026-12-13 | Clip "Saludo" corto (28 s) | v1 | `contenido/clips/saludo/` (MP4 entregado por chat) | Borrador, en revisión |
