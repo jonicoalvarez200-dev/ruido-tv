@@ -49,7 +49,7 @@ def snap(t, rng=0.10):
     a = max(a, 0); i = a + int(np.argmin(db[a:b])); return i / 100
 FIXED = {105.22, 55.12, 82.15, 115.95}
 SEGS = [(snap(a) if a > 0 else a, b if b in FIXED else snap(b), c) for a, b, c in SEGS]
-GAP = 0.5  # respiro con destello entre el gancho y la historia
+GAP = 1.3  # placa "empecemos por el principio" entre el adelanto y la historia
 
 starts = []; t = 0
 for a, b, c in SEGS:
@@ -163,19 +163,41 @@ def whoosh(at, gain=0.08):
     sm = np.convolve(nz, np.ones(25) / 25, "same") * env
     p = int((at - 0.45) * SR); p = max(p, 0); m = min(L, n - p)
     out[p:p + m] = sm[:m] * gain * 4; return out
-fx = boom(0.0, 0.45) + boom(T_SPEECH - 0.05, 0.6) + boom(T_END0 + 0.15, 0.5) + boom(starts[1] - 0.25, 0.55)
+fx = boom(0.0, 0.45) + boom(T_SPEECH - 0.05, 0.6) + boom(T_END0 + 0.15, 0.5) + boom(starts[1] - 0.05, 0.55)
 for c in range(1, len(CHAPTERS)):
     fx += whoosh(chap_start[c], 0.06)
 bed = (pad + pulse + fx)[:, None] * np.ones((1, 2))
-mix = voice * 1.0 + bed
-mix = np.clip(mix, -1, 1)
-with wave.open(OUT_A, "wb") as wf:
-    wf.setnchannels(2); wf.setsampwidth(2); wf.setframerate(SR)
-    wf.writeframes((mix * 32767).astype(np.int16).tobytes())
+def rewind(at, dur=0.9, gain=0.10):
+    L = int(dur * SR); x = np.arange(L) / SR
+    fr = 1400 * np.exp(-x * 2.6) + 120
+    ph = 2 * np.pi * np.cumsum(fr) / SR
+    sig = (np.sign(np.sin(ph)) * 0.4 + np.sin(ph * 2.01) * 0.3) * np.sin(np.pi * x / dur) ** 1.5
+    sig += np.convolve(rng.standard_normal(L), np.ones(12) / 12, "same") * 0.5 * np.sin(np.pi * x / dur)
+    out = np.zeros(n); p = int(at * SR); m = min(L, n - p); out[p:p + m] = sig[:m] * gain; return out
+HOOK_END = starts[1] - GAP
+fx += rewind(HOOK_END + 0.05)
+bed = (pad + pulse + fx)[:, None] * np.ones((1, 2))
+mix_base = np.clip(voice + bed, -1, 1)
+# versión TikTok: en el video de Diego suena el audio original (la canción), sin el latido
+raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(CLIP_IN), "-i", CLIP_SRC, "-t", str(CLIP_DUR + END_CARD),
+                      "-vn", "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+song = np.frombuffer(raw, np.float32).reshape(-1, 2).copy()
+p0 = int(T_SPEECH * SR); m = min(len(song), n - p0); song = song[:m]
+ts = np.arange(m) / SR
+genv = np.clip(ts / 0.12, 0, 1) * np.clip((m / SR - ts) / 2.5, 0, 1)
+song = song / (np.abs(song).max() + 1e-6) * 0.85 * genv[:, None]
+pulse_tt = pulse.copy(); pulse_tt[p0:] = 0
+bed_tt = (pad * np.where(tt >= T_SPEECH, 0.3, 1.0) + pulse_tt + fx)[:, None] * np.ones((1, 2))
+mix_tt = voice + bed_tt; mix_tt[p0:p0 + m] += song
+mix_tt = np.clip(mix_tt, -1, 1)
+for path, mx in ((OUT_A, mix_base), (OUT_A.replace(".wav", "_tiktok.wav"), mix_tt)):
+    with wave.open(path, "wb") as wf:
+        wf.setnchannels(2); wf.setsampwidth(2); wf.setframerate(SR)
+        wf.writeframes((mx * 32767).astype(np.int16).tobytes())
 
 # Espectro real de la voz para las barras
 NB = 30
-mono = mix.mean(1)
+mono = mix_base.mean(1)
 bands = np.zeros((NF, NB))
 edges = np.geomspace(90, 6000, NB + 1)
 fftf = np.fft.rfftfreq(2048, 1 / SR)
@@ -306,18 +328,64 @@ def make_clip_overlay():
     d.rectangle([0, 0, W - 1, H - 1], outline=LIME, width=14)
     return ov
 CLIP_OV = make_clip_overlay()
-clip_pipe = None; clip_idx = -1; clip_cur = None
-def clip_frame(i):
-    global clip_pipe, clip_idx, clip_cur
-    if clip_pipe is None:
-        clip_pipe = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(CLIP_IN), "-i", CLIP_SRC, "-t", str(CLIP_DUR + 0.5),
-            "-vf", "fps=30,scale=1080:1920:flags=lanczos,eq=contrast=1.05:saturation=1.12,unsharp=5:5:0.5",
-            "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
-    while clip_idx < i:
-        buf = clip_pipe.stdout.read(W * H * 3)
-        if len(buf) == W * H * 3: clip_cur = buf
-        clip_idx += 1
-    return Image.frombytes("RGB", (W, H), clip_cur)
+class ClipReader:
+    def __init__(self, start, dur): self.start, self.dur, self.p, self.i, self.cur = start, dur, None, -1, None
+    def get(self, i):
+        if self.p is None:
+            self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(self.start), "-i", CLIP_SRC, "-t", str(self.dur + 0.5),
+                "-vf", "fps=30,scale=1080:1920:flags=lanczos,eq=contrast=1.05:saturation=1.12,unsharp=5:5:0.5",
+                "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        while self.i < i:
+            buf = self.p.stdout.read(W * H * 3)
+            if len(buf) == W * H * 3: self.cur = buf
+            self.i += 1
+        return Image.frombytes("RGB", (W, H), self.cur)
+END_CLIP = ClipReader(CLIP_IN, CLIP_DUR)
+def clip_frame(i): return END_CLIP.get(i)
+# Adelanto: imágenes que coinciden con lo que dice Charly (pelota en la cabeza, después los cordones desatados)
+HOOK_LEN = SEGS[0][1] - SEGS[0][0]
+HOOK_A = ClipReader(17.0, 4.3); HOOK_B = ClipReader(14.0, HOOK_LEN - 4.3)
+def hook_frame(t):
+    return HOOK_A.get(int(round(t * FPS))) if t < 4.3 else HOOK_B.get(int(round((t - 4.3) * FPS)))
+def make_hook_overlay():
+    a = np.zeros((H, W), np.float32)
+    a[:420] = np.linspace(150, 0, 420)[:, None]
+    a[H - 760:] = np.linspace(0, 200, 760)[:, None]
+    ov = Image.fromarray(np.dstack([np.full((H, W, 3), 10, np.uint8), a.astype(np.uint8)]), "RGBA")
+    d = ImageDraw.Draw(ov)
+    ov.paste(LOGO_W, (50, 60), LOGO_W)
+    # sticker ADELANTO (tapa el logo de AFA)
+    x0, y0, w, h = 708, 232, 318, 232
+    d.rounded_rectangle([x0 + 12, y0 + 12, x0 + w + 12, y0 + h + 12], 26, fill=LIME)
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=BLACK)
+    fa = font(F_TIT, 48); fs = font(F_INT, 28)
+    tx = "ADELANTO"; d.text((x0 + (w - fa.getlength(tx)) / 2, y0 + 22), tx, font=fa, fill=LIME)
+    tx = "DEL FINAL"; d.text((x0 + (w - fa.getlength(tx)) / 2, y0 + 88), tx, font=fa, fill=WHITE)
+    tx = "miralo completo"; tw = fs.getlength(tx) + 30; tx0 = x0 + (w - tw) / 2
+    d.text((tx0, y0 + 166), tx, font=fs, fill=LIME)
+    ax = tx0 + tw - 18; d.polygon([(ax - 11, y0 + 180), (ax + 11, y0 + 180), (ax, y0 + 196)], fill=LIME)
+    # sticker LIVE IS LIFE (tapa TikTok)
+    x0, y0, w, h = 790, 1410, 276, 250
+    d.rounded_rectangle([x0 - 10, y0 + 10, x0 + w - 10, y0 + h + 10], 26, fill=LIME)
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=BLACK)
+    fl = font(F_TIT, 66)
+    for i, tx in enumerate(["LIVE", "IS", "LIFE"]):
+        d.text((x0 + (w - fl.getlength(tx)) / 2, y0 + 14 + i * 74), tx, font=fl, fill=LIME if tx != "IS" else WHITE)
+    # título del video
+    ft = font(F_TIT, 64); lines = ["LA CANCIÓN QUE", "MARADONA HIZO ETERNA"]
+    bw = int(max(ft.getlength(x) for x in lines)) + 60
+    bx = (W - bw) // 2; by = 1700
+    d.rounded_rectangle([bx + 10, by + 10, bx + bw + 10, by + 170 + 10], 22, fill=BLACK)
+    d.rounded_rectangle([bx, by, bx + bw, by + 170], 22, fill=LIME, outline=BLACK, width=5)
+    for i, ln in enumerate(lines):
+        d.text(((W - ft.getlength(ln)) / 2, by + 14 + i * 76), ln, font=ft, fill=BLACK)
+    d.rectangle([0, 0, W - 1, H - 1], outline=LIME, width=14)
+    return ov
+HOOK_OV = make_hook_overlay()
+def rewind_icon(d, cx, cy, sz, fill):
+    for k in (0, 1):
+        x = cx - k * sz * 0.9 + sz * 0.45
+        d.polygon([(x, cy - sz / 2), (x, cy + sz / 2), (x - sz * 0.9, cy)], fill=fill)
 
 # ---- Cámara ----
 CROP = (224, 84, 866, 480)   # zona de cámara dentro del original
@@ -363,7 +431,7 @@ def seg_at(t):
 
 # ---- Subtítulos ----
 CAP_F = font(F_TIT, 76)
-def draw_caption(img, t, alpha=1.0):
+def draw_caption(img, t, alpha=1.0, on_video=False, y0=1290):
     ch = None
     for t0, t1, c in chunk_t:
         if t0 <= t < t1: ch = c; ct0 = t0; break
@@ -379,7 +447,7 @@ def draw_caption(img, t, alpha=1.0):
         cw = cw + (sp if cur else 0) + wdt; cur.append(i)
     lines.append(cur)
     pop = ease_back((t - ct0) / 0.18)
-    y = 1290 + (1 - pop) * 30
+    y = y0 + (1 - pop) * 30
     for ln in lines:
         tot = sum(widths[i] for i in ln) + sp * (len(ln) - 1)
         x = (W - tot) / 2
@@ -389,7 +457,8 @@ def draw_caption(img, t, alpha=1.0):
                 d.rounded_rectangle([x - 14, y - 4, x + widths[i] + 14, y + 96], 16, fill=BLACK)
                 d.text((x, y), texts[i], font=CAP_F, fill=LIME)
             else:
-                d.text((x, y), texts[i], font=CAP_F, fill=BLACK)
+                if on_video: d.text((x, y), texts[i], font=CAP_F, fill=WHITE, stroke_width=7, stroke_fill=BLACK)
+                else: d.text((x, y), texts[i], font=CAP_F, fill=BLACK)
             x += widths[i] + sp
         y += 104
 
@@ -412,7 +481,7 @@ enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_f
                        stdin=subprocess.PIPE)
 frames = range(NF)
 if PREVIEW:
-    frames = [int(x * FPS) for x in [0.5, 15, T_SPEECH - 0.1, T_SPEECH + 0.3, T_SPEECH + 5.0, T_SPEECH + 10.0, T_END0 + 0.15, T_END0 + 3.5]]
+    frames = [int(x * FPS) for x in [0.3, 2.5, 5.0, 6.8, 15, T_SPEECH - 0.1, T_SPEECH + 0.3, T_SPEECH + 5.0, T_SPEECH + 10.0, T_END0 + 0.15, T_END0 + 3.5]]
 for f in frames:
     t = f / FPS
     img = BASE.copy()
@@ -513,13 +582,31 @@ for f in frames:
         q3 = ease_back((t - T_END0 - 1.3) / 0.45)
         if q3 > 0.01:
             img.paste(KICK_PILL, ((W - KICK_PILL.width) // 2, int(1270 + (1 - q3) * 40)), KICK_PILL)
-    # destello blanco entre el gancho y la historia
-    hook_end = starts[1] - GAP
-    if hook_end - 0.1 < t < starts[1] + 0.25:
-        x = (t - hook_end) / (starts[1] + 0.25 - hook_end)
-        fl = max(0.0, 1 - abs(x - 0.45) / 0.45) ** 1.5
-        img = Image.blend(img.convert("RGB"), Image.new("RGB", (W, H), WHITE), min(fl, 1) * 0.92)
-    for tb in (T_SPEECH, T_END0):
+    if t < HOOK_END:
+        fr = hook_frame(t)
+        z = 1.08 - 0.06 * t / HOOK_LEN   # leve movimiento (no corre las marcas: se recorta desde el centro y se tapa con margen)
+        img = fr.convert("RGBA")
+        img.alpha_composite(HOOK_OV)
+        d = ImageDraw.Draw(img)
+        # punto que titila + "ADELANTO" arriba
+        if int(t * 2.5) % 2 == 0:
+            d.ellipse([60, 178, 84, 202], fill=LIME)
+        d.text((96, 170), "ADELANTO", font=font(F_TIT, 34), fill=WHITE)
+        draw_caption(img, t, on_video=True, y0=1180)
+    elif t < starts[1]:
+        img = BASE.copy()
+        for i, (yq, dirn) in enumerate(MQ_ROWS):
+            off = int((t * 400 * (1 + 0.15 * (i % 3))) * -1) % mq_w   # la marquesina "rebobina" rápido
+            img.paste(MQ, (-off, yq), MQ)
+        d = ImageDraw.Draw(img)
+        q = ease_back((t - HOOK_END - 0.1) / 0.35)
+        if q > 0.01:
+            rewind_icon(d, W / 2, 700, 170 * q, BLACK)
+            f1 = font(F_TIT, 92)
+            for i, ln in enumerate(["EMPECEMOS", "POR EL", "PRINCIPIO"]):
+                d.text(((W - f1.getlength(ln)) / 2, 840 + i * 108 + (1 - q) * 40), ln, font=f1, fill=BLACK)
+        img.paste(LOGO_TOP, ((W - LOGO_TOP.width) // 2, 60), LOGO_TOP)
+    for tb in (HOOK_END, starts[1], T_SPEECH, T_END0):
         if tb - 0.25 < t < tb + 0.3:
             fl = max(0.0, 1 - abs(t - tb) / 0.28) ** 1.3
             img = Image.blend(img.convert("RGB"), Image.new("RGB", (W, H), WHITE), min(fl, 1) * 0.95)

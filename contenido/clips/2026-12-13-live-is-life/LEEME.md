@@ -1,7 +1,10 @@
-# "Live is Life" — resumen para redes (v2) · PARA REVISAR
+# "Live is Life" — resumen para redes (v3) · PARA REVISAR
 
 - **Origen:** `live is life.mp4` (Google Drive, 2 min, Sábado de Glorias con Charly Moreno).
-- **Resultado:** `ruido-tv-live-is-life-resumen-v2.mp4`, vertical 1080x1920, 30 fps, 97 s, audio a -14 LUFS (lo que piden Reels, TikTok y Shorts).
+- **Resultado (98 s, vertical 1080x1920, 30 fps):**
+  - `ruido-tv-live-is-life-resumen-v3_tiktok.mp4`: con la canción original en el video de Diego (TikTok/Kick).
+  - `ruido-tv-live-is-life-resumen-v3.mp4`: sin la canción (YouTube/Facebook, según la decisión de audio por plataforma).
+  - Audio audio a -14 LUFS (lo que piden Reels, TikTok y Shorts).
   El MP4 **no va en este repositorio**: subirlo a Google Drive.
 
 ## Cómo está armado
@@ -16,6 +19,11 @@
 - Subtítulos y título: "Life is Life" → **"Live is Life"** (nombre correcto de la canción).
 - Al final, 10,5 s del video de Diego en el precalentamiento (archivo de WhatsApp que pasó el dueño, segundos 55 a 65,5; va en `trabajo/wa/clip.mp4`). Se usa a pantalla completa y **sin los créditos ni la placa de TikTok**: las marcas de agua (TikTok y AFA, fijas en ese tramo) quedan tapadas por dos carteles de RUIDO TV ("19.04 1989 · Napoli vs. Bayern" y "Live is Life"). Sin el audio original (es la canción con derechos); suena el latido propio.
 
+## Cambios v3 (pedido del dueño, 2026-12-13)
+- El gancho ahora se nota como **adelanto**: imágenes de Diego a pantalla completa (pelota en la cabeza y después los cordones desatados, coinciden con lo que dice Charly), cartel "ADELANTO DEL FINAL · miralo completo", punto que titila y subtítulos sobre el video. Las marcas de TikTok/AFA quedan tapadas igual que al final.
+- Placa de 1,3 s "⏪ EMPECEMOS POR EL PRINCIPIO" con sonido de rebobinado, y recién ahí arranca la historia.
+- Versión TikTok: en el video de Diego suena el audio original (la canción) y se apaga en la placa final.
+
 ## Tramos usados (segundos del original)
 99.2–105.2 (gancho) · 0.0–1.4 · 3.0–4.5 · 4.5–9.9 · 24.7–27.5 · 29.3–35.6 · 35.6–42.2 · 46.0–55.1 · 66.3–70.9 · 76.0–82.2 · 82.5–97.0 · 97.4–107.7 · 108.8–116.0
 
@@ -29,6 +37,7 @@ ffmpeg -i trabajo/src/live.mp4 -vn -ac 1 -ar 16000 trabajo/src/audio.wav
 python3 transcribir.py trabajo/src/audio.wav trabajo/src/tr.json
 (cd trabajo && python3 ../silencios.py -38)
 TRABAJO=trabajo python3 render.py           # "preview" para ver 8 cuadros sueltos
+# (para TikTok usar trabajo/out/audio_tiktok.wav)
 ffmpeg -i trabajo/out/video_only.mp4 -i trabajo/out/audio.wav -map 0:v -map 1:a -c:v copy \
   -af "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=10:release=150,loudnorm=I=-14:TP=-1.5:LRA=9" \
   -c:a aac -b:a 192k -movflags +faststart -shortest ruido-tv-live-is-life-resumen-v1.mp4
