@@ -39,3 +39,4 @@
 - Con las grabaciones "Sandro 1" y "Sandro 2" del Drive se armó un Reel/TikTok vertical de 1:19: gancho, la charla de Charly sobre la canción, cierre y placa final de RUIDO TV. Subtítulos animados palabra por palabra.
 - Se cortó antes de la grabación original del tema para evitar reclamos de derechos.
 - Guion y script para regenerarlo: `contenido/clips/2026-12-sandro-hecha-a-mi-medida/`. El MP4 no se sube al repo. **Esperando aprobación del dueño.**
+- Clip de Sandro v2, a pedido del dueño: escenas de la película de Sandro intercaladas (sin el logo de TikTok), tema de fondo solo donde Charly no tenía música y estribillo al final antes de la placa de RUIDO TV. **Esperando aprobación.**

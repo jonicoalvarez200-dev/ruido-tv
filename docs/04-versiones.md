@@ -17,4 +17,5 @@
 | 2026-12-05 | Marco horizontal con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en OBS) |
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
-| 2026-12-13 | Clip vertical de Sandro para redes (1:19) | v1 | `contenido/clips/2026-12-sandro-hecha-a-mi-medida/` (MP4 fuera del repo) | En revisión |
+| 2026-12-13 | Clip vertical de Sandro para redes (1:19) | v1 | `contenido/clips/2026-12-sandro-hecha-a-mi-medida/` (MP4 fuera del repo) | Reemplazada por v2 (queda como versión segura para YouTube/Facebook) |
+| 2026-12-13 | Clip vertical de Sandro para redes, con película y tema (1:28) | v2 | `contenido/clips/2026-12-sandro-hecha-a-mi-medida/` (MP4 fuera del repo) | En revisión |

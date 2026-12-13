@@ -20,3 +20,5 @@
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
 | 2026-12-13 | Los clips de redes se hacen sin la grabación original de los temas, solo con la charla del conductor | Así se pueden subir a YouTube y Facebook sin reclamos de derechos | Propuesta |
 | 2026-12-13 | La placa final de los clips no muestra usuarios ni web hasta que estén activos | Regla de "nada falso": las cuentas no se renombraron y la web no existe | Propuesta |
+| 2026-12-13 | Clip de Sandro v2 con la grabación original y escenas de la película | Pedido del dueño: más atractivo. Riesgo de reclamos en YouTube/Facebook, lo asume el dueño; para esas plataformas queda la v1 sin tema | Aprobada por el dueño (pedido directo) |
+| 2026-12-13 | El tema de fondo no se agrega donde Charly ya tiene música sonando | Que no se encimen dos temas | Pedido del dueño |

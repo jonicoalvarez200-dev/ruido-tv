@@ -40,5 +40,5 @@
 - [ ] Sin empezar (ver `CLAUDE.md`)
 
 ## Redes — clips
-- [ ] Aprobar o pedir cambios al clip de Sandro v1 (`contenido/clips/2026-12-sandro-hecha-a-mi-medida/`)
+- [ ] Aprobar o pedir cambios al clip de Sandro v2 (v1 = versión sin tema para YouTube/Facebook) (`contenido/clips/2026-12-sandro-hecha-a-mi-medida/`)
 - [ ] Cuando estén renombradas las cuentas: agregar el @usuario en la placa final de los clips

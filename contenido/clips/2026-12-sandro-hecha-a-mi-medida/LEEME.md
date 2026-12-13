@@ -20,3 +20,11 @@
 - La placa final **no** muestra usuarios ni ruidotv.com: las cuentas todavía no se renombraron y la web no está hecha.
 - Los datos del tema (álbum y fecha) son los que dijo Charly al aire; no los verificamos por otra fuente.
 - La tele del fondo del estudio (que muestra otro programa de LV7) queda casi afuera del recorte.
+
+## v2 (2026-12-13) — pedido del dueño
+- **Escenas de la película de Sandro** (video que mandó el dueño por WhatsApp, bajado de TikTok) intercaladas en 6 momentos mientras habla Charly. Su voz sigue de fondo y el zócalo "Charly Moreno" se oculta en esas escenas.
+- **El logo de TikTok no aparece:** se usa un recorte que deja afuera las dos posiciones del logo y nunca se usa la placa de TikTok del final.
+- **Tema de fondo** debajo de Charly solo en los dos primeros tramos (los de "Sandro 1"). En los de "Sandro 2" Charly ya tiene el tema sonando, así que no se agrega para no encimar.
+- **Final:** "Tú naciste hecha a mi medida…" con la escena de la película y la letra en pantalla, y después la placa de RUIDO TV con el tema que se va apagando. Dura 1:28.
+- **Derechos:** esta versión **sí tiene** la grabación original y escenas de la película. Es probable que YouTube y Facebook la reclamen o la silencien, y que Instagram o TikTok le saquen el audio. La v1 (sin el tema) es la segura para YouTube y Facebook.
+- En `armar_video.py`, el archivo de la película se tiene que llamar `sandro-pelicula.mp4`.

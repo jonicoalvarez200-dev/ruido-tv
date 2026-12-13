@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Arma el clip vertical (1080x1920) de Sandro para redes, a partir de las
-grabaciones del vivo de Sábado de Glorias ("Sandro 1.mp4" y "Sandro 2.mp4",
-que están en Google Drive, no en el repositorio).
+grabaciones del vivo de Sábado de Glorias ("Sandro 1.mp4" y "Sandro 2.mp4") y una escena
+de película con el tema ("sandro-pelicula.mp4"). Los tres van en una misma carpeta
+(son pesados: van en Google Drive, no en el repositorio).
 
 Uso:
   python3 armar_video.py CARPETA_CON_LOS_VIDEOS CARPETA_DE_SALIDA
@@ -20,7 +21,6 @@ ISO = os.path.join(REPO, "marca", "02-logos", "v1", "isotipo-lima.png")
 NEGRO, BLANCO, LIMA, GRIS = "#0A0A0A", "#FFFFFF", "#D7FF1F", "#2A2A2A"
 W, H, FPS = 1080, 1920, 30
 CAM_Y, CAM_H = 470, 1028          # donde va la cámara en el vertical
-ENDCARD_SEG = 5.0
 
 # Recortes: (video, desde, hasta, cartel de arriba, recorte de cámara)
 # Recorte de cámara = (x, y, ancho, alto) dentro del video original de 1092x614.
@@ -35,6 +35,34 @@ TRAMOS = [
     ("s2", 168.80, 179.90, ["SANDRO,", "EL GITANO"], ABIERTO),
 ]
 ARCHIVOS = {"s1": "Sandro 1.mp4", "s2": "Sandro 2.mp4"}
+PELICULA = "sandro-pelicula.mp4"   # escena de película con el tema (vino por WhatsApp, bajada de TikTok)
+
+# Recorte de la película (576x1024) que deja afuera las dos posiciones del logo de TikTok
+# (arriba a la izquierda los primeros 5 s, abajo a la derecha después). La placa de TikTok
+# del final (desde el segundo 61) no se usa nunca.
+PELI_CROP = (100, 200, 476, 453)
+
+# Escenas de la película intercaladas mientras habla Charly (su voz sigue):
+# (tramo, desde, hasta en el video de Charly, desde en la película)
+INSERTOS = [
+    (0, 3.30, 5.78, 8.6),
+    (1, 30.40, 32.60, 25.0),
+    (1, 40.70, 45.00, 49.0),
+    (2, 33.20, 37.20, 11.0),
+    (3, 119.46, 122.60, 33.0),
+    (3, 134.10, 136.12, 42.0),
+]
+# Tema de fondo: solo debajo de los tramos de "Sandro 1" (en "Sandro 2" Charly ya tiene
+# el tema sonando de fondo y no queremos encimar dos músicas).
+FONDO_TRAMOS = [0, 1]
+FONDO_DESDE = 29.6        # arranca en la estrofa "Tú, cuando me miras..."
+FONDO_VOL = 0.16
+# Final: el estribillo con la escena de la película y después la placa de RUIDO TV
+FINAL_TEMA = 14.6         # segundos del tema al final ("Tú naciste hecha a mi medida... ni valor")
+FINAL_PELI = 9.0          # de esos, cuántos se ve la película antes de la placa
+LETRA = [(0.0, 1.56, "TÚ,"), (1.56, 3.66, "NACISTE"), (3.66, 6.6, "HECHA A MI MEDIDA"),
+         (7.5, 9.0, "TÚ...")]
+CARTEL_FINAL = ["ESCUCHALA EN", "SÁBADO DE GLORIAS"]
 
 # Correcciones a la transcripción automática (clave: video y segundo de inicio de la palabra)
 CORRECCIONES = {
@@ -91,10 +119,9 @@ def graficos(out):
 
     # Carteles de arriba (uno por tramo)
     ft = fuente("ArchivoBlack-Regular.ttf", 58)
-    for i, t in enumerate(TRAMOS):
+    for i, lineas in enumerate([t[3] for t in TRAMOS] + [CARTEL_FINAL]):
         im = Image.new("RGBA", (W, 230), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
-        lineas = t[3]
         y = 115 - len(lineas) * 36
         for j, ln in enumerate(lineas):
             tw = d.textlength(ln, font=ft)
@@ -205,62 +232,104 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 pop = "{\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}" if wi == 0 else ""
                 ev.append(f"Dialogue: 0,{ts(s)},{ts(fin)},S,,0,0,0,,{{\\pos(540,1610)}}{pop}" + " ".join(partes))
         t0 += b - a
+    for (s, e, w) in LETRA:
+        ev.append(f"Dialogue: 0,{ts(t0 + s)},{ts(t0 + e)},S,,0,0,0,,{{\\pos(540,1610)}}"
+                  "{\\fscx108\\fscy108\\t(0,90,\\fscx100\\fscy100)}{\\c&H1FFFD7&}" + w)
     open(os.path.join(out, "subs.ass"), "w").write(cab + "\n".join(ev) + "\n")
     return t0
 
 
+def peli_vf(dur=None):
+    cx, cy, cw, ch = PELI_CROP
+    return (f"crop={cw}:{ch}:{cx}:{cy},scale={W}:{CAM_H}:flags=lanczos,setsar=1,fps={FPS}")
+
+
 def tramos_video(src_dir, out):
-    lista = []
+    """Cámara (solo imagen) de todos los tramos + la película del final, y la voz aparte."""
+    vids, auds = [], []
     for i, (k, a, b, _c, (cx, cy, cw, ch)) in enumerate(TRAMOS):
         dur = b - a
-        f = os.path.join(out, f"tramo{i}.mp4")
+        v, w = os.path.join(out, f"tramo{i}.mov"), os.path.join(out, f"voz{i}.wav")
         vf = (f"crop={cw}:{ch}:{cx}:{cy},scale={W}:{CAM_H}:flags=lanczos,unsharp=5:5:0.6,"
               f"setsar=1,fps={FPS}")
-        af = f"afade=t=in:d=0.04,afade=t=out:st={dur-0.06:.2f}:d=0.06,aresample=48000"
-        sh("ffmpeg", "-v", "error", "-y", "-ss", f"{a}", "-t", f"{dur}", "-i", os.path.join(src_dir, ARCHIVOS[k]),
-           "-vf", vf, "-af", af, "-c:v", "libx264", "-crf", "16", "-preset", "fast", "-c:a", "pcm_s16le", f.replace(".mp4", ".mov"))
-        lista.append(f.replace(".mp4", ".mov"))
-    with open(os.path.join(out, "lista.txt"), "w") as fh:
-        for x in lista:
-            fh.write(f"file '{x}'\n")
-    sh("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(out, "lista.txt"),
-       "-c", "copy", os.path.join(out, "camara.mov"))
+        af = f"afade=t=in:d=0.04,afade=t=out:st={dur-0.06:.2f}:d=0.06,aresample=48000,aformat=channel_layouts=stereo"
+        src = os.path.join(src_dir, ARCHIVOS[k])
+        sh("ffmpeg", "-v", "error", "-y", "-ss", f"{a}", "-t", f"{dur}", "-i", src, "-vf", vf, "-an",
+           "-c:v", "libx264", "-crf", "16", "-preset", "fast", v)
+        sh("ffmpeg", "-v", "error", "-y", "-ss", f"{a}", "-t", f"{dur}", "-i", src, "-af", af, "-c:a", "pcm_s16le", w)
+        vids.append(v); auds.append(w)
+    v = os.path.join(out, "final_peli.mov")
+    sh("ffmpeg", "-v", "error", "-y", "-ss", "0", "-t", f"{FINAL_PELI}", "-i", os.path.join(src_dir, PELICULA),
+       "-vf", peli_vf(), "-an", "-c:v", "libx264", "-crf", "16", "-preset", "fast", v)
+    vids.append(v)
+    for lista, nombre, codec in ((vids, "camara.mov", "copy"), (auds, "voz.wav", "copy")):
+        with open(os.path.join(out, nombre + ".txt"), "w") as fh:
+            for x in lista:
+                fh.write(f"file '{x}'\n")
+        sh("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(out, nombre + ".txt"),
+           "-c", codec, os.path.join(out, nombre))
 
 
-def componer(out, dur):
-    total = dur + ENDCARD_SEG
-    # momentos de cada cartel
+def componer(src_dir, out, dur):
+    fin_placa = FINAL_TEMA - FINAL_PELI
+    total = dur + FINAL_TEMA
+    peli = os.path.join(src_dir, PELICULA)
     cortes, t = [], 0.0
     for (k, a, b, *_r) in TRAMOS:
         cortes.append((t, t + b - a)); t += b - a
-    ins = ["-loop", "1", "-i", os.path.join(out, "fondo.png"),
-           "-i", os.path.join(out, "camara.mov"),
-           "-loop", "1", "-i", os.path.join(out, "zocalo.png"),
-           "-loop", "1", "-i", os.path.join(out, "placa_final.png")]
-    for i in range(len(TRAMOS)):
+    cortes.append((dur, dur + FINAL_PELI))
+    # insertos en la línea de tiempo final
+    ins_t = [(cortes[n][0] + (a - TRAMOS[n][1]), cortes[n][0] + (b - TRAMOS[n][1]), p) for n, a, b, p in INSERTOS]
+
+    ins = ["-loop", "1", "-i", os.path.join(out, "fondo.png"),       # 0
+           "-i", os.path.join(out, "camara.mov"),                     # 1
+           "-loop", "1", "-i", os.path.join(out, "zocalo.png"),       # 2
+           "-loop", "1", "-i", os.path.join(out, "placa_final.png"),  # 3
+           "-i", os.path.join(out, "voz.wav"),                        # 4
+           "-i", peli]                                                # 5
+    base_cartel = 6
+    for i in range(len(cortes)):
         ins += ["-loop", "1", "-i", os.path.join(out, f"cartel{i}.png")]
     fc = [f"[0:v]trim=duration={total},setsar=1,format=yuv420p[bg]",
-          f"[1:v]setpts=PTS-STARTPTS[cam]",
-          f"[bg][cam]overlay=0:{CAM_Y}:eof_action=pass[v0]",
-          f"[v0][2:v]overlay=30:{CAM_Y + CAM_H - 140}:enable='between(t,1.5,{dur - 0.01})'[v1]"]
+          f"[1:v]setpts=PTS-STARTPTS[cam0]"]
+    # escenas de la película encima de la cámara de Charly
+    fc.append(f"[5:v]split={len(ins_t)}" + "".join(f"[p{i}]" for i in range(len(ins_t))))
+    last = "cam0"
+    for i, (s, e, p) in enumerate(ins_t):
+        d = e - s
+        fc.append(f"[p{i}]trim=start={p}:duration={d},setpts=PTS-STARTPTS+{s}/TB,{peli_vf()}[pi{i}]")
+        fc.append(f"[{last}][pi{i}]overlay=0:0:eof_action=pass:enable='between(t,{s},{e})'[cam{i+1}]")
+        last = f"cam{i+1}"
+    fc.append(f"[bg][{last}]overlay=0:{CAM_Y}:eof_action=pass[v0]")
+    # zócalo de Charly solo cuando se lo ve a él
+    oculto = "+".join(f"between(t,{s},{e})" for s, e, _ in ins_t)
+    fc.append(f"[v0][2:v]overlay=30:{CAM_Y + CAM_H - 140}:enable='between(t,1.5,{dur - 0.01})*not({oculto})'[v1]")
     last = "v1"
     for i, (s, e) in enumerate(cortes):
-        # el cartel entra deslizándose desde arriba
-        fc.append(f"[{4 + i}:v]format=rgba,fade=t=in:st={s}:d=0.25:alpha=1[c{i}]")
+        fc.append(f"[{base_cartel + i}:v]format=rgba,fade=t=in:st={s}:d=0.25:alpha=1[c{i}]")
         fc.append(f"[{last}][c{i}]overlay=0:'215-40*max(0,1-(t-{s})/0.25)':enable='between(t,{s},{e - 0.001})'[w{i}]")
         last = f"w{i}"
-    # barra de progreso lima abajo
     fc.append(f"color=c=0xD7FF1F:s={W}x10:r={FPS}[pb]")
-    fc.append(f"[{last}][pb]overlay=x='-{W}+{W}*t/{dur}':y={H - 10}:enable='lt(t,{dur})'[vp]")
+    fc.append(f"[{last}][pb]overlay=x='-{W}+{W}*t/{dur + FINAL_PELI}':y={H - 10}:enable='lt(t,{dur + FINAL_PELI})'[vp]")
     subs = os.path.join(out, "subs.ass").replace(":", "\\:")
     fc.append(f"[vp]subtitles='{subs}':fontsdir='{FUENTES}'[vs]")
-    # placa final con zoom suave y fundido
-    fc.append(f"[3:v]trim=duration={ENDCARD_SEG},setpts=PTS-STARTPTS,format=yuv420p,"
-              f"scale=w='{W}*(1.06-0.06*min(t/{ENDCARD_SEG},1))':h=-2:eval=frame,crop={W}:{H},"
-              f"fade=t=in:d=0.35,setpts=PTS+{dur}/TB[pf]")
-    fc.append(f"[vs][pf]overlay=0:0:enable='gte(t,{dur})',fade=t=out:st={total - 0.4}:d=0.4,fps={FPS}[vout]")
-    fc.append(f"[1:a]apad=whole_dur={total},loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000[aout]")
-    final = os.path.join(out, "RUIDO-TV_Sandro_reel_v1.mp4")
+    t_placa = dur + FINAL_PELI
+    fc.append(f"[3:v]trim=duration={fin_placa},setpts=PTS-STARTPTS,format=yuv420p,"
+              f"scale=w='{W}*(1.06-0.06*min(t/{fin_placa},1))':h=-2:eval=frame,crop={W}:{H},"
+              f"fade=t=in:d=0.35,setpts=PTS+{t_placa}/TB[pf]")
+    fc.append(f"[vs][pf]overlay=0:0:enable='gte(t,{t_placa})',fade=t=out:st={total - 0.5}:d=0.5,fps={FPS}[vout]")
+    # audio: voz + tema de fondo (solo tramos de Sandro 1) + estribillo al final
+    fondo_dur = sum(cortes[n][1] - cortes[n][0] for n in FONDO_TRAMOS)
+    fondo_ini = cortes[FONDO_TRAMOS[0]][0]
+    fc.append("[5:a]asplit=2[ta][tb]")
+    fc.append(f"[ta]atrim=start={FONDO_DESDE}:duration={fondo_dur},asetpts=PTS-STARTPTS,volume={FONDO_VOL},"
+              f"afade=t=in:d=0.6,afade=t=out:st={fondo_dur - 1.2}:d=1.2,adelay={int(fondo_ini*1000)}:all=1[fondo]")
+    fc.append(f"[tb]atrim=start=0:duration={FINAL_TEMA},asetpts=PTS-STARTPTS,volume=1.6,"
+              f"afade=t=in:d=0.15,afade=t=out:st={FINAL_TEMA - 2.5}:d=2.5,adelay={int(dur*1000)}:all=1[final]")
+    fc.append("[4:a]aresample=48000,aformat=channel_layouts=stereo[voz]")
+    fc.append(f"[voz][fondo][final]amix=inputs=3:normalize=0:duration=longest,apad=whole_dur={total},"
+              f"atrim=duration={total},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
+    final = os.path.join(out, "RUIDO-TV_Sandro_reel_v2.mp4")
     sh("ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fc),
        "-map", "[vout]", "-map", "[aout]", "-t", f"{total}",
        "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-profile:v", "high", "-pix_fmt", "yuv420p",
@@ -275,4 +344,4 @@ if __name__ == "__main__":
     pal = palabras(src, out)
     dur = subtitulos(pal, out)
     tramos_video(src, out)
-    print(componer(out, dur))
+    print(componer(src, out, dur))
