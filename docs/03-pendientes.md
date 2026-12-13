@@ -40,5 +40,5 @@
 - [ ] Sin empezar (ver `CLAUDE.md`)
 
 ## Redes — clips
-- [ ] Aprobar el clip "La ardillita" v1, subirlo al Drive y publicarlo (`redes/clips/la-ardillita/`)
+- [ ] Aprobar el clip "La ardillita" v2, subirlo al Drive, agregarle la canción desde la app (desde 1:09) y publicarlo (`redes/clips/la-ardillita/`)
 - [ ] Pasar "14 A 18 H" a "14 A 18 HS" en los marcos de OBS v1/v2, video de espera y demás piezas

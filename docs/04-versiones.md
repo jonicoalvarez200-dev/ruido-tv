@@ -18,3 +18,4 @@
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-13 | Clip vertical "La ardillita" (Sábado de Glorias) | v1 | `redes/clips/la-ardillita/` (MP4 fuera del repo) | Borrador, esperando aprobación |
+| 2026-12-13 | Clip vertical "La ardillita" (placa final "Ahora suena" 12 s) | v2 | `redes/clips/la-ardillita/` (MP4 fuera del repo) | Borrador, esperando aprobación |

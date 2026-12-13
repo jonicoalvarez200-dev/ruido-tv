@@ -39,3 +39,4 @@
 - Se armó un clip vertical (1080x1920, 1:12) a partir de "La ardillita.mp4" del Drive: gancho fijo arriba, subtítulos palabra por palabra, zócalo de Charly, placa final con "SÁBADOS DE 14 A 18 HS". `redes/clips/la-ardillita/` (el MP4 queda fuera del repo).
 - Solo lleva la voz de Charly contando la historia del tema; no incluye la canción.
 - **Borrador: no se publicó.** Esperando aprobación del dueño.
+- v2 del clip: la placa final pasó a 12 s, animada y muda, con "AHORA SUENA · LA ARDILLITA · HUGO BLANCO", para que el dueño le ponga la canción desde la app (no se encontró un video de Hugo Blanco tocándola y pegar la grabación generaría reclamos).

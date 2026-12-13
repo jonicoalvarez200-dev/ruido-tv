@@ -23,7 +23,7 @@ W, H = 1080, 1920
 # Tramos del original que se usan (segundos). Se saltea la parte más larga del medio
 # para que el clip quede en ~70 s y mantenga la historia completa.
 TRAMOS = [(0.00, 30.50), (30.70, 64.30), (90.60, 95.20)]
-FINAL = 3.5  # placa de cierre
+FINAL = 12.0  # placa de cierre animada, muda: la canción se agrega desde la app
 
 # Recorte de la cámara dentro del marco v2 (Charly está a la derecha del cuadro).
 CROP = dict(w=440, h=400, x=428, y=82)
@@ -97,26 +97,67 @@ def frente(out):
     im.save(out)
 
 
+def nota(d, x, y, s, col):
+    """Dibuja una nota musical doble (corchea) de alto s con esquina sup. izq. en (x, y)."""
+    r = s * 0.22
+    for cx in (x + r, x + s * 0.75 + r):
+        d.ellipse([cx - r, y + s - 2 * r, cx + r, y + s], fill=col)
+        d.rectangle([cx + r - s * 0.09, y + s * 0.12, cx + r, y + s - r], fill=col)
+    d.polygon([(x + 2 * r - s * 0.09, y + s * 0.12), (x + s * 0.75 + 2 * r, y),
+               (x + s * 0.75 + 2 * r, y + s * 0.2), (x + 2 * r - s * 0.09, y + s * 0.32)], fill=col)
+
+
 def placa_final(out):
-    im = Image.new("RGB", (W, H), NEGRO)
-    d = ImageDraw.Draw(im)
+    """Placa de cierre ANIMADA (FINAL segundos): 'Ahora suena La ardillita · Hugo Blanco'
+    + datos del programa. Queda muda para agregarle la canción desde la app (Instagram/TikTok)."""
+    import math, subprocess as sp
+    base = Image.new("RGB", (W, H), NEGRO)
+    d = ImageDraw.Draw(base)
     logo = Image.open(LOGO).convert("RGBA")
-    lw = 640
+    lw = 380
     logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.LANCZOS)
-    im.paste(logo, ((W - lw) // 2, 470), logo)
-    y = 470 + logo.height + 120
-    lineas = [("SÁBADO DE GLORIAS", f("ArchivoBlack-Regular.ttf", 80), BLANCO, 110),
-              ("Música del recuerdo", f("Inter-SemiBold.ttf", 46), LIMA, 110),
-              ("SÁBADOS DE 14 A 18 HS", f("ArchivoBlack-Regular.ttf", 66), NEGRO, 150),
-              ("En vivo por RUIDO TV y LV7 Radio Tucumán", f("Inter-SemiBold.ttf", 38), "#CCCCCC", 70),
-              ("Hacemos ruido.", f("Inter-ExtraBold.ttf", 42), LIMA, 0)]
-    for txt, fu, col, paso in lineas:
+    base.paste(logo, ((W - lw) // 2, 170), logo)
+
+    def centrado(txt, fu, col, y, pastilla=False):
         tw = d.textlength(txt, font=fu)
-        if col == NEGRO:
-            d.rounded_rectangle([(W - tw) / 2 - 34, y - 14, (W + tw) / 2 + 34, y + 92], 16, fill=LIMA)
+        if pastilla:
+            d.rounded_rectangle([(W - tw) / 2 - 34, y - 12, (W + tw) / 2 + 34, y + fu.size + 26], 16, fill=LIMA)
         d.text(((W - tw) / 2, y), txt, font=fu, fill=col)
-        y += paso
-    im.save(out)
+
+    fa = f("Inter-ExtraBold.ttf", 46)
+    t = "AHORA SUENA"
+    tw = d.textlength(t, font=fa)
+    nota(d, (W - tw) / 2 - 80, 418, 52, LIMA)
+    d.text(((W - tw) / 2 + 10, 420), t, font=fa, fill=LIMA)
+    centrado("LA ARDILLITA", f("ArchivoBlack-Regular.ttf", 112), BLANCO, 500)
+    centrado("HUGO BLANCO", f("ArchivoBlack-Regular.ttf", 72), LIMA, 650)
+    y = 1090
+    centrado("SÁBADO DE GLORIAS", f("ArchivoBlack-Regular.ttf", 64), BLANCO, y)
+    centrado("Música del recuerdo", f("Inter-SemiBold.ttf", 40), LIMA, y + 92)
+    centrado("SÁBADOS DE 14 A 18 HS", f("ArchivoBlack-Regular.ttf", 62), NEGRO, y + 190, pastilla=True)
+    centrado("En vivo por RUIDO TV y LV7 Radio Tucumán", f("Inter-SemiBold.ttf", 38), "#CCCCCC", y + 320)
+    centrado("Hacemos ruido.", f("Inter-ExtraBold.ttf", 42), LIMA, y + 385)
+
+    # barras de ecualizador que se mueven (zona entre el título y los datos)
+    n, ancho, sep = 25, 22, 14
+    x0 = (W - (n * ancho + (n - 1) * sep)) // 2
+    yc, amp = 900, 120
+    p = sp.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                  "-r", "30", "-i", "-", "-c:v", "libx264", "-preset", "slow", "-crf", "18",
+                  "-pix_fmt", "yuv420p", str(out)], stdin=sp.PIPE)
+    for k in range(int(FINAL * 30)):
+        t = k / 30
+        im = base.copy()
+        dd = ImageDraw.Draw(im)
+        for i in range(n):
+            env = math.sin(math.pi * (i + 0.5) / n) ** 0.7
+            v = (0.55 + 0.25 * math.sin(t * 7.1 + i * 0.9) + 0.2 * math.sin(t * 11.3 + i * 2.3)) * env
+            h = max(10, amp * v)
+            x = x0 + i * (ancho + sep)
+            dd.rounded_rectangle([x, yc - h, x + ancho, yc + h], 8, fill=LIMA)
+        p.stdin.write(im.tobytes())
+    p.stdin.close()
+    p.wait()
 
 
 def ass_time(t):
@@ -175,7 +216,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 def main(video, transcripcion, salida):
     sal = Path(salida); sal.mkdir(parents=True, exist_ok=True)
-    fondo(sal / "fondo.png"); frente(sal / "frente.png"); placa_final(sal / "placa_final.png")
+    fondo(sal / "fondo.png"); frente(sal / "frente.png"); placa_final(sal / "placa_final.mp4")
     subtitulos(transcripcion, sal / "subs.ass")
     c, k = CROP, CAM
     fc = []
@@ -190,13 +231,13 @@ def main(video, transcripcion, salida):
     fc.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[cv][ca];")
     fc.append(f"[1:v][cv]overlay={k['x']}:{k['y']}:shortest=1[b1];[b1][2:v]overlay=0:0:shortest=1,"
               f"ass={sal / 'subs.ass'}:fontsdir={FUENTES},fps=30,format=yuv420p[cuerpo];")
-    fc.append(f"[3:v]fps=30,format=yuv420p,fade=t=in:d=0.4[pf];")
+    fc.append(f"[3:v]fps=30,format=yuv420p,fade=t=in:d=0.3[pf];")
     fc.append(f"anullsrc=r=48000:cl=stereo,atrim=0:{FINAL}[sil];[ca]aresample=48000,aformat=channel_layouts=stereo[ca2];")
     fc.append(f"[cuerpo][ca2][pf][sil]concat=n=2:v=1:a=1[vo][ao0];[ao0]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[ao]")
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", video,
            "-loop", "1", "-i", str(sal / "fondo.png"),
            "-loop", "1", "-i", str(sal / "frente.png"),
-           "-loop", "1", "-t", str(FINAL), "-i", str(sal / "placa_final.png"),
+           "-i", str(sal / "placa_final.mp4"),
            "-filter_complex", "".join(fc), "-map", "[vo]", "-map", "[ao]",
            "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-profile:v", "high",
            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
