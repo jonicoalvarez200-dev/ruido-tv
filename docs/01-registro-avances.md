@@ -34,3 +34,9 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Resumen semanal de noticias (para el lunes 14)
+- Se armó el carrusel "Lo que pasó esta semana" (7 al 13/12): portada + 8 noticias + cierre, 1080x1350. Noticias verificadas en su fuente y con fecha dentro de la semana.
+- Fotos reales tomadas de los medios y del gobierno provincial; una de Wikimedia Commons (licencia libre). Se descartaron un montaje, unos escudos y dos imágenes que parecen hechas con IA.
+- Las fotos y las placas quedan fuera del repositorio (`.gitignore`); en el repo quedan los textos (`noticias.json`, `publicacion.md`) y el generador `redes/resumen-semanal/generar_resumen.py`.
+- No se encontró el resumen del lunes anterior para copiar el formato. **Sin publicar: espera aprobación del dueño.**

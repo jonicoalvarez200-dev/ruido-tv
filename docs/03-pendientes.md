@@ -36,5 +36,10 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## Redes: resumen semanal de noticias
+- [ ] Aprobar el carrusel del lunes 14/12 (`redes/resumen-semanal/2026-12-14/`) y publicarlo
+- [ ] Pasar el resumen del lunes anterior para igualar formato
+- [ ] Decidir si se pide permiso a los medios por las fotos (el crédito no reemplaza el permiso)
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
