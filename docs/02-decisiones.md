@@ -18,3 +18,5 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-13 | Los clips de redes se hacen sin la grabación original de los temas, solo con la charla del conductor | Así se pueden subir a YouTube y Facebook sin reclamos de derechos | Propuesta |
+| 2026-12-13 | La placa final de los clips no muestra usuarios ni web hasta que estén activos | Regla de "nada falso": las cuentas no se renombraron y la web no existe | Propuesta |

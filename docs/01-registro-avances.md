@@ -34,3 +34,8 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Primer clip para redes: Sandro
+- Con las grabaciones "Sandro 1" y "Sandro 2" del Drive se armó un Reel/TikTok vertical de 1:19: gancho, la charla de Charly sobre la canción, cierre y placa final de RUIDO TV. Subtítulos animados palabra por palabra.
+- Se cortó antes de la grabación original del tema para evitar reclamos de derechos.
+- Guion y script para regenerarlo: `contenido/clips/2026-12-sandro-hecha-a-mi-medida/`. El MP4 no se sube al repo. **Esperando aprobación del dueño.**
