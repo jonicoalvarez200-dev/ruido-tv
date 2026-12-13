@@ -16,3 +16,16 @@
 - **Estilo v3 (según una referencia del dueño):** fondo lima con el texto "• HACEMOS RUIDO" que se desplaza despacio; arriba el logo, el cartel negro "SÁBADO DE GLORIAS · LV7 RADIO TUCUMÁN", un cartel blanco y un título grande en negro; la cámara con borde negro redondeado y sombra; subtítulos negros con la palabra que se está diciendo resaltada (caja negra, letra lima); abajo, barras de ecualizador que se mueven con el audio. La placa final también va sobre el fondo lima.
 - Los gráficos fijos salen de `graficos.py`. El video se arma en tres pasos para no quedarse sin memoria: cortes, ecualizador y composición final.
 - Cortes disimulados como en "Stand by Me": cambios de plano (también dentro de los tramos largos), acercamiento lento y audio fundido en las uniones.
+
+## Descripción para publicar (v3)
+El pasado vuelve cada sábado 🎶
+"Solamente en Sábado de Glorias traemos de regreso el pasado y lo vivimos como presente." Charly Moreno te invita: el próximo sábado te esperamos para hacer sábado, sábado, sábado 🙌
+
+📻 Sábado de Glorias, música del recuerdo
+🕑 Sábados de 14 a 18 h
+📡 LV7 Radio Tucumán (FM 102.7 · AM 930)
+🔴 En vivo por Kick: RadioTV_ok
+
+¿Qué canción querés escuchar este sábado? Dejala en los comentarios 👇
+
+#SabadoDeGlorias #MusicaDelRecuerdo #RadioEnVivo #LV7 #Tucuman
