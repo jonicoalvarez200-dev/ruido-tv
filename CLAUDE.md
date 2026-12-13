@@ -14,6 +14,8 @@ Brief completo del dueño del proyecto: `docs/00-brief.md`. Leerlo antes de trab
    - `docs/03-pendientes.md` (qué falta)
    - `docs/04-versiones.md` (versiones de entregables)
 5. Escribir en español rioplatense (vos), claro y sin jerga técnica innecesaria.
+6. **Créditos y derechos: siempre en los comentarios de la publicación, nunca dentro del video.** No poner textos de créditos, fuentes ni marcas de otros (TikTok, canales, etc.) en pantalla. Los videos pueden llevar la música original; el crédito (canción, artista, fuente de las imágenes) va en el primer comentario. Decisión del dueño, 2026-12-13.
+7. **Textos en pantalla limpios y cortos, que no parezcan hechos con IA:** nada de frases gancho exageradas ("lo que nadie te contó"), ni rótulos de más ("capítulo 1"). Pocos textos, concretos.
 
 ## Etapas (ver estado en docs/03-pendientes.md)
 1 Concepto y nombre · 2 Identidad visual · 3 UX · 4 Web · 5 Panel admin · 6 OBS y plataformas · 7 Automatización · 8 Comercial · 9 Pruebas y lanzamiento · 10 Expansión

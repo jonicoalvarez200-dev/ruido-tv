@@ -47,6 +47,11 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 5. Verificar usuarios libres en redes y la marca en el INPI.
 6. **El repositorio es PÚBLICO:** pasarlo a privado antes de cargar contratos, precios o datos de clientes. Las fotos de personas no se suben al repositorio.
 
+## Videos para redes (reglas del dueño, 2026-12-13)
+- **Créditos y derechos van en los comentarios**, nunca en el video. Se puede usar la música original; el crédito (canción, artista, origen de las imágenes) se pone en el primer comentario.
+- Textos en pantalla limpios y cortos, sin estilo "hecho con IA".
+- Ejemplo hecho: resumen "Live is Life" en `contenido/clips/2026-12-13-live-is-life/`.
+
 ## Cómo trabajar
 - Seguir `CLAUDE.md`: pedir aprobación antes de los cambios grandes, nada de datos inventados, costos mínimos y registro al día.
 - Video y audio pesado van a Google Drive, no al repositorio.
