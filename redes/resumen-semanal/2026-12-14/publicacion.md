@@ -5,7 +5,7 @@ Placas: `placas/` (no se suben al repositorio porque usan fotos de medios). Se r
 `python3 redes/resumen-semanal/generar_resumen.py redes/resumen-semanal/2026-12-14`
 Textos y fuentes de cada placa: `noticias.json`.
 
-## Texto de la publicación
+## Texto de la publicación (descripción, con fuentes y créditos al final)
 
 📻 LO QUE PASÓ ESTA SEMANA | Del 7 al 13 de diciembre
 
@@ -21,9 +21,6 @@ Textos y fuentes de cada placa: `noticias.json`.
 ¿Cuál fue la noticia de tu semana? Te leemos 👇
 
 RUIDO TV · Hacemos ruido.
-#Tucumán #Noticias #ResumenSemanal #RuidoTV
-
-## Primer comentario (fuentes y créditos de fotos)
 
 📸 Fuentes y fotos de este resumen:
 1. River campeón — Fuente: La Nación / El Intransigente. Foto: La Nación.
@@ -35,6 +32,8 @@ RUIDO TV · Hacemos ruido.
 7. Fin de clases — Fuente: Sin Código Tucumán. Foto: Comunicación Pública de Tucumán.
 8. Veda de pesca — Fuente: Sin Código Tucumán. Foto ilustrativa del dique El Cadillal: Lectornet, Wikimedia Commons, licencia CC BY-SA 4.0.
 Las fotos pertenecen a sus autores. Si sos titular de alguna y querés que la saquemos, escribinos.
+
+#Tucumán #Noticias #ResumenSemanal #RuidoTV
 
 ## Notas para el dueño
 - No encontré el resumen del lunes anterior (ni en el repositorio, ni en Drive, ni en Metricool). Si me lo pasás, igualo el formato.

@@ -130,8 +130,7 @@ def cierre(datos):
         w = d.textlength(linea, font=f)
         d.text(((ANCHO - w) / 2, 600 + k * 90), linea, font=f, fill=LIMA)
     fx = fuente("Inter-Regular.ttf", 40)
-    for k, linea in enumerate(["Todos los lunes, el resumen de la semana.",
-                               "Fuentes y créditos de las fotos en los comentarios."]):
+    for k, linea in enumerate(["Todos los lunes, el resumen de la semana."]):
         w = d.textlength(linea, font=fx)
         d.text(((ANCHO - w) / 2, 760 + k * 60), linea, font=fx, fill=BLANCO)
     return lienzo.convert("RGB")
