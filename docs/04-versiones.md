@@ -19,3 +19,4 @@
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-13 | Clip vertical "¿Cómo nació San Francisco?" (Charly) | v1 | `contenido/clips/2026-12-13-san-francisco/` (MP4 fuera del repo) | En revisión |
 | 2026-12-13 | Clip vertical "¿Cómo nació San Francisco?" con videoclip y placa final | v2 | `contenido/clips/2026-12-13-san-francisco/` (MP4 fuera del repo) | En revisión |
+| 2026-12-13 | Clip vertical "¿Cómo nació San Francisco?" sin marcas de TikTok, música en todo el video | v3 | `contenido/clips/2026-12-13-san-francisco/` (MP4 fuera del repo) | En revisión |

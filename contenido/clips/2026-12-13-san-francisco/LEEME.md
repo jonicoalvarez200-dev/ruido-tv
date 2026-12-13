@@ -41,3 +41,11 @@ Fuente extra: un clip vertical de "San Francisco" con imágenes de 1967 que mand
 - **Placa final** (desde el segundo 94): logo, "Hacemos ruido.", Sábado de Glorias, sábados 14 a 18 h, también en LV7 Radio Tucumán, "Seguinos para más historias".
 - La música no suena en toda la primera mitad porque el clip trae solo 41 segundos de canción.
 - Script: `armar_video_v2.py` (necesita además `clip/vc.mp4`).
+
+## v3 (2026-12-13): pedido de cambios del dueño
+- Se sacaron las marcas de agua de TikTok del clip y el sonido de TikTok del final. La música útil del clip termina en el segundo 40,85.
+- **La canción suena bajita durante todo el video.** El clip trae 40 s, así que se repite en 3 vueltas, empalmadas donde termina la canción y vuelve a empezar. La última vuelta arranca justo en "así nació San Francisco" y termina a pleno cuando Charly se despide.
+- **Fondo:** detrás de Charly va el videoclip desenfocado y oscurecido, en lugar del negro.
+- **Más imágenes de 1967** dentro del cuadro mientras habla Charly, con sus subtítulos: cubren aprox. la mitad del tiempo.
+- En la placa final quedó un crédito chico: "Imágenes de archivo: edición de @franklafey", porque la edición del clip es de esa persona.
+- Duración: 98 s. Script: `armar_video_v3.py`.

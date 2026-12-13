@@ -43,6 +43,6 @@
 - [ ] Revisar el clip "¿Cómo nació San Francisco?" (`contenido/clips/2026-12-13-san-francisco/`) y aprobarlo o pedir cambios (¿versión de 60 s?)
 - [x] Sumarle la canción y el videoclip (v2)
 - [ ] Subir el MP4 final a Google Drive
-- [ ] La v2 tiene la marca de agua de TikTok de @franklafey: Instagram suele mostrar menos los videos con marca de TikTok. Conseguir el material sin marca o darle crédito
+- [x] Sacar la marca de agua de TikTok (v3; queda un crédito chico a @franklafey en la placa)
 - [ ] Publicarlo (con aprobación previa). En YouTube y Facebook la canción puede tener reclamo de derechos
 
