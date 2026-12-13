@@ -34,3 +34,8 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Primer clip para redes: Elvis
+- Se tomaron del Drive los dos videos de Elvis del vivo de Sábado de Glorias y se armó un clip vertical de 1 min 20 s: "El tema de Elvis que habla de una relación tóxica" (la historia real de "Suspicious Minds" contada por Charly). Subtítulos palabra por palabra y marca de RUIDO TV.
+- Se verificó que el clip no lleva música con derechos (Charly habla sin música de fondo; en los últimos segundos se quitó la canción).
+- Ficha, cortes y scripts: `contenido/clips/2026-12-elvis-suspicious-minds/`. El MP4 va al Drive, no al repositorio. **Esperando aprobación; no se publicó.**

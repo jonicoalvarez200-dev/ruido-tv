@@ -1,0 +1,7 @@
+@font-face{font-family:AB;src:url(file:///home/user/ruido-tv/assets/fuentes/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Inter;font-weight:400;src:url(file:///home/user/ruido-tv/assets/fuentes/Inter-Regular.ttf)}
+@font-face{font-family:Inter;font-weight:600;src:url(file:///home/user/ruido-tv/assets/fuentes/Inter-SemiBold.ttf)}
+@font-face{font-family:Inter;font-weight:800;src:url(file:///home/user/ruido-tv/assets/fuentes/Inter-ExtraBold.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+.lima{color:#D7FF1F}

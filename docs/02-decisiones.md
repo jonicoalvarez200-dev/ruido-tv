@@ -18,3 +18,8 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+
+## 2026-12-13 — Clips para redes (propuesta, a confirmar por el dueño)
+- Formato: vertical 9:16, subtítulos grandes palabra por palabra, gancho escrito arriba, logo y horario abajo, placa final. Dejar libre la franja de abajo para los botones de las redes.
+- Los clips se arman **sin música con derechos**: así sirven para todas las redes. Si se quiere música, se agrega desde la biblioteca de cada red.
+- Para elegir qué recortar se prioriza una historia o dato curioso que se entienda sin haber visto el programa.
