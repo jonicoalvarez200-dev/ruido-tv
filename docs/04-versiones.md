@@ -18,3 +18,4 @@
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-13 | Video "Fresa salvaje" (Sábado de Glorias) para redes | v1 | `contenido/clips/2026-12-13-fresa-salvaje/` (MP4 en Drive) | En revisión |
+| 2026-12-13 | Video "Fresa salvaje" vertical con subtítulos | v2 | `contenido/clips/2026-12-13-fresa-salvaje/` (MP4 en Drive) | En revisión |

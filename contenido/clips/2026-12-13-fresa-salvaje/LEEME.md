@@ -24,3 +24,10 @@ Audio nivelado a −14 LUFS.
 - Dura más de 3 minutos: en Instagram Reels no entra entero.
 
 Para regenerarlo: `bash armar.sh` (necesita ffmpeg y los dos videos en la misma carpeta, como `camilo.mp4` e `in.mp4`).
+
+## v2 — vertical para redes (2026-12-13), a pedido del dueño
+- Archivo: `redes/exportados/sabado-de-glorias_fresa-salvaje_vertical_v2.mp4` — 1080x1920, 1:22.
+- Título fijo arriba ("La historia de FRESA SALVAJE"), cámara de Charly recortada al medio, zócalo con nombre, subtítulos grandes con la palabra que se dice en lima, placa final con el logo.
+- Fragmentos del programa: 2:47.7–3:18.7 (compuso la canción, nombre real, 1972, "Solo un hombre"), 4:20.7–4:44.3 (la curiosidad de la versión de Santiago), 5:41.3–5:46.0 ("Fresa salvaje en Sábados de Glorias"). Después, 20 s del clip y 2,5 s de placa final.
+- Subtítulos sacados de la voz con reconocimiento automático (`palabras.json`). Revisar nombres propios.
+- Regenerar: `python3 armar_vertical.py` (rutas dentro del script).

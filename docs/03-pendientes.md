@@ -38,7 +38,7 @@
 
 ## Redes — clips
 - [ ] Revisar el video "Fresa salvaje" v1, definir en qué redes va y subir el MP4 a Drive
-- [ ] ¿Versión vertical o corta (menos de 3 min) para Reels/TikTok?
+- [x] Versión vertical corta para Reels/TikTok (v2, en revisión)
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

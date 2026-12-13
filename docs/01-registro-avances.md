@@ -37,3 +37,4 @@
 
 ## 2026-12-13 — Video "Fresa salvaje" para redes
 - Video de 4:30 armado con la grabación del programa (Drive: "camilo sesto.mp4") sin el saludo a Macarena, más 20 s del clip de Camilo Sesto (TikTok de @rockolavideobar) al final, sin marcas de TikTok. v1 en revisión, no publicado. Detalle: `contenido/clips/2026-12-13-fresa-salvaje/LEEME.md`.
+- v2 vertical para redes (1:22, 1080x1920) con título, subtítulos grandes, zócalo y placa final, a pedido del dueño. En revisión, no publicado.
