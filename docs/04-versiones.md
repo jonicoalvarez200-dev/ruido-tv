@@ -18,3 +18,4 @@
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-13 | Reel vertical "Grupo Sombra" (Sábado de Glorias) | v1 | `redes/piezas/2026-12-13-grupo-sombra/` (MP4 en Drive) | En revisión |
+| 2026-12-13 | Reel vertical "Grupo Sombras" (nombre corregido) | v1.1 | `redes/piezas/2026-12-13-grupo-sombra/` (MP4 en Drive) | En revisión |

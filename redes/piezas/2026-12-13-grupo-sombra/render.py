@@ -35,7 +35,7 @@ def tsrc(word,n=1):
 hooks=[(0,[('UNA CANCIÓN',WHITE),('SOBRE UNA',WHITE),('GUERRA',LIME)]),
        (m(172.26),[('PERO NO ES',WHITE),('LA GUERRA QUE',WHITE),('ESTÁS PENSANDO',LIME)]),
        (m(180.9),[('ES UNA',WHITE),('GUERRA DE',WHITE),('AMORES',LIME)]),
-       (m(190.28),[('CUMBIA DE LOS 90',WHITE),('GRUPO',WHITE),('SOMBRA',LIME)])]
+       (m(190.28),[('CUMBIA DE LOS 90',WHITE),('GRUPO',WHITE),('SOMBRAS',LIME)])]
 def ease(x): x=max(0,min(1,x)); return 1-(1-x)**3
 def ctext(d,y,s,font,fill,cx=W//2,stroke=0,sf=None):
     bb=d.textbbox((0,0),s,font=font); w=bb[2]-bb[0]
