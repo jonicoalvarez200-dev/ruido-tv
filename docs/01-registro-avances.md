@@ -34,3 +34,9 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Clip para redes: Charly y "San Francisco"
+- Se armó un video resumen vertical 9:16 (86 s) con dos videos de Charly hablando de "San Francisco" (Scott McKenzie), tomados de Google Drive. Gancho, historia y cierre que lleva a la canción, con subtítulos y la marca RUIDO TV. Detalle y guion: `contenido/clips/2026-12-13-san-francisco/LEEME.md`.
+- De los "tres" videos, dos eran el mismo archivo duplicado; se usaron los dos distintos.
+- El MP4 no se subió al repositorio (es pesado). Falta sumarle la canción al final y publicarlo.
+

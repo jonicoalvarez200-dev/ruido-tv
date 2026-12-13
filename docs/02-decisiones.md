@@ -18,3 +18,6 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-13 | Clips de redes en vertical 9:16, con subtítulos grandes y la cámara recortada del marco del vivo | Pedido del dueño; la mayoría mira sin sonido | Aprobada por el dueño (formato) |
+| 2026-12-13 | Clip de "San Francisco": 86 s en vez de 45–60 s | La historia completa (Phillips, Monterey, 20 minutos, corona de flores) no entra bien en menos | Propuesta, falta el visto bueno del dueño |
+

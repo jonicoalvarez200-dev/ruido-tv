@@ -38,3 +38,9 @@
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
+
+## Clips de redes
+- [ ] Revisar el clip "¿Cómo nació San Francisco?" (`contenido/clips/2026-12-13-san-francisco/`) y aprobarlo o pedir cambios (¿versión de 60 s?)
+- [ ] Sumarle la parte de la canción al final y subir el MP4 final a Google Drive
+- [ ] Publicarlo (con aprobación previa). En YouTube y Facebook la canción puede tener reclamo de derechos
+
