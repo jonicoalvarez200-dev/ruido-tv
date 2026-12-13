@@ -40,3 +40,4 @@
 - Se transcribió el audio, se eligieron 13 tramos y se armó un vertical de 85 s: gancho con Maradona, 6 capítulos y placa final. Fondo lima de marca, subtítulos palabra por palabra, barras de audio reales.
 - Cortes en silencios entre palabras + fundido corto + cambio de encuadre en cada tramo. Fondo sonoro sintetizado (sin derechos); no se usó la canción.
 - Scripts y detalle: `contenido/clips/2026-12-13-live-is-life/LEEME.md`. El MP4 se entregó en el chat; falta subirlo a Drive. **En revisión, no publicado.**
+- v2 (mismo día, pedido del dueño): placa final con Kick (kick.com/RadioTV_ok), "Live is Life" bien escrito en subtítulos, y 10,5 s del video de Diego al final (WhatsApp), sin créditos ni marcas de TikTok/AFA (tapadas con carteles de la marca). 97 s. En revisión.

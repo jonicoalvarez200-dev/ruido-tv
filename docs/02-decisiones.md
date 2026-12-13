@@ -20,3 +20,5 @@
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
 | 2026-12-13 | Clips de resumen en vertical 1080x1920 con fondo lima, subtítulos palabra por palabra y capítulos | Sirve igual para Reels, TikTok y Shorts; pedido de "sin fondo negro" | Propuesta, en revisión |
 | 2026-12-13 | No usar la canción original en los clips; fondo sonoro propio sintetizado | La música del recuerdo famosa tiene derechos (ver musica-y-derechos.md) | Propuesta |
+| 2026-12-13 | Usuario de Kick para mostrar en piezas: **RadioTV_ok** (kick.com/RadioTV_ok) | Dato del dueño | Aprobada |
+| 2026-12-13 | En el video de Diego se tapan las marcas de TikTok/AFA y se saca el audio original | Pedido del dueño (sin créditos ni TikTok); la canción tiene derechos. Ojo: las imágenes del partido también tienen dueño | Aprobada por el dueño (riesgo de reclamo asumido) |

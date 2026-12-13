@@ -1,7 +1,7 @@
-# "Live is Life" — resumen para redes (v1) · PARA REVISAR
+# "Live is Life" — resumen para redes (v2) · PARA REVISAR
 
 - **Origen:** `live is life.mp4` (Google Drive, 2 min, Sábado de Glorias con Charly Moreno).
-- **Resultado:** `ruido-tv-live-is-life-resumen-v1.mp4`, vertical 1080x1920, 30 fps, 85 s, audio a -14 LUFS (lo que piden Reels, TikTok y Shorts).
+- **Resultado:** `ruido-tv-live-is-life-resumen-v2.mp4`, vertical 1080x1920, 30 fps, 97 s, audio a -14 LUFS (lo que piden Reels, TikTok y Shorts).
   El MP4 **no va en este repositorio**: subirlo a Google Drive.
 
 ## Cómo está armado
@@ -10,6 +10,11 @@
 3. **Cortes que no se notan:** cada corte cae en un silencio entre palabras (medido en el audio), con fundido de sonido de 12 ms y fundido de imagen de 0,2 s. Además cada tramo tiene un encuadre distinto (acercamiento suave hacia la cara), así parece otra cámara.
 4. **Diseño:** fondo lima de marca con "HACEMOS RUIDO" en movimiento (sin negro), cámara con borde negro, zócalo de Charly Moreno, subtítulos palabra por palabra (Archivo Black), barras de audio que siguen la voz real y barra de progreso.
 5. **Sonido de fondo:** acorde grave y latido sintetizados por código (propios, sin derechos). No se usó la canción "Live is Life" (tiene derechos).
+
+## Cambios v2 (pedido del dueño, 2026-12-13)
+- Placa final: se agregó **KICK · kick.com/RadioTV_ok**.
+- Subtítulos y título: "Life is Life" → **"Live is Life"** (nombre correcto de la canción).
+- Al final, 10,5 s del video de Diego en el precalentamiento (archivo de WhatsApp que pasó el dueño, segundos 55 a 65,5; va en `trabajo/wa/clip.mp4`). Se usa a pantalla completa y **sin los créditos ni la placa de TikTok**: las marcas de agua (TikTok y AFA, fijas en ese tramo) quedan tapadas por dos carteles de RUIDO TV ("19.04 1989 · Napoli vs. Bayern" y "Live is Life"). Sin el audio original (es la canción con derechos); suena el latido propio.
 
 ## Tramos usados (segundos del original)
 99.2–105.2 (gancho) · 0.0–1.4 · 3.0–4.5 · 4.5–9.9 · 24.7–27.5 · 29.3–35.6 · 35.6–42.2 · 46.0–55.1 · 66.3–70.9 · 76.0–82.2 · 82.5–97.0 · 97.4–107.7 · 108.8–116.0

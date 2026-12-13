@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 REPO = "/home/user/ruido-tv"
 import os
-S = os.environ.get("TRABAJO", "./trabajo")  # carpeta con src/live.mp4, src/tr.json, src/db.npy y out/
+S = os.environ.get("TRABAJO", "./trabajo")  # carpeta con src/live.mp4, wa/clip.mp4, src/tr.json, src/db.npy y out/
 SRC = S + "/src/live.mp4"
 OUT_V = S + "/out/video_only.mp4"
 OUT_A = S + "/out/audio.wav"
@@ -21,7 +21,7 @@ F_INT_SB = REPO + "/assets/fuentes/Inter-SemiBold.ttf"
 # ---- Edición: (entrada, salida, capítulo) en segundos del original ----
 CHAPTERS = [
     ("LA CANCIÓN QUE MARADONA HIZO ETERNA", "LO QUE NADIE TE CONTÓ"),
-    ("CÓMO NACIÓ «LIFE IS LIFE»", "CAPÍTULO 1"),
+    ("CÓMO NACIÓ «LIVE IS LIFE»", "CAPÍTULO 1"),
     ("1984 · AUSTRIA", "CAPÍTULO 2"),
     ("LA FALLA QUE LA HIZO HISTÓRICA", "CAPÍTULO 3"),
     ("1985 · ÉXITO MUNDIAL", "CAPÍTULO 4"),
@@ -37,7 +37,9 @@ SEGS = [
     (76.00, 82.15, 5), (82.48, 96.95, 5),
     (97.40, 107.65, 6), (108.75, 115.95, 6),
 ]
-END_CARD = 4.0
+END_CARD = 4.5
+CLIP_SRC = S + "/wa/clip.mp4"   # video de Diego (WhatsApp)
+CLIP_IN = 55.0; CLIP_DUR = 10.5  # tramo sin créditos, con las marcas tapadas
 HANDLE = 0.12   # material extra para el fundido entre cortes
 XF = 0.20       # duración del fundido de video
 
@@ -54,7 +56,8 @@ for a, b, c in SEGS:
     starts.append(t); t += b - a
     if len(starts) == 1: t += GAP
 T_SPEECH = t
-T_TOTAL = T_SPEECH + END_CARD
+T_END0 = T_SPEECH + CLIP_DUR
+T_TOTAL = T_END0 + END_CARD
 NF = int(round(T_TOTAL * FPS))
 print("duración", round(T_TOTAL, 2), "s", NF, "frames")
 chap_start = {}
@@ -76,6 +79,8 @@ for i, (ws, we, w) in enumerate(words):
         continue
     if lw == "de" and i + 1 < len(words) and words[i + 1][2].lower().startswith("agüefa"):
         continue
+    if lw == "life" and i + 1 < len(words) and words[i + 1][2].lower().startswith("is"):
+        w = "Live"
     if lw == "el" and i + 1 < len(words) and words[i + 1][2].lower() == "ritmo":
         w = "al"
     w = FIX.get(lw, w)
@@ -133,14 +138,14 @@ pad = pad / np.abs(pad).max() * 0.055 * lfo * env * grow
 # Pulso tipo latido desde el capítulo 5 (tensión)
 pulse = np.zeros(n)
 bpm = 92; beat = 60 / bpm
-t_from, t_to = chap_start[5], T_SPEECH
+t_from, t_to = chap_start[5], T_END0
 kick_len = int(0.35 * SR); kt = np.arange(kick_len) / SR
 kick = np.sin(2 * np.pi * (45 + 60 * np.exp(-kt * 30)) * kt) * np.exp(-kt * 9)
 bt = t_from
 while bt < t_to:
     p = int(bt * SR); m = min(kick_len, n - p)
     ramp_in = min(1, (bt - t_from) / 4)
-    pulse[p:p + m] += kick[:m] * 0.10 * ramp_in
+    pulse[p:p + m] += kick[:m] * (0.10 if bt < T_SPEECH else 0.22) * ramp_in
     bt += beat
 def boom(at, gain=0.5):
     L = int(2.2 * SR); x = np.arange(L) / SR
@@ -158,7 +163,7 @@ def whoosh(at, gain=0.08):
     sm = np.convolve(nz, np.ones(25) / 25, "same") * env
     p = int((at - 0.45) * SR); p = max(p, 0); m = min(L, n - p)
     out[p:p + m] = sm[:m] * gain * 4; return out
-fx = boom(0.0, 0.45) + boom(T_SPEECH + 0.15, 0.5) + boom(starts[1] - 0.25, 0.55)
+fx = boom(0.0, 0.45) + boom(T_SPEECH - 0.05, 0.6) + boom(T_END0 + 0.15, 0.5) + boom(starts[1] - 0.25, 0.55)
 for c in range(1, len(CHAPTERS)):
     fx += whoosh(chap_start[c], 0.06)
 bed = (pad + pulse + fx)[:, None] * np.ones((1, 2))
@@ -170,7 +175,7 @@ with wave.open(OUT_A, "wb") as wf:
 
 # Espectro real de la voz para las barras
 NB = 30
-mono = voice.mean(1)
+mono = mix.mean(1)
 bands = np.zeros((NF, NB))
 edges = np.geomspace(90, 6000, NB + 1)
 fftf = np.fft.rfftfreq(2048, 1 / SR)
@@ -267,6 +272,53 @@ def headline(title, label):
     return im
 HEADS = [headline(t, l) for t, l in CHAPTERS]
 
+# ---- Video de Diego: capa de marca que tapa las marcas de agua ----
+LOGO_W = Image.open(REPO + "/marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png")
+LOGO_W = LOGO_W.crop(LOGO_W.getbbox()); LOGO_W = LOGO_W.resize((int(LOGO_W.width * 84 / LOGO_W.height), 84), Image.LANCZOS)
+def make_clip_overlay():
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    a = np.zeros((H, W), np.float32)
+    a[:420] = np.linspace(150, 0, 420)[:, None]
+    a[H - 380:] = np.linspace(0, 190, 380)[:, None]
+    ov = Image.fromarray(np.dstack([np.full((H, W, 3), 10, np.uint8), a.astype(np.uint8)]), "RGBA")
+    d = ImageDraw.Draw(ov)
+    ov.paste(LOGO_W, (50, 60), LOGO_W)
+    # sticker arriba a la derecha (tapa el logo de AFA: x 742-985, y 262-428)
+    x0, y0, w, h = 708, 232, 318, 232
+    d.rounded_rectangle([x0 + 12, y0 + 12, x0 + w + 12, y0 + h + 12], 26, fill=BLACK)
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=LIME, outline=BLACK, width=6)
+    fb = font(F_TIT, 78); fs = font(F_INT, 28)
+    for i, tx in enumerate(["19.04", "1989"]):
+        d.text((x0 + (w - fb.getlength(tx)) / 2, y0 + 8 + i * 84), tx, font=fb, fill=BLACK)
+    tx = "NAPOLI vs. BAYERN"; d.text((x0 + (w - fs.getlength(tx)) / 2, y0 + 182), tx, font=fs, fill=BLACK)
+    # sticker abajo a la derecha (tapa TikTok: x 819-1069, y 1443-1624)
+    x0, y0, w, h = 790, 1410, 276, 250
+    d.rounded_rectangle([x0 - 10, y0 + 10, x0 + w - 10, y0 + h + 10], 26, fill=LIME)
+    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=BLACK)
+    fl = font(F_TIT, 66)
+    for i, tx in enumerate(["LIVE", "IS", "LIFE"]):
+        d.text((x0 + (w - fl.getlength(tx)) / 2, y0 + 14 + i * 74), tx, font=fl, fill=LIME if tx != "IS" else WHITE)
+    # texto abajo a la izquierda
+    p1 = pill("EL BAILE DE DIEGO", font(F_TIT, 44), BLACK, LIME, padx=28, pady=14)
+    ov.paste(p1, (44, 1700), p1)
+    d.text((50, 1800), "Precalentamiento del Napoli · Copa UEFA 1989", font=font(F_INT, 32), fill=WHITE)
+    # marco lima
+    d.rectangle([0, 0, W - 1, H - 1], outline=LIME, width=14)
+    return ov
+CLIP_OV = make_clip_overlay()
+clip_pipe = None; clip_idx = -1; clip_cur = None
+def clip_frame(i):
+    global clip_pipe, clip_idx, clip_cur
+    if clip_pipe is None:
+        clip_pipe = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(CLIP_IN), "-i", CLIP_SRC, "-t", str(CLIP_DUR + 0.5),
+            "-vf", "fps=30,scale=1080:1920:flags=lanczos,eq=contrast=1.05:saturation=1.12,unsharp=5:5:0.5",
+            "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+    while clip_idx < i:
+        buf = clip_pipe.stdout.read(W * H * 3)
+        if len(buf) == W * H * 3: clip_cur = buf
+        clip_idx += 1
+    return Image.frombytes("RGB", (W, H), clip_cur)
+
 # ---- Cámara ----
 CROP = (224, 84, 866, 480)   # zona de cámara dentro del original
 CW, CH = CROP[2] - CROP[0], CROP[3] - CROP[1]
@@ -341,6 +393,17 @@ def draw_caption(img, t, alpha=1.0):
             x += widths[i] + sp
         y += 104
 
+def kick_pill():
+    fk = font(F_TIT, 46); fu = font(F_INT, 40)
+    a, b = "KICK", "kick.com/RadioTV_ok"
+    wa, wb = fk.getlength(a), fu.getlength(b)
+    im = Image.new("RGBA", (int(wa + wb + 34 * 2 + 24), 86), (0, 0, 0, 0))
+    dd = ImageDraw.Draw(im)
+    dd.rounded_rectangle([0, 0, im.width - 1, 85], 43, fill=BLACK)
+    dd.text((34, 14), a, font=fk, fill=LIME)
+    dd.text((34 + wa + 24, 18), b, font=fu, fill=WHITE)
+    return im
+KICK_PILL = kick_pill()
 END_F1 = font(F_TIT, 74); END_F2 = font(F_INT, 36); END_F3 = font(F_INT_SB, 32)
 
 # ---- Render ----
@@ -349,7 +412,7 @@ enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_f
                        stdin=subprocess.PIPE)
 frames = range(NF)
 if PREVIEW:
-    frames = [int(x * FPS) for x in [0.5, 3.0, 6.1, 15, 30, 70, 80, T_SPEECH + 2.5]]
+    frames = [int(x * FPS) for x in [0.5, 15, T_SPEECH - 0.1, T_SPEECH + 0.3, T_SPEECH + 5.0, T_SPEECH + 10.0, T_END0 + 0.15, T_END0 + 3.5]]
 for f in frames:
     t = f / FPS
     img = BASE.copy()
@@ -358,7 +421,7 @@ for f in frames:
         off = int((t * 60 * (1 + 0.15 * (i % 3))) * dirn) % mq_w
         img.paste(MQ, (-off, y0), MQ)
     d = ImageDraw.Draw(img)
-    end_p = ease((t - T_SPEECH) / 0.5) if t >= T_SPEECH else 0
+    end_p = 0
     # barras de audio reales (abajo)
     bw = W / NB
     for i in range(NB):
@@ -367,14 +430,14 @@ for f in frames:
         x0 = i * bw + 7
         d.rounded_rectangle([x0, 1880 - hgt, x0 + bw - 14, 1880], 8, fill=BLACK)
     # barra de progreso
-    pr = min(t / T_SPEECH, 1)
+    pr = min(t / T_END0, 1)
     d.rectangle([0, 1904, W, 1920], fill=(10, 10, 10))
     d.rectangle([0, 1906, int(W * pr), 1918], fill=WHITE)
     # logo + pastilla
     intro = ease(t / 0.5)
     img.paste(LOGO_TOP, ((W - LOGO_TOP.width) // 2, int(60 - 40 * (1 - intro))), LOGO_TOP)
     img.paste(TOP_PILL, ((W - TOP_PILL.width) // 2, 180), TOP_PILL)
-    if t < T_SPEECH + 0.5:
+    if t < T_SPEECH:
         a_out = 1 - end_p
         k = seg_at(min(t, T_SPEECH - 1e-3))
         c = SEGS[k][2]
@@ -422,17 +485,23 @@ for f in frames:
             if np_ > 0.01 and a_out > 0.5:
                 img.paste(NAME, (int(CAM_X - 20 - (1 - np_) * 500), CAM_Y + CAM_H - 70), NAME)
             draw_caption(img, t)
-    if t >= T_SPEECH:
-        p = ease_back((t - T_SPEECH - 0.2) / 0.5)
+    if T_SPEECH <= t < T_END0:
+        img = clip_frame(int(round((t - T_SPEECH) * FPS))).convert("RGBA")
+        img.alpha_composite(CLIP_OV)
+        d = ImageDraw.Draw(img)
+        d.rectangle([0, 1904, W, 1920], fill=(10, 10, 10))
+        d.rectangle([0, 1906, int(W * pr), 1918], fill=WHITE)
+    if t >= T_END0:
+        p = ease_back((t - T_END0 - 0.2) / 0.5)
         if p > 0:
             lg = LOGO_END.resize((max(1, int(LOGO_END.width * p)), max(1, int(LOGO_END.height * p))), Image.LANCZOS)
             img.paste(lg, ((W - lg.width) // 2, 700 - lg.height // 2), lg)
-        q = ease((t - T_SPEECH - 0.6) / 0.4)
+        q = ease((t - T_END0 - 0.6) / 0.4)
         if q > 0:
             d = ImageDraw.Draw(img)
             s1 = "HACEMOS RUIDO."
             d.text(((W - END_F1.getlength(s1)) / 2, 860 + (1 - q) * 30), s1, font=END_F1, fill=BLACK)
-        q2 = ease((t - T_SPEECH - 0.9) / 0.4)
+        q2 = ease((t - T_END0 - 0.9) / 0.4)
         if q2 > 0:
             p1 = pill("SÁBADO DE GLORIAS", font(F_TIT, 46), LIME, BLACK, padx=34, pady=16)
             img.paste(p1, ((W - p1.width) // 2, int(1010 + (1 - q2) * 30)), p1)
@@ -441,12 +510,19 @@ for f in frames:
             s3 = "LV7 Radio Tucumán · con Charly Moreno"
             d.text(((W - END_F2.getlength(s2)) / 2, 1130), s2, font=END_F2, fill=BLACK)
             d.text(((W - END_F3.getlength(s3)) / 2, 1182), s3, font=END_F3, fill=BLACK)
+        q3 = ease_back((t - T_END0 - 1.3) / 0.45)
+        if q3 > 0.01:
+            img.paste(KICK_PILL, ((W - KICK_PILL.width) // 2, int(1270 + (1 - q3) * 40)), KICK_PILL)
     # destello blanco entre el gancho y la historia
     hook_end = starts[1] - GAP
     if hook_end - 0.1 < t < starts[1] + 0.25:
         x = (t - hook_end) / (starts[1] + 0.25 - hook_end)
         fl = max(0.0, 1 - abs(x - 0.45) / 0.45) ** 1.5
         img = Image.blend(img.convert("RGB"), Image.new("RGB", (W, H), WHITE), min(fl, 1) * 0.92)
+    for tb in (T_SPEECH, T_END0):
+        if tb - 0.25 < t < tb + 0.3:
+            fl = max(0.0, 1 - abs(t - tb) / 0.28) ** 1.3
+            img = Image.blend(img.convert("RGB"), Image.new("RGB", (W, H), WHITE), min(fl, 1) * 0.95)
     frame = img.convert("RGB")
     if PREVIEW:
         frame.save(f"{S}/out/prev_{f:05d}.png")
