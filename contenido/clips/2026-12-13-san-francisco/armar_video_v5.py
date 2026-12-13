@@ -164,7 +164,7 @@ cd.rounded_rectangle((W/2 - 290, 1140, W/2 + 290, 1220), radius=40, fill=LIMA)
 cd.text((W/2, 1180), "SÁBADOS 14 A 18 H", font=font("Inter-ExtraBold.ttf", 40), fill=NEGRO, anchor="mm")
 cd.text((W/2, 1280), "También en LV7 Radio Tucumán", font=font("Inter-SemiBold.ttf", 36), fill="#BDBDBD", anchor="mm")
 cd.text((W/2, 1400), "Seguinos en vivo en Kick", font=font("Inter-ExtraBold.ttf", 40), fill=BLANCO, anchor="mm")
-KICK_URL = "kick.com/nico_pompier"   # canal real (cuentas de Pixel Rescate, todavia sin renombrar)
+KICK_URL = "kick.com/RadioTV_ok"   # canal de Kick confirmado por el dueño
 f_k = font("ArchivoBlack-Regular.ttf", 50); kw = cd.textlength(KICK_URL, font=f_k)
 cd.rounded_rectangle((W/2 - kw/2 - 44, 1450, W/2 + kw/2 + 44, 1550), radius=50, fill="#53FC18")
 cd.text((W/2, 1500), KICK_URL, font=f_k, fill=NEGRO, anchor="mm")
