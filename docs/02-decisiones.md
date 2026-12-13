@@ -21,3 +21,4 @@
 | 2026-12-13 | En el video de "Fresa salvaje", el clip de cierre va dentro del recuadro de cámara del marco, en formato horizontal | Mantiene la imagen de RUIDO TV y el clip queda limpio de marcas | Propuesta, a confirmar por el dueño |
 | 2026-12-13 | Estilo de clips para redes: vertical 9:16, título fijo arriba, subtítulos grandes con la palabra activa en lima, zócalo y placa final con logo; menos de 1:30 | Formato que rinde en Reels, TikTok y Shorts | Propuesta, a confirmar por el dueño |
 | 2026-12-13 | En los clips para redes no van datos que no se puedan confirmar con una fuente | Regla "nada falso"; evita correcciones en comentarios | Aprobada por el dueño (caso "Santiago") |
+| 2026-12-13 | El horario se escribe "14 a 18 HS" | Pedido del dueño | Aprobada (aplicar también en marcos y piezas que digan "14 a 18 h") |

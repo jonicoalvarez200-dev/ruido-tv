@@ -20,3 +20,4 @@
 | 2026-12-13 | Video "Fresa salvaje" (Sábado de Glorias) para redes | v1 | `contenido/clips/2026-12-13-fresa-salvaje/` (MP4 en Drive) | En revisión |
 | 2026-12-13 | Video "Fresa salvaje" vertical con subtítulos | v2 | `contenido/clips/2026-12-13-fresa-salvaje/` (MP4 en Drive) | En revisión |
 | 2026-12-13 | Video "Fresa salvaje" vertical, sin el dato no verificado | v3 | `contenido/clips/2026-12-13-fresa-salvaje/` (MP4 en Drive) | En revisión |
+| 2026-12-13 | Video "Fresa salvaje" vertical, horario "14 a 18 HS" | v4 | `contenido/clips/2026-12-13-fresa-salvaje/` (MP4 en Drive) | En revisión |

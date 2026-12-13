@@ -39,3 +39,4 @@
 - Video de 4:30 armado con la grabación del programa (Drive: "camilo sesto.mp4") sin el saludo a Macarena, más 20 s del clip de Camilo Sesto (TikTok de @rockolavideobar) al final, sin marcas de TikTok. v1 en revisión, no publicado. Detalle: `contenido/clips/2026-12-13-fresa-salvaje/LEEME.md`.
 - v2 vertical para redes (1:22, 1080x1920) con título, subtítulos grandes, zócalo y placa final, a pedido del dueño. En revisión, no publicado.
 - v3: se sacó el dato de que el cantante "Santiago" grabó la canción en 1972 (no se encontró ninguna fuente que lo confirme) y se reemplazó por la explicación del título. 1:20. En revisión.
+- v4: el horario ahora dice "14 a 18 HS" en el pie y en la placa final.

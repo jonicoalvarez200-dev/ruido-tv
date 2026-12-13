@@ -37,3 +37,6 @@ Para regenerarlo: `bash armar.sh` (necesita ffmpeg y los dos videos en la misma 
 - Se sacó el fragmento 4:20.7–4:44.3 (que otro cantante español, "Santiago", grabó la canción en 1972 con producción y coros de Camilo Sesto): no se pudo confirmar en ninguna fuente.
 - En su lugar va 5:03.2–5:24.5: el significado del título ("la fresa representa algo dulce… lo salvaje sugiere libertad").
 - Datos verificados en Discogs: autor Camilo Blanes, simple de 1972 (Ariola), del LP "Solo un hombre", producción de Juan Pardo.
+
+## v4 (2026-12-13)
+- Horario escrito "14 A 18 HS" (antes "14 a 18 h"), a pedido del dueño. Archivo: `redes/exportados/sabado-de-glorias_fresa-salvaje_vertical_v4.mp4`.
