@@ -21,3 +21,16 @@
 
 ## Cómo volver a armarlo
 `armar_reel.py` (necesita ffmpeg con libass, `words.json` de faster-whisper, el MP4 original y el video de la canción). Las rutas de las carpetas de trabajo están escritas al principio del script: cambialas antes de usarlo.
+
+## Descripción para publicar (v5)
+¿Sabías que "Stand by Me" no es de John Lennon? 🎶
+Charly Moreno te cuenta la historia: la escribió Ben E. King en 1961 y, años después, Lennon la grabó como homenaje a la música que lo marcó de pibe en Liverpool.
+
+📻 Sábado de Glorias, música del recuerdo
+🕑 Sábados de 14 a 18 h
+📡 LV7 Radio Tucumán (FM 102.7 · AM 930)
+🔴 En vivo por Kick: RadioTV_ok
+
+🎥 Video de la canción: @chierryss (TikTok)
+
+#StandByMe #JohnLennon #MusicaDelRecuerdo #SabadoDeGlorias #Tucuman
