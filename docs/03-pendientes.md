@@ -23,6 +23,8 @@
 - [ ] Confirmar con Carlos Moreno: simultáneo con LV7 o versión aparte, permiso de LV7, secciones, uso de nombre e imagen
 
 ## Redes actuales
+- [ ] Revisar el reel de Grupo Sombra v1, subirlo al Drive y decidir dónde y cuándo se publica
+- [ ] Los marcos v2 dicen "14 A 18 H": pasarlos a "14 A 18 HS" si se confirma el criterio
 - [ ] Kick: subir avatar y banners de RUIDO TV (listos en `marca/05-redes-sociales/v1/kick/`) y cambiar identificador y biografía
 - [ ] Cuando se apruebe el nombre: decidir si se publican los teasers (borradores en vidIQ) y cambiar nombre, usuario, foto y bio en TikTok, Instagram y YouTube
 

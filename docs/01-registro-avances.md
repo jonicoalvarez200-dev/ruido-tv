@@ -34,3 +34,7 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Reel de Grupo Sombra
+- Se armó un reel vertical de 32 s a partir de `Grupo sombra 1.mp4` (Drive): gancho de la "guerra de amores", subtítulos palabra por palabra y cierre que pide comentar qué tema es. Detalle en `redes/piezas/2026-12-13-grupo-sombra/LEEME.md`.
+- No se publicó: queda para revisión del dueño.
