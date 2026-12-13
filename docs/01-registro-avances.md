@@ -43,3 +43,6 @@
 - v3 del clip: cierra con unos 20 s de "Stand by Me" (de un video de TikTok que mandó el dueño, con crédito a @chierryss). Para disimular los cortes se alterna el encuadre en cada corte y el audio entra y sale suave. Dura 1 min 43 s.
 - v4 del clip: se rearmó con un orden que sigue la historia. Arranca con el gancho "¿a quién no le gustaría que John Lennon cante tu canción?" y un cartel "Stand by Me no es de John Lennon". Sigue con: quién la compuso, el mensaje, por qué la grabó Lennon y el remate con la canción. La canción quedó en 13 s, sin la marca de TikTok. Para disimular los cortes se alternan planos, se suma un acercamiento lento y las uniones de audio se funden. Dura 1 min 36 s.
 - v5 del clip: se sacó del video el crédito "@chierryss". El dueño lo va a poner en la descripción al publicar.
+
+## 2026-12-13 — Clip "Saludo" (cierre de Sábado de Glorias)
+- Resumen vertical de 1 min 21 s a partir de `Saludo.mp4` (Drive). Tiene gancho, qué es el programa, agradecimiento, invitación al próximo sábado y una placa final. Detalle y dudas para confirmar: `contenido/clips/saludo/LEEME.md`.
