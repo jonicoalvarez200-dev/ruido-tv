@@ -42,4 +42,5 @@
 ## Redes — clips
 - [x] Clip de Sandro v2 aprobado
 - [ ] Agregar en las placas los usuarios de las demás redes cuando estén renombradas (Kick ya está: RadioTV_ok)
-- [ ] Revisar las otras piezas (marcos de OBS, banners, video de espera) donde dice "14 a 18 h" y pasarlo a "HS" si el dueño quiere
+- [x] Horario en "HS" en todas las piezas
+- [ ] Subir al Drive los MP4 nuevos (marcos v2 y video de espera) y reemplazarlos en OBS

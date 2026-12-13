@@ -19,3 +19,4 @@
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-13 | Clip vertical de Sandro para redes (1:19) | v1 | `contenido/clips/2026-12-sandro-hecha-a-mi-medida/` (MP4 fuera del repo) | Reemplazada por v2 (queda como versión segura para YouTube/Facebook) |
 | 2026-12-13 | Clip vertical de Sandro para redes, con película y tema (1:28) | v2 | `contenido/clips/2026-12-sandro-hecha-a-mi-medida/` (MP4 fuera del repo) | Aprobada (con Kick y "HS" en la placa) |
+| 2026-12-13 | Marcos OBS v1/v2, video de espera, piezas de Kick | v1/v2 (sin cambio de versión) | mismas carpetas | Corregido el horario a "HS" |

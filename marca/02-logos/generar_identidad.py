@@ -241,7 +241,7 @@ def ficha_paleta():
     l1, _ = texto(INTER_SEMI, "TÍTULOS · Archivo Black (SIL OFL, gratis)", 24, 80, y0)
     m1, _ = texto(ARCHIVO, "HACEMOS RUIDO 0123", 86, 80, y0 + 100)
     l2, _ = texto(INTER_SEMI, "TEXTOS Y ZÓCALOS · Inter (SIL OFL, gratis)", 24, 80, y0 + 180)
-    m2, _ = texto(INTER, "Sábado de 14 a 18 h · Noticias, fútbol, humor y entrevistas", 40, 80, y0 + 240)
+    m2, _ = texto(INTER, "Sábado de 14 a 18 hs · Noticias, fútbol, humor y entrevistas", 40, 80, y0 + 240)
     p += [f'<path d="{l1}" fill="{LIMA}"/>', f'<path d="{m1}" fill="{BLANCO}"/>',
           f'<path d="{l2}" fill="{LIMA}"/>', f'<path d="{m2}" fill="{BLANCO}"/>']
     guardar(f"marca/03-paleta-y-tipografias/{VERSION}/ficha-paleta-tipografias.svg", svg(W, H, "".join(p), NEGRO))

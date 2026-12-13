@@ -13,7 +13,7 @@
 | 3 | ¿Cuándo nació esta canción? | Sandro 2, 0:31–0:46 — álbum *Te Espero*, 12/07/1971, con Oscar Anderle |
 | 4 | ¿Qué cuenta la canción? | Sandro 2, 1:59–2:16 — "una declaración de amor sin reservas…" |
 | 5 | Sandro, el gitano | Sandro 2, 2:49–3:00 — "Roberto Sánchez, simplemente conocido como Sandro…" |
-| 6 | Placa final RUIDO TV | Hacemos ruido · Sábado de Glorias con Charly Moreno · Sábados de 14 a 18 h · También en LV7 · Seguí a RUIDO TV |
+| 6 | Placa final RUIDO TV | Hacemos ruido · Sábado de Glorias con Charly Moreno · Sábados de 14 a 18 hs · También en LV7 · Seguí a RUIDO TV |
 
 ## Decisiones
 - **Sin la grabación original de Sandro:** se corta justo antes de que arranque el tema, así se puede subir a YouTube y Facebook sin reclamos de derechos.
