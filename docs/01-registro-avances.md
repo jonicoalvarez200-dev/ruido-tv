@@ -34,3 +34,6 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Video "Fresa salvaje" para redes
+- Video de 4:30 armado con la grabación del programa (Drive: "camilo sesto.mp4") sin el saludo a Macarena, más 20 s del clip de Camilo Sesto (TikTok de @rockolavideobar) al final, sin marcas de TikTok. v1 en revisión, no publicado. Detalle: `contenido/clips/2026-12-13-fresa-salvaje/LEEME.md`.

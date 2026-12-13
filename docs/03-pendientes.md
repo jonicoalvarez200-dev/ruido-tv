@@ -36,5 +36,9 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## Redes — clips
+- [ ] Revisar el video "Fresa salvaje" v1, definir en qué redes va y subir el MP4 a Drive
+- [ ] ¿Versión vertical o corta (menos de 3 min) para Reels/TikTok?
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
