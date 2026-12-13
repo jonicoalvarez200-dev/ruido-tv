@@ -7,7 +7,7 @@ AB=lambda s:ImageFont.truetype(F+"ArchivoBlack-Regular.ttf",s)
 IX=lambda s:ImageFont.truetype(F+"Inter-ExtraBold.ttf",s)
 IS=lambda s:ImageFont.truetype(F+"Inter-SemiBold.ttf",s)
 VY,VH=520,860   # video slot
-SEG=[(167.7,198.7),(260.7,284.3),(341.3,346.0)]
+SEG=[(167.7,198.7),(303.2,324.5),(341.3,346.0)]
 CLIP=(12.2,32.2); END=2.5
 def ctext(d,y,t,f,fill):
     w=d.textlength(t,font=f); d.text(((W-w)/2,y),t,font=f,fill=fill)

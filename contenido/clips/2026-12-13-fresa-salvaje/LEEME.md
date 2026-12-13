@@ -31,3 +31,9 @@ Para regenerarlo: `bash armar.sh` (necesita ffmpeg y los dos videos en la misma 
 - Fragmentos del programa: 2:47.7–3:18.7 (compuso la canción, nombre real, 1972, "Solo un hombre"), 4:20.7–4:44.3 (la curiosidad de la versión de Santiago), 5:41.3–5:46.0 ("Fresa salvaje en Sábados de Glorias"). Después, 20 s del clip y 2,5 s de placa final.
 - Subtítulos sacados de la voz con reconocimiento automático (`palabras.json`). Revisar nombres propios.
 - Regenerar: `python3 armar_vertical.py` (rutas dentro del script).
+
+## v3 — sin el dato de "Santiago" (2026-12-13)
+- Archivo: `redes/exportados/sabado-de-glorias_fresa-salvaje_vertical_v3.mp4` — 1:20.
+- Se sacó el fragmento 4:20.7–4:44.3 (que otro cantante español, "Santiago", grabó la canción en 1972 con producción y coros de Camilo Sesto): no se pudo confirmar en ninguna fuente.
+- En su lugar va 5:03.2–5:24.5: el significado del título ("la fresa representa algo dulce… lo salvaje sugiere libertad").
+- Datos verificados en Discogs: autor Camilo Blanes, simple de 1972 (Ariola), del LP "Solo un hombre", producción de Juan Pardo.

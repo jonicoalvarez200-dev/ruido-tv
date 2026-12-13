@@ -40,5 +40,7 @@
 - [ ] Revisar el video "Fresa salvaje" v1, definir en qué redes va y subir el MP4 a Drive
 - [x] Versión vertical corta para Reels/TikTok (v2, en revisión)
 
+- [ ] Preguntarle a Charly de dónde sacó el dato de "Santiago" (Fresa salvaje 1972)
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
