@@ -34,3 +34,8 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Reel de Los Iracundos
+- Se armó un reel vertical de 42 s a partir de `Los iracundos.mp4` (Drive): gancho de "los Beatles sudamericanos", conquista de América Latina, los hits de Eduardo Franco y placa final. Subtítulos grandes (la mayoría mira sin sonido). **Esperando aprobación del dueño.**
+- Se dejó afuera la canción del principio por derechos; queda música de fondo bajita debajo de la voz.
+- Guion y script: `contenido/clips/2026-12-13-los-iracundos/`.

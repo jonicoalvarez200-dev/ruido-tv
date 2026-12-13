@@ -36,5 +36,9 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## Redes — clips
+- [ ] Aprobar el reel de Los Iracundos (v1) y subir el MP4 a Drive
+- [ ] Cambiar "14 A 18 H" por "14 A 18 HS" en los marcos v1 y v2, el video de espera y las piezas de Kick (esperando el sí del dueño)
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

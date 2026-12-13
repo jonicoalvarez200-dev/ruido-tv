@@ -18,3 +18,6 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-13 | Horarios siempre como "14 a 18 **HS**" (no "h") | Pedido del dueño | Aprobada |
+| 2026-12-13 | Reels del programa: vertical 1080x1920, gancho en los primeros segundos, subtítulos grandes y placa final con horario | Para frenar a quien está scrolleando; la mayoría mira sin sonido | Propuesta |
+| 2026-12-13 | En los reels no se usan las canciones, solo lo que habla el conductor | Derechos de la música del recuerdo | Propuesta |
