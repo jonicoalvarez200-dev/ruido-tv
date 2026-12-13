@@ -22,3 +22,4 @@
 | 2026-12-13 | Clip de "San Francisco": 86 s en vez de 45–60 s | La historia completa (Phillips, Monterey, 20 minutos, corona de flores) no entra bien en menos | Propuesta, falta el visto bueno del dueño |
 | 2026-12-13 | En el clip de San Francisco, la canción entra recién en "así nació San Francisco" | El clip trae solo 41 s de canción; así acompaña el momento justo y termina a pleno con la placa | Propuesta, en revisión |
 | 2026-12-13 | Clip San Francisco v3: canción baja en todo el video, fondo con el videoclip, sin marcas de TikTok; crédito chico a @franklafey en la placa | Pedido del dueño; el crédito porque la edición de las imágenes es de otra persona | Pedido por el dueño, en revisión |
+| 2026-12-13 | En los clips con música de fondo, bajo la voz va solo el instrumental (sin la voz del cantante), unos 14 dB por debajo de la voz | Dos voces a la vez se pisan y no se entiende al conductor | Pedido por el dueño |

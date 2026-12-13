@@ -49,3 +49,9 @@ Fuente extra: un clip vertical de "San Francisco" con imágenes de 1967 que mand
 - **Más imágenes de 1967** dentro del cuadro mientras habla Charly, con sus subtítulos: cubren aprox. la mitad del tiempo.
 - En la placa final quedó un crédito chico: "Imágenes de archivo: edición de @franklafey", porque la edición del clip es de esa persona.
 - Duración: 98 s. Script: `armar_video_v3.py`.
+
+## v4 (2026-12-13): voz de Charly clara
+- Problema de la v3: bajo Charly sonaba la canción completa, con la voz de Scott McKenzie, que se pisaba con la de Charly y además se notaba que se repetía.
+- Se comprobó que el audio original de Charly no trae música de fondo (en las pausas solo hay ambiente del estudio).
+- Arreglo: con demucs (separador de voces gratuito) se sacó la voz de Scott y quedó solo la música. Bajo Charly va **solo el instrumental**, unos 14 dB más bajo que su voz. Cuando Charly termina, pasa sin corte a la canción completa a pleno.
+- Para regenerar: `pip install demucs` y `python3 -m demucs -n htdemucs --two-stems=vocals -o sep/out sep/cancion.wav` (donde `cancion.wav` es el audio del clip limpio). Script: `armar_video_v4.py`.

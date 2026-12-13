@@ -41,3 +41,4 @@
 - El MP4 no se subió al repositorio (es pesado). Falta sumarle la canción al final y publicarlo.
 - v2 del clip: se sumó el videoclip de "San Francisco" que mandó el dueño (imágenes de 1967 que entran mientras habla Charly, la canción desde "así nació San Francisco", final a pleno con la letra traducida) y la placa de RUIDO TV al cierre. 99 s.
 - v3 del clip (pedido del dueño): sin marcas ni sonido de TikTok, canción bajita en todo el video (en loop), fondo con el videoclip desenfocado y más imágenes de 1967 mientras habla Charly. 98 s.
+- v4 del clip: bajo la voz de Charly suena solo la música de la canción (se le sacó la voz de Scott McKenzie con demucs), más baja; al final entra la canción completa. Voz clara y sin la sensación de canciones encimadas.
