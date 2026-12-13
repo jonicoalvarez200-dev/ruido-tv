@@ -17,3 +17,5 @@
 | 2026-12-05 | Marco horizontal con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en OBS) |
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
+| 2026-12-13 | Shorts de YouTube Sábado de Glorias (9) | v1 | `contenido/clips/youtube-v1/` (videos en Drive) | Propuesta |
+| 2026-12-13 | Video largo "Las historias detrás de las canciones Vol. 1" | v1 | `contenido/clips/youtube-v1/` (video en Drive) | Propuesta |

@@ -1,4 +1,4 @@
-# Estado actual del proyecto — LEER PRIMERO (actualizado 2026-12-06)
+# Estado actual del proyecto — LEER PRIMERO (actualizado 2026-12-13)
 
 Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle está en `01-registro-avances.md`, `02-decisiones.md`, `03-pendientes.md` y `04-versiones.md`.
 
@@ -38,6 +38,10 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - Avatar y banner de YouTube: `marca/05-redes-sociales/v1/`.
 - Textos de KickBot (3 mensajes programados + 5 comandos): `redes/plantillas/kickbot-v1.md`.
 - Publicaciones programadas pausadas (ver registro del 2026-12-05).
+
+## YouTube (clips de Sábado de Glorias)
+- 9 shorts + 1 video largo v1 con las historias de las canciones, **sin la música original** (voz separada con Demucs). Sin publicar, esperando aprobación. Ver `contenido/clips/youtube-v1/LEEME.md`.
+- Los clips originales están en Drive, carpeta "Sábados de Gloria".
 
 ## Pendientes principales
 1. Confirmar cómo llega el audio de LV7 (voz y música separadas o mezcladas), la velocidad de subida y la versión de OBS.

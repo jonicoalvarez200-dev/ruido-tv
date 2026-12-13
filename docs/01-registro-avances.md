@@ -34,3 +34,11 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Clips de Sábado de Glorias para YouTube (v1, propuesta)
+- Se revisaron los 20 clips de la carpeta "Sábados de Gloria" en Drive (imagen y audio, con transcripción automática). En la mayoría Charly cuenta la historia de una canción, con el tema sonando de fondo.
+- Se armaron **9 shorts verticales** y **1 video largo** con las historias (Camilo Sesto, Grupo Caricia, Elvis, Live is Life y Maradona, San Francisco, Stand by Me de Lennon, Sandro, Los Iracundos, La ardillita).
+- Se sacó la música con derechos: voz separada con Demucs y cortes donde sonaba la canción sola. Fondo de marca nuevo, sin "EN VIVO".
+- Textos para YouTube (títulos, descripciones, etiquetas, capítulos y subtítulos .srt). Nada publicado. `contenido/clips/youtube-v1/`.
+- "NICO RETADA" no tiene sonido.
+

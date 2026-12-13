@@ -18,3 +18,5 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-13 | Videos de YouTube con la voz de Charly separada de la música (Demucs) y sin los tramos de canción sola | Cumple "sin música con derechos en YouTube" y baja el riesgo de reclamos | Propuesta, falta aprobación |
+| 2026-12-13 | Para videos subidos (no en vivo) se usa un fondo de marca sin "EN VIVO" ni paneles de chat/donaciones | Un video grabado no debe decir "en vivo"; los paneles vacíos no aportan | Propuesta, falta aprobación |

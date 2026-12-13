@@ -36,5 +36,13 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
+## YouTube — clips de Sábado de Glorias
+- [~] 9 shorts y 1 video largo v1 armados (`contenido/clips/youtube-v1/`): falta aprobación del dueño
+- [ ] Que Charly confirme títulos de temas y datos (sobre todo Sandro)
+- [ ] Completar usuario de Kick en las descripciones
+- [ ] Subir los videos a Drive y, con el "sí", a YouTube (privado primero para ver si hay reclamos de Content ID)
+- [ ] Miniatura del video largo
+- [ ] "NICO RETADA" no tiene sonido: ¿existe otra versión?
+
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
