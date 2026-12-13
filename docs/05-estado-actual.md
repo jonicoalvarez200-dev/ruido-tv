@@ -33,7 +33,7 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - Diseño TikTok: radio arriba, cámara al medio, espacio libre abajo para los comentarios.
 
 ## Redes
-- Se reutilizan las cuentas de Pixel Rescate (Kick: Nico_Pompier). Todavía no se renombraron.
+- Se reutilizan las cuentas de Pixel Rescate. **Kick: RadioTV_ok** (kick.com/RadioTV_ok, dato del dueño 2026-12-13); el resto todavía no se renombró.
 - Piezas de Kick (avatar 1080x1080, banner en línea 1200x134, banner fuera de línea 1200x675): `marca/05-redes-sociales/v1/kick/`.
 - Avatar y banner de YouTube: `marca/05-redes-sociales/v1/`.
 - Textos de KickBot (3 mensajes programados + 5 comandos): `redes/plantillas/kickbot-v1.md`.
