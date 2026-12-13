@@ -1,5 +1,5 @@
 # Arma el reel vertical (1080x1920) "La historia de Quinceañera" (Grupo Karicia).
-# v2: sin el ruido del 0:19, imágenes del show de Karicia entre medio, cierre con el estribillo y placa de RUIDO TV.
+# v3: sin el cartel del estribillo ni el crédito. v2: sin el ruido del 0:19, imágenes del show de Karicia entre medio, cierre con el estribillo y placa de RUIDO TV.
 # Uso: python3 armar.py <caricia1.mp4> <video_show_karicia.mp4> <carpeta_salida>
 #   caricia1.mp4 = Drive, carpeta "Sábados de Gloria" · video del show = el que mandó el dueño por WhatsApp.
 # Necesita: ffmpeg con libass, Pillow y transcript.json (hecho con tr.py / faster-whisper).
@@ -73,7 +73,6 @@ for a, b, label, _ in SEGS:
     if chips and chips[-1][2] == label: chips[-1][1] = t + (b - a)
     else: chips.append([t, t + (b - a), label])
     t += b - a
-chips.append([VOZ, MAIN, "EL ESTRIBILLO · GRUPO KARICIA"])
 for i, (_, _, label) in enumerate(chips): chip_png(label, os.path.join(OUT, f"chip{i}.png"))
 
 # crédito de las imágenes del show (se muestra cuando se ven)
@@ -187,7 +186,7 @@ last = "b0"
 for i, (a, b, _) in enumerate(chips):
     fc.append(f"[{last}][{i + 4}:v]overlay=0:{CAM_Y + 22}:enable='between(t,{a:.2f},{b:.2f})'[c{i}]"); last = f"c{i}"
 en = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in broll_win)
-fc.append(f"[{last}][3:v]overlay=0:{CAM_Y + 125}:enable='{en}'[cr]")
+fc.append(f"[{last}]null[cr]")  # v3: sin crédito en pantalla (pedido del dueño)
 fc.append(f"color=c=0xD7FF1F:s={W}x8:r={FPS}[bar]")
 fc.append(f"[cr][bar]overlay=x='-{W}+{W}*t/{MAIN:.2f}':y={CAM_Y + CAM_H + 16}[pb]")
 fc.append(f"[pb]ass={os.path.join(OUT, 'subs.ass')}:fontsdir={FONTS},trim=0:{MAIN:.3f},setpts=PTS-STARTPTS,format=yuv420p[main]")

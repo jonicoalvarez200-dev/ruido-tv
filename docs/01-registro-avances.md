@@ -43,3 +43,4 @@
 - Script para regenerarlo: `redes/videos/caricia-quinceanera/armar.py`. El MP4 no va al repositorio (va a Drive). **Borrador, sin publicar: espera aprobación.**
 - **v2 (pedido del dueño):** se sacó el ruido (eructo) que había en el 0:19; el nombre correcto es **Grupo Karicia** (corregido en subtítulos y carteles); entre medio (cuando habla de Perú, 1990 y el disco de oro) se ven imágenes de un show de Karicia que mandó el dueño por WhatsApp, con crédito "Imágenes: VDj Cristian Ruiz · Tucumán"; cierra con el estribillo de "Quinceañera" (20 s, audio del show) y una placa animada de RUIDO TV ("Hacemos ruido." + Sábado de Glorias, 14 a 18 HS). Dura 77 s.
 - No se encontró en Drive ni en el repo una placa de cierre de reels anterior: se hizo una nueva con la identidad v1.
+- **v3 (pedido del dueño):** se sacaron el cartel "EL ESTRIBILLO · GRUPO KARICIA" y el crédito de las imágenes del show. Abajo sigue "QUINCEAÑERA / GRUPO KARICIA" durante el estribillo.

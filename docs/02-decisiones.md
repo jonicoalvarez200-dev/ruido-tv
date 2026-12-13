@@ -21,4 +21,4 @@
 | 2026-12-13 | Los horarios se escriben con **HS** ("14 a 18 HS"), no "h" | Pedido del dueño | Aprobada. Aplicada en el clip de Quinceañera; falta corregir marcos de OBS, video de espera, Kick y KickBot |
 | 2026-12-13 | En el reel de Quinceañera **sí va el estribillo** (20 s de la canción) | Pedido del dueño; asume el riesgo de que la plataforma silencie o reclame el video | Aprobada por el dueño |
 | 2026-12-13 | Reels de redes cierran con placa animada de RUIDO TV (logo + "Hacemos ruido." + programa y horario) | Pedido del dueño; no había una placa anterior guardada | Propuesta (v1 de la placa) |
-| 2026-12-13 | Cuando se usan imágenes de terceros, se pone el crédito en pantalla | Respeto por quien filmó/subió el material | Propuesta |
+| 2026-12-13 | Crédito en pantalla para imágenes de terceros | Se propuso por respeto a quien filmó/subió el material | **Descartado por el dueño** en el reel de Quinceañera (v3) |

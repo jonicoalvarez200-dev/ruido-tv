@@ -19,3 +19,4 @@
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-13 | Clip vertical "La historia de Quinceañera" (Karicia) | v1 | `redes/videos/caricia-quinceanera/armar.py` (MP4 fuera del repo) | Borrador, esperando aprobación |
 | 2026-12-13 | Reel "La historia de Quinceañera" (Karicia) con show, estribillo y placa | v2 | `redes/videos/caricia-quinceanera/armar.py` (MP4 fuera del repo) | Borrador, esperando aprobación |
+| 2026-12-13 | Reel "La historia de Quinceañera" sin cartel del estribillo ni créditos | v3 | `redes/videos/caricia-quinceanera/armar.py` (MP4 fuera del repo) | Borrador, esperando aprobación |

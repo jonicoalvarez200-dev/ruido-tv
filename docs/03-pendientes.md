@@ -40,7 +40,7 @@
 - [ ] Sin empezar (ver `CLAUDE.md`)
 
 ## Clips para redes (2026-12-13)
-- [ ] Aprobar el reel v2 "La historia de Quinceañera" y subir el MP4 a Drive
+- [ ] Aprobar el reel v3 "La historia de Quinceañera" y subir el MP4 a Drive
 - [ ] Si existe la placa de cierre que se usaba antes en los reels, pasarla para reemplazar la nueva
 - [ ] Ojo: el estribillo tiene derechos; Instagram/TikTok pueden silenciarlo y YouTube reclamarlo
 - [ ] Corregir "14 a 18 h" → "14 a 18 HS" en marcos de OBS (v1 y v2), video de espera, piezas de Kick, KickBot y ficha del programa (pedir aprobación antes)
