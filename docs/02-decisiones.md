@@ -24,3 +24,4 @@
 | 2026-12-13 | Clip San Francisco v3: canción baja en todo el video, fondo con el videoclip, sin marcas de TikTok; crédito chico a @franklafey en la placa | Pedido del dueño; el crédito porque la edición de las imágenes es de otra persona | Pedido por el dueño, en revisión |
 | 2026-12-13 | En los clips con música de fondo, bajo la voz va solo el instrumental (sin la voz del cantante), unos 14 dB por debajo de la voz | Dos voces a la vez se pisan y no se entiende al conductor | Pedido por el dueño |
 | 2026-12-13 | El canal de Kick es **RadioTV_ok** (kick.com/RadioTV_ok) y va en las placas finales de los clips | Dato del dueño | Aprobada |
+| 2026-12-13 | Cada video final se entrega con sus textos para redes (`textos-redes.md` en la carpeta del clip) | Pedido del dueño | Aprobada, agregada a las reglas de `CLAUDE.md` |

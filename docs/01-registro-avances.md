@@ -43,3 +43,4 @@
 - v3 del clip (pedido del dueño): sin marcas ni sonido de TikTok, canción bajita en todo el video (en loop), fondo con el videoclip desenfocado y más imágenes de 1967 mientras habla Charly. 98 s.
 - v4 del clip: bajo la voz de Charly suena solo la música de la canción (se le sacó la voz de Scott McKenzie con demucs), más baja; al final entra la canción completa. Voz clara y sin la sensación de canciones encimadas.
 - v5 del clip: se agregó el canal de Kick (kick.com/RadioTV_ok, confirmado por el dueño; se había puesto por error el viejo Nico_Pompier) en la placa final. El dueño dio el visto bueno al resto.
+- Textos para publicar el clip de San Francisco (TikTok, Instagram, YouTube Shorts, Facebook): `contenido/clips/2026-12-13-san-francisco/textos-redes.md`.
