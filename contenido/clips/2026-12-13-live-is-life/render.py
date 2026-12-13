@@ -49,7 +49,7 @@ def snap(t, rng=0.10):
     a = max(a, 0); i = a + int(np.argmin(db[a:b])); return i / 100
 FIXED = {105.22, 55.12, 82.15, 115.95}
 SEGS = [(snap(a) if a > 0 else a, b if b in FIXED else snap(b), c) for a, b, c in SEGS]
-GAP = 1.3  # placa "empecemos por el principio" entre el adelanto y la historia
+GAP = 0.5  # destello blanco entre el adelanto y la historia
 
 starts = []; t = 0
 for a, b, c in SEGS:
@@ -163,7 +163,7 @@ def whoosh(at, gain=0.08):
     sm = np.convolve(nz, np.ones(25) / 25, "same") * env
     p = int((at - 0.45) * SR); p = max(p, 0); m = min(L, n - p)
     out[p:p + m] = sm[:m] * gain * 4; return out
-fx = boom(0.0, 0.45) + boom(T_SPEECH - 0.05, 0.6) + boom(T_END0 + 0.15, 0.5) + boom(starts[1] - 0.05, 0.55)
+fx = boom(0.0, 0.45) + boom(T_SPEECH - 0.05, 0.6) + boom(T_END0 + 0.15, 0.5) + boom(starts[1] - 0.25, 0.55)
 for c in range(1, len(CHAPTERS)):
     fx += whoosh(chap_start[c], 0.06)
 bed = (pad + pulse + fx)[:, None] * np.ones((1, 2))
@@ -175,7 +175,6 @@ def rewind(at, dur=0.9, gain=0.10):
     sig += np.convolve(rng.standard_normal(L), np.ones(12) / 12, "same") * 0.5 * np.sin(np.pi * x / dur)
     out = np.zeros(n); p = int(at * SR); m = min(L, n - p); out[p:p + m] = sig[:m] * gain; return out
 HOOK_END = starts[1] - GAP
-fx += rewind(HOOK_END + 0.05)
 bed = (pad + pulse + fx)[:, None] * np.ones((1, 2))
 mix_base = np.clip(voice + bed, -1, 1)
 # versión TikTok: en el video de Diego suena el audio original (la canción), sin el latido
@@ -344,7 +343,7 @@ END_CLIP = ClipReader(CLIP_IN, CLIP_DUR)
 def clip_frame(i): return END_CLIP.get(i)
 # Adelanto: imágenes que coinciden con lo que dice Charly (pelota en la cabeza, después los cordones desatados)
 HOOK_LEN = SEGS[0][1] - SEGS[0][0]
-HOOK_A = ClipReader(17.0, 4.3); HOOK_B = ClipReader(14.0, HOOK_LEN - 4.3)
+HOOK_A = ClipReader(17.0, 4.3); HOOK_B = ClipReader(14.0, HOOK_LEN - 4.3 + GAP)
 def hook_frame(t):
     return HOOK_A.get(int(round(t * FPS))) if t < 4.3 else HOOK_B.get(int(round((t - 4.3) * FPS)))
 def make_hook_overlay():
@@ -582,7 +581,7 @@ for f in frames:
         q3 = ease_back((t - T_END0 - 1.3) / 0.45)
         if q3 > 0.01:
             img.paste(KICK_PILL, ((W - KICK_PILL.width) // 2, int(1270 + (1 - q3) * 40)), KICK_PILL)
-    if t < HOOK_END:
+    if t < starts[1]:
         fr = hook_frame(t)
         z = 1.08 - 0.06 * t / HOOK_LEN   # leve movimiento (no corre las marcas: se recorta desde el centro y se tapa con margen)
         img = fr.convert("RGBA")
@@ -593,20 +592,11 @@ for f in frames:
             d.ellipse([60, 178, 84, 202], fill=LIME)
         d.text((96, 170), "ADELANTO", font=font(F_TIT, 34), fill=WHITE)
         draw_caption(img, t, on_video=True, y0=1180)
-    elif t < starts[1]:
-        img = BASE.copy()
-        for i, (yq, dirn) in enumerate(MQ_ROWS):
-            off = int((t * 400 * (1 + 0.15 * (i % 3))) * -1) % mq_w   # la marquesina "rebobina" rápido
-            img.paste(MQ, (-off, yq), MQ)
-        d = ImageDraw.Draw(img)
-        q = ease_back((t - HOOK_END - 0.1) / 0.35)
-        if q > 0.01:
-            rewind_icon(d, W / 2, 700, 170 * q, BLACK)
-            f1 = font(F_TIT, 92)
-            for i, ln in enumerate(["EMPECEMOS", "POR EL", "PRINCIPIO"]):
-                d.text(((W - f1.getlength(ln)) / 2, 840 + i * 108 + (1 - q) * 40), ln, font=f1, fill=BLACK)
-        img.paste(LOGO_TOP, ((W - LOGO_TOP.width) // 2, 60), LOGO_TOP)
-    for tb in (HOOK_END, starts[1], T_SPEECH, T_END0):
+    if HOOK_END - 0.1 < t < starts[1] + 0.25:
+        x = (t - HOOK_END) / (starts[1] + 0.25 - HOOK_END)
+        fl = max(0.0, 1 - abs(x - 0.45) / 0.45) ** 1.5
+        img = Image.blend(img.convert("RGB"), Image.new("RGB", (W, H), WHITE), min(fl, 1) * 0.92)
+    for tb in (T_SPEECH, T_END0):
         if tb - 0.25 < t < tb + 0.3:
             fl = max(0.0, 1 - abs(t - tb) / 0.28) ** 1.3
             img = Image.blend(img.convert("RGB"), Image.new("RGB", (W, H), WHITE), min(fl, 1) * 0.95)

@@ -37,7 +37,7 @@
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
 ## Clips para redes
-- [ ] Revisar y aprobar el resumen "Live is Life" v3 (versión TikTok y general); subir los MP4 a Drive
+- [ ] Revisar y aprobar el resumen "Live is Life" v4 (versión TikTok y general); subir los MP4 a Drive
 - [ ] Decidir si se publica y en qué redes (con la cuenta ya renombrada)
 
 ## Etapas 3 a 10

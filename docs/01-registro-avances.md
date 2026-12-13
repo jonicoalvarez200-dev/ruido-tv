@@ -42,3 +42,4 @@
 - Scripts y detalle: `contenido/clips/2026-12-13-live-is-life/LEEME.md`. El MP4 se entregó en el chat; falta subirlo a Drive. **En revisión, no publicado.**
 - v2 (mismo día, pedido del dueño): placa final con Kick (kick.com/RadioTV_ok), "Live is Life" bien escrito en subtítulos, y 10,5 s del video de Diego al final (WhatsApp), sin créditos ni marcas de TikTok/AFA (tapadas con carteles de la marca). 97 s. En revisión.
 - v3 (mismo día): el gancho se muestra como "ADELANTO DEL FINAL" con imágenes de Diego, placa "Empecemos por el principio" antes de la historia, y dos versiones de audio: TikTok (con la canción en el video de Diego) y general (sin la canción). 98 s. En revisión.
+- v4 (mismo día): se sacó la placa "Empecemos por el principio"; el adelanto con Diego pasa a la historia con el destello blanco, como en la v1. Versiones TikTok y general. 97 s. En revisión.

@@ -1,9 +1,9 @@
-# "Live is Life" — resumen para redes (v3) · PARA REVISAR
+# "Live is Life" — resumen para redes (v4) · PARA REVISAR
 
 - **Origen:** `live is life.mp4` (Google Drive, 2 min, Sábado de Glorias con Charly Moreno).
-- **Resultado (98 s, vertical 1080x1920, 30 fps):**
-  - `ruido-tv-live-is-life-resumen-v3_tiktok.mp4`: con la canción original en el video de Diego (TikTok/Kick).
-  - `ruido-tv-live-is-life-resumen-v3.mp4`: sin la canción (YouTube/Facebook, según la decisión de audio por plataforma).
+- **Resultado (97 s, vertical 1080x1920, 30 fps):**
+  - `ruido-tv-live-is-life-resumen-v4_tiktok.mp4`: con la canción original en el video de Diego (TikTok/Kick).
+  - `ruido-tv-live-is-life-resumen-v4.mp4`: sin la canción (YouTube/Facebook, según la decisión de audio por plataforma).
   - Audio audio a -14 LUFS (lo que piden Reels, TikTok y Shorts).
   El MP4 **no va en este repositorio**: subirlo a Google Drive.
 
@@ -18,6 +18,9 @@
 - Placa final: se agregó **KICK · kick.com/RadioTV_ok**.
 - Subtítulos y título: "Life is Life" → **"Live is Life"** (nombre correcto de la canción).
 - Al final, 10,5 s del video de Diego en el precalentamiento (archivo de WhatsApp que pasó el dueño, segundos 55 a 65,5; va en `trabajo/wa/clip.mp4`). Se usa a pantalla completa y **sin los créditos ni la placa de TikTok**: las marcas de agua (TikTok y AFA, fijas en ese tramo) quedan tapadas por dos carteles de RUIDO TV ("19.04 1989 · Napoli vs. Bayern" y "Live is Life"). Sin el audio original (es la canción con derechos); suena el latido propio.
+
+## Cambios v4 (2026-12-13)
+- Se sacó la placa "Empecemos por el principio" (no le gustó al dueño). Del adelanto con Diego se pasa a la historia con el destello blanco del primer video.
 
 ## Cambios v3 (pedido del dueño, 2026-12-13)
 - El gancho ahora se nota como **adelanto**: imágenes de Diego a pantalla completa (pelota en la cabeza y después los cordones desatados, coinciden con lo que dice Charly), cartel "ADELANTO DEL FINAL · miralo completo", punto que titila y subtítulos sobre el video. Las marcas de TikTok/AFA quedan tapadas igual que al final.

@@ -20,3 +20,4 @@
 | 2026-12-13 | Video resumen "Live is Life" (vertical, 85 s) | v1 | `contenido/clips/2026-12-13-live-is-life/` (MP4 fuera del repo) | En revisión |
 | 2026-12-13 | Video resumen "Live is Life" (vertical, 97 s, con video de Diego y Kick) | v2 | `contenido/clips/2026-12-13-live-is-life/` (MP4 fuera del repo) | En revisión |
 | 2026-12-13 | Video resumen "Live is Life" (gancho como adelanto; versiones TikTok y general) | v3 | `contenido/clips/2026-12-13-live-is-life/` (MP4 fuera del repo) | En revisión |
+| 2026-12-13 | Video resumen "Live is Life" (adelanto con Diego + destello; versiones TikTok y general) | v4 | `contenido/clips/2026-12-13-live-is-life/` (MP4 fuera del repo) | En revisión |
