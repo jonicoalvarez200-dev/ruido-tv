@@ -25,3 +25,4 @@
 | 2026-12-13 | Clip "Live is Life" en dos versiones: TikTok con la canción original en el tramo de Diego; general sin la canción | Pedido del dueño; sigue la decisión de audio separado por plataforma | Aprobada por el dueño (riesgo en TikTok asumido) |
 | 2026-12-13 | **Créditos y derechos siempre en los comentarios de la publicación, nunca en el video**; los videos pueden llevar la música original | Decisión del dueño (asume el riesgo de reclamos) | Aprobada. Guardada en CLAUDE.md y 05-estado-actual.md |
 | 2026-12-13 | Textos en pantalla limpios y cortos, sin frases tipo IA ni rótulos de más | Pedido del dueño | Aprobada |
+| 2026-12-13 | Las marcas de agua de videos de terceros se borran de la imagen (relleno), no se tapan con carteles | Al dueño no le gustan los carteles encima; el crédito va en el comentario | Aprobada |

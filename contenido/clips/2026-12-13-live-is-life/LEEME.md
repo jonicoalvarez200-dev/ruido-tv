@@ -1,7 +1,7 @@
-# "Live is Life" — resumen para redes (v5) · PARA REVISAR
+# "Live is Life" — resumen para redes (v6) · PARA REVISAR
 
 - **Origen:** `live is life.mp4` (Google Drive, 2 min, Sábado de Glorias con Charly Moreno).
-- **Resultado:** `ruido-tv-live-is-life-resumen-v5.mp4`, vertical 1080x1920, 30 fps, 97 s, audio a -14 LUFS. Una sola versión, con la canción (los créditos van en el comentario).
+- **Resultado:** `ruido-tv-live-is-life-resumen-v6.mp4`, vertical 1080x1920, 30 fps, 97 s, audio a -14 LUFS. Una sola versión, con la canción (los créditos van en el comentario).
   El MP4 **no va en este repositorio**: subirlo a Google Drive.
 
 ## Primer comentario (créditos) — pegar al publicar
@@ -21,6 +21,9 @@
 - Placa final: se agregó **KICK · kick.com/RadioTV_ok**.
 - Subtítulos y título: "Life is Life" → **"Live is Life"** (nombre correcto de la canción).
 - Al final, 10,5 s del video de Diego en el precalentamiento (archivo de WhatsApp que pasó el dueño, segundos 55 a 65,5; va en `trabajo/wa/clip.mp4`). Se usa a pantalla completa y **sin los créditos ni la placa de TikTok**: las marcas de agua (TikTok y AFA, fijas en ese tramo) quedan tapadas por dos carteles de RUIDO TV ("19.04 1989 · Napoli vs. Bayern" y "Live is Life"). Sin el audio original (es la canción con derechos); suena el latido propio.
+
+## Cambios v6 (2026-12-13)
+- Se sacaron los carteles "19.04 1989" y "Live is Life" (al dueño no le gustaron). Las marcas de TikTok y AFA ahora se **borran de la imagen**: se rellenan las letras con la imagen de alrededor (OpenCV, cuadro por cuadro) usando `mascara-marcas-de-agua.png` (copiar a `trabajo/wa/mask2.png`). Requiere `opencv-python-headless`.
 
 ## Cambios v5 (2026-12-13)
 - Lleva la canción: baja debajo de la voz de Charly en el arranque y completa en el video de Diego del final. Una sola versión.

@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 REPO = "/home/user/ruido-tv"
 import os
-S = os.environ.get("TRABAJO", "./trabajo")  # carpeta con src/live.mp4, wa/clip.mp4, src/tr.json, src/db.npy y out/
+S = os.environ.get("TRABAJO", "./trabajo")  # carpeta con src/live.mp4, wa/clip.mp4, wa/mask2.png, src/tr.json, src/db.npy y out/
 SRC = S + "/src/live.mp4"
 OUT_V = S + "/out/video_only.mp4"
 OUT_A = S + "/out/audio.wav"
@@ -311,38 +311,30 @@ def make_clip_overlay():
     ov = Image.fromarray(np.dstack([np.full((H, W, 3), 10, np.uint8), a.astype(np.uint8)]), "RGBA")
     d = ImageDraw.Draw(ov)
     ov.paste(LOGO_W, (50, 60), LOGO_W)
-    # sticker arriba a la derecha (tapa el logo de AFA: x 742-985, y 262-428)
-    x0, y0, w, h = 708, 232, 318, 232
-    d.rounded_rectangle([x0 + 12, y0 + 12, x0 + w + 12, y0 + h + 12], 26, fill=BLACK)
-    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=LIME, outline=BLACK, width=6)
-    fb = font(F_TIT, 84)
-    for i, tx in enumerate(["19.04", "1989"]):
-        d.text((x0 + (w - fb.getlength(tx)) / 2, y0 + 18 + i * 96), tx, font=fb, fill=BLACK)
-    # sticker abajo a la derecha (tapa TikTok: x 819-1069, y 1443-1624)
-    x0, y0, w, h = 790, 1410, 276, 250
-    d.rounded_rectangle([x0 - 10, y0 + 10, x0 + w - 10, y0 + h + 10], 26, fill=LIME)
-    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=BLACK)
-    fl = font(F_TIT, 66)
-    for i, tx in enumerate(["LIVE", "IS", "LIFE"]):
-        d.text((x0 + (w - fl.getlength(tx)) / 2, y0 + 14 + i * 74), tx, font=fl, fill=LIME if tx != "IS" else WHITE)
     # texto abajo a la izquierda
 
     # marco lima
     d.rectangle([0, 0, W - 1, H - 1], outline=LIME, width=14)
     return ov
 CLIP_OV = make_clip_overlay()
+import cv2
+WM_MASK = cv2.imread(S + "/wa/mask2.png", 0)   # letras de TikTok/AFA a borrar (se rellenan con la imagen de alrededor)
+SW, SH = 576, 1024
 class ClipReader:
     def __init__(self, start, dur): self.start, self.dur, self.p, self.i, self.cur = start, dur, None, -1, None
     def get(self, i):
         if self.p is None:
             self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", str(self.start), "-i", CLIP_SRC, "-t", str(self.dur + 0.5),
-                "-vf", "fps=30,scale=1080:1920:flags=lanczos,eq=contrast=1.05:saturation=1.12,unsharp=5:5:0.5",
+                "-vf", "fps=30,eq=contrast=1.05:saturation=1.12",
                 "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         while self.i < i:
-            buf = self.p.stdout.read(W * H * 3)
-            if len(buf) == W * H * 3: self.cur = buf
+            buf = self.p.stdout.read(SW * SH * 3)
+            if len(buf) == SW * SH * 3: self.cur = buf
             self.i += 1
-        return Image.frombytes("RGB", (W, H), self.cur)
+        fr = np.frombuffer(self.cur, np.uint8).reshape(SH, SW, 3)
+        fr = cv2.inpaint(np.ascontiguousarray(fr), WM_MASK, 9, cv2.INPAINT_TELEA)
+        im = Image.fromarray(fr).resize((W, H), Image.LANCZOS)
+        return im.filter(ImageFilter.UnsharpMask(radius=3, percent=60, threshold=2))
 END_CLIP = ClipReader(CLIP_IN, CLIP_DUR)
 def clip_frame(i): return END_CLIP.get(i)
 # Adelanto: imágenes que coinciden con lo que dice Charly (pelota en la cabeza, después los cordones desatados)
@@ -357,20 +349,6 @@ def make_hook_overlay():
     ov = Image.fromarray(np.dstack([np.full((H, W, 3), 10, np.uint8), a.astype(np.uint8)]), "RGBA")
     d = ImageDraw.Draw(ov)
     ov.paste(LOGO_W, (50, 60), LOGO_W)
-    # sticker ADELANTO (tapa el logo de AFA)
-    x0, y0, w, h = 708, 232, 318, 232
-    d.rounded_rectangle([x0 + 12, y0 + 12, x0 + w + 12, y0 + h + 12], 26, fill=BLACK)
-    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=LIME, outline=BLACK, width=6)
-    fb = font(F_TIT, 84)
-    for i, tx in enumerate(["19.04", "1989"]):
-        d.text((x0 + (w - fb.getlength(tx)) / 2, y0 + 18 + i * 96), tx, font=fb, fill=BLACK)
-    # sticker LIVE IS LIFE (tapa TikTok)
-    x0, y0, w, h = 790, 1410, 276, 250
-    d.rounded_rectangle([x0 - 10, y0 + 10, x0 + w - 10, y0 + h + 10], 26, fill=LIME)
-    d.rounded_rectangle([x0, y0, x0 + w, y0 + h], 26, fill=BLACK)
-    fl = font(F_TIT, 66)
-    for i, tx in enumerate(["LIVE", "IS", "LIFE"]):
-        d.text((x0 + (w - fl.getlength(tx)) / 2, y0 + 14 + i * 74), tx, font=fl, fill=LIME if tx != "IS" else WHITE)
     # título del video
     ft = font(F_TIT, 64); lines = ["MARADONA Y", "«LIVE IS LIFE»"]
     bw = int(max(ft.getlength(x) for x in lines)) + 60
