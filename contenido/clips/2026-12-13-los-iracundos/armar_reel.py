@@ -1,5 +1,5 @@
 import json, subprocess, sys, os
-S = os.environ.get("TRABAJO", ".")  # carpeta con dl/iracundos.mp4 y transcript.json
+S = os.environ.get("TRABAJO", ".")  # carpeta con dl/iracundos.mp4, up/wa.mp4 (archivo) y transcript.json
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../.."))
 SRC = f"{S}/dl/iracundos.mp4"
 OUT = sys.argv[1] if len(sys.argv) > 1 else f"{S}/iracundos-reel.mp4"
@@ -37,6 +37,8 @@ for a, b, h1, h2 in SEGS:
     # chunk: max 3 words, break after punctuation
     chunk = []
     for i, (ws, we, txt) in enumerate(seg_w):
+        if chunk and ws - chunk[-1][1] > 0.6:
+            caps.append(chunk); chunk = []
         chunk.append((ws, we, txt))
         if len(chunk) == 3 or txt[-1] in ",.?" or i == len(seg_w) - 1:
             caps.append(chunk); chunk = []
@@ -82,6 +84,7 @@ ev.append(f"Dialogue: 1,{t(0)},{t(TOTAL)},Prog,,0,0,0,,{{\\pos(540,232)}}SÁBADO
 ev.append(f"Dialogue: 1,{t(0)},{t(END_START)},Sub,,0,0,0,,{{\\pos(540,292)}}SÁBADOS DE 14 A 18 HS · LV7 RADIO TUCUMÁN")
 ev.append(f"Dialogue: 1,{t(0)},{t(END_START)},Name,,0,0,0,,{{\\pos(540,1610)}}CHARLY MORENO {{\\c&H1FFFD7&}}· CONDUCCIÓN")
 
+ev.append(f"Dialogue: 2,{t(19.11)},{t(24.95)},Arch,,0,0,0,,{{\\fad(120,120)\\pos(60,668)}}● IMÁGENES DE ARCHIVO")
 # end card
 E = END_START
 ev += [
@@ -100,6 +103,7 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Arch,Inter SemiBold,30,&H001FFFD7,&H00FFFFFF,&H000A0A0A,&HA0000000,0,0,0,0,100,100,2,0,3,8,0,7,0,0,0,1
 Style: Cap,Archivo Black,74,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H80000000,0,0,0,0,100,100,0,0,1,7,3,2,60,60,470,1
 Style: Head,Archivo Black,84,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
 Style: Prog,Archivo Black,52,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H00000000,0,0,0,0,100,100,2,0,1,0,0,5,0,0,0,1
@@ -124,7 +128,19 @@ for i, (a, b, *_) in enumerate(SEGS):
 a, b = END_SRC
 fc.append(f"color=c=0x0A0A0A:s=1080x904:r=30:d={END_LEN},setsar=1[v{n}]")
 fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=out:st={END_LEN-1.0}:d=1.0[a{n}]")
-fc.append("".join(f"[v{i}][a{i}]" for i in range(n + 1)) + f"concat=n={n+1}:v=1:a=1[cv][ca]")
+fc.append("".join(f"[v{i}][a{i}]" for i in range(n + 1)) + f"concat=n={n+1}:v=1:a=1[cv0][ca]")
+# --- b-roll de archivo (sin marca de TikTok: recorte que la deja afuera) ---
+BR_AT = 19.11  # "Ellos, solamente ellos..."
+BR = [(137.0, 138.6, 150), (23.5, 27.74, 330)]  # (inicio, fin, x del recorte 621x520)
+look = ("scale=w='1080*(1+0.05*t/3)':h=-2:eval=frame,crop=1080:904,"
+        "eq=contrast=1.08:saturation=0.8:gamma=0.97,"
+        "colorbalance=rs=0.06:gs=0.02:bs=-0.06:rh=0.04:bh=-0.04,"
+        "noise=alls=10:allf=t,vignette=PI/4.5,setsar=1,fps=30")
+for j, (a2, b2, x2) in enumerate(BR):
+    fc.append(f"[2:v]trim={a2}:{b2},setpts=PTS-STARTPTS,crop=621:520:{x2}:0,{look}" + (",fade=t=in:d=0.12:color=white" if j == 0 else "") + f"[br{j}]")
+fc.append("".join(f"[br{j}]" for j in range(len(BR))) + f"concat=n={len(BR)}:v=1:a=0,setpts=PTS+{BR_AT}/TB[brall]")
+fc.append("[cv0][brall]overlay=0:0:eof_action=pass[cv]")
+
 fc.append(f"color=c=0x0A0A0A:s=1080x1920:r=30:d={TOTAL}[bg]")
 # lime frame around video
 fc.append("[cv]pad=1092:916:6:6:color=0xD7FF1F[cvb]")
@@ -136,6 +152,7 @@ fc.append("[ca]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
 
 cmd = ["ffmpeg", "-v", "error", "-y", "-i", SRC,
        "-i", f"{REPO}/marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png",
+       "-i", f"{S}/up/wa.mp4",
        "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-profile:v", "high", "-r", "30",
        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{TOTAL}", OUT]

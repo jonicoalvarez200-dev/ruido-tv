@@ -39,3 +39,4 @@
 - Se armó un reel vertical de 42 s a partir de `Los iracundos.mp4` (Drive): gancho de "los Beatles sudamericanos", conquista de América Latina, los hits de Eduardo Franco y placa final. Subtítulos grandes (la mayoría mira sin sonido). **Esperando aprobación del dueño.**
 - Se dejó afuera la canción del principio por derechos; queda música de fondo bajita debajo de la voz.
 - Guion y script: `contenido/clips/2026-12-13-los-iracundos/`.
+- v2 del reel: se sumaron 6 s de imágenes de archivo de la banda (video que pasó el dueño), recortadas para que no salga la marca de TikTok y con estilo vintage. **Esperando aprobación.**
