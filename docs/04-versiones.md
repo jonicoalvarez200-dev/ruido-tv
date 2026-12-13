@@ -19,3 +19,4 @@
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-13 | Reel "Los Iracundos" (vertical, 42 s) | v1 | `contenido/clips/2026-12-13-los-iracundos/` (MP4 en Drive) | Propuesta, esperando aprobación |
 | 2026-12-13 | Reel "Los Iracundos" con imágenes de archivo | v2 | `contenido/clips/2026-12-13-los-iracundos/` (MP4 en Drive) | Propuesta, esperando aprobación |
+| 2026-12-13 | Reel "Los Iracundos" con cierre cantado | v3 | `contenido/clips/2026-12-13-los-iracundos/` (MP4 en Drive) | Propuesta, esperando aprobación |

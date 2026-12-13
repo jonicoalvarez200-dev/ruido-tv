@@ -21,3 +21,4 @@
 | 2026-12-13 | Horarios siempre como "14 a 18 **HS**" (no "h") | Pedido del dueño | Aprobada |
 | 2026-12-13 | Reels del programa: vertical 1080x1920, gancho en los primeros segundos, subtítulos grandes y placa final con horario | Para frenar a quien está scrolleando; la mayoría mira sin sonido | Propuesta |
 | 2026-12-13 | En los reels no se usan las canciones, solo lo que habla el conductor | Derechos de la música del recuerdo | Propuesta |
+| 2026-12-13 | En el reel de Los Iracundos se usan 5 s de la canción original al final | Pedido del dueño; asume el riesgo de derechos (como en Kick/Twitch) | Aprobada por el dueño |

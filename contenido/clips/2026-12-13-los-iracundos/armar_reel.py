@@ -1,5 +1,5 @@
 import json, subprocess, sys, os
-S = os.environ.get("TRABAJO", ".")  # carpeta con dl/iracundos.mp4, up/wa.mp4 (archivo) y transcript.json
+S = os.environ.get("TRABAJO", ".")  # carpeta con dl/iracundos.mp4, up/wa.mp4 (archivo), transcript.json y wa_transcript.json
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../.."))
 SRC = f"{S}/dl/iracundos.mp4"
 OUT = sys.argv[1] if len(sys.argv) > 1 else f"{S}/iracundos-reel.mp4"
@@ -11,7 +11,7 @@ SEGS = [
     (167.60, 170.30, "LOS HITS DE", "EDUARDO FRANCO"),
     (175.35, 186.30, "LOS HITS DE", "EDUARDO FRANCO"),
 ]
-END_SRC = (249.90, 253.40)  # "Tú me diste amor, tú me diste fe" under end card
+END_SRC = (145.70, 151.50)  # archivo: "Tú me diste amor, amor y fe, tú me diste fe, amor y fe" (canción original)
 
 FIX = {"Rodillas": "rodillas", "a@178.70": "de"}
 LIME_WORDS = {"BEATLES", "SUDAMERICANOS", "IRACUNDOS", "AMÉRICA", "LATINA",
@@ -85,14 +85,23 @@ ev.append(f"Dialogue: 1,{t(0)},{t(END_START)},Sub,,0,0,0,,{{\\pos(540,292)}}SÁB
 ev.append(f"Dialogue: 1,{t(0)},{t(END_START)},Name,,0,0,0,,{{\\pos(540,1610)}}CHARLY MORENO {{\\c&H1FFFD7&}}· CONDUCCIÓN")
 
 ev.append(f"Dialogue: 2,{t(19.11)},{t(24.95)},Arch,,0,0,0,,{{\\fad(120,120)\\pos(60,668)}}● IMÁGENES DE ARCHIVO")
-# end card
+# end card (sobre el video de archivo, cantando)
 E = END_START
+wa = [w for seg in json.load(open(f"{S}/wa_transcript.json")) for w in seg["words"]]
+sw = [(w["s"] - END_SRC[0] + E, w["w"].strip()) for w in wa if END_SRC[0] <= w["s"] < 150.9]
+groups = [[0, 1, 2, 3], [4, 5, 6], [7, 8, 9, 10], [11, 12, 13]]
+for gi, g in enumerate(groups):
+    st = sw[g[0]][0]
+    en = sw[groups[gi + 1][0]][0] if gi + 1 < len(groups) else TOTAL - 0.3
+    txt = " ".join(sw[k][1] for k in g).upper().rstrip(",")
+    txt = txt.replace("AMOR", r"{\c&H1FFFD7&}AMOR{\c&HFFFFFF&}").replace("FE", r"{\c&H1FFFD7&}FE{\c&HFFFFFF&}")
+    ev.append(f"Dialogue: 2,{t(st)},{t(en)},Cap,,0,0,0,,{{\\fscx85\\fscy85\\t(0,90,\\fscx100\\fscy100)}}{txt}")
 ev += [
-    f"Dialogue: 3,{t(E)},{t(TOTAL)},EndBig,,0,0,0,,{{\\fad(250,0)\\pos(540,760)}}TÚ ME DISTE AMOR,\\NTÚ ME DISTE FE",
-    f"Dialogue: 3,{t(E+0.3)},{t(TOTAL)},EndMid,,0,0,0,,{{\\fad(250,0)\\pos(540,960)}}LOS IRACUNDOS · EDUARDO FRANCO",
-    f"Dialogue: 3,{t(E+0.6)},{t(TOTAL)},EndHS,,0,0,0,,{{\\fad(250,0)\\pos(540,1130)}}SÁBADOS DE 14 A 18 HS",
-    f"Dialogue: 3,{t(E+0.6)},{t(TOTAL)},EndMid,,0,0,0,,{{\\fad(250,0)\\pos(540,1215)}}LV7 Radio Tucumán y en vivo en RUIDO TV",
-    f"Dialogue: 3,{t(E+0.9)},{t(TOTAL)},EndSmall,,0,0,0,,{{\\fad(250,0)\\pos(540,1330)}}Hacemos ruido.",
+    f"Dialogue: 1,{t(E)},{t(TOTAL)},Head,,0,0,0,,{{\\fad(200,0)\\pos(540,470)}}SÁBADOS\\N{{\\c&H1FFFD7&}}DE 14 A 18 HS",
+    f"Dialogue: 1,{t(E)},{t(TOTAL)},Sub,,0,0,0,,{{\\fad(200,0)\\pos(540,292)}}LV7 RADIO TUCUMÁN · EN VIVO EN RUIDO TV",
+    f"Dialogue: 2,{t(E)},{t(TOTAL)},Arch,,0,0,0,,{{\\pos(60,668)}}● IMÁGENES DE ARCHIVO",
+    f"Dialogue: 1,{t(E)},{t(TOTAL)},Name,,0,0,0,,{{\\fad(200,0)\\pos(540,1610)}}LOS IRACUNDOS {{\\c&H1FFFD7&}}· TÚ ME DISTE AMOR",
+    f"Dialogue: 1,{t(E+0.5)},{t(TOTAL)},EndSmall,,0,0,0,,{{\\fad(300,0)\\pos(540,1670)}}Hacemos ruido.",
 ]
 
 ass = f"""[Script Info]
@@ -120,39 +129,44 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 open(f"{S}/caps.ass", "w").write(ass)
 
 # --- video ---
-fc = []
-n = len(SEGS)
-for i, (a, b, *_) in enumerate(SEGS):
-    fc.append(f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,crop=480:402:240:80,scale=1080:904:flags=lanczos,setsar=1[v{i}]")
-    fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={b-a-0.05}:d=0.05[a{i}]")
-a, b = END_SRC
-fc.append(f"color=c=0x0A0A0A:s=1080x904:r=30:d={END_LEN},setsar=1[v{n}]")
-fc.append(f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=out:st={END_LEN-1.0}:d=1.0[a{n}]")
-fc.append("".join(f"[v{i}][a{i}]" for i in range(n + 1)) + f"concat=n={n+1}:v=1:a=1[cv0][ca]")
-# --- b-roll de archivo (sin marca de TikTok: recorte que la deja afuera) ---
-BR_AT = 19.11  # "Ellos, solamente ellos..."
-BR = [(137.0, 138.6, 150), (23.5, 27.74, 330)]  # (inicio, fin, x del recorte 621x520)
+# Cada fragmento se lee como entrada propia (con -ss) para no cargar el video entero en memoria.
 look = ("scale=w='1080*(1+0.05*t/3)':h=-2:eval=frame,crop=1080:904,"
         "eq=contrast=1.08:saturation=0.8:gamma=0.97,"
         "colorbalance=rs=0.06:gs=0.02:bs=-0.06:rh=0.04:bh=-0.04,"
         "noise=alls=10:allf=t,vignette=PI/4.5,setsar=1,fps=30")
+ARCH = f"{S}/up/wa.mp4"
+BR_AT = 19.11  # "Ellos, solamente ellos..." -> imágenes de archivo
+BR = [(137.0, 138.6, 150), (23.5, 27.74, 330)]  # (inicio, fin, x del recorte 621x520 que deja afuera la marca de TikTok)
+inputs = ["-i", f"{REPO}/marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png"]  # 0
+def add_input(path, a, b):
+    inputs.extend(["-ss", f"{a}", "-t", f"{b - a + 0.3}", "-i", path])
+    return sum(1 for x in inputs if x == "-i") - 1
+fc = []
+n = len(SEGS)
+for i, (a, b, *_) in enumerate(SEGS):
+    k = add_input(SRC, a, b); L = b - a
+    fc.append(f"[{k}:v]trim=0:{L},setpts=PTS-STARTPTS,crop=480:402:240:80,scale=1080:904:flags=lanczos,setsar=1,fps=30[v{i}]")
+    fc.append(f"[{k}:a]atrim=0:{L},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:d=0.04,afade=t=out:st={L-0.05}:d=0.05[a{i}]")
+a, b = END_SRC
+k = add_input(ARCH, a, b)
+look_end = look.replace("0.05*t/3", "0.03*t/3")
+fc.append(f"[{k}:v]trim=0:{END_LEN},setpts=PTS-STARTPTS,crop=621:520:330:0,{look_end},fade=t=in:d=0.15:color=white[v{n}]")
+fc.append(f"[{k}:a]atrim=0:{END_LEN},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume=-17dB,afade=t=in:d=0.08,afade=t=out:st={END_LEN-0.9}:d=0.9[a{n}]")
+fc.append("".join(f"[v{i}][a{i}]" for i in range(n + 1)) + f"concat=n={n+1}:v=1:a=1[cv0][ca]")
 for j, (a2, b2, x2) in enumerate(BR):
-    fc.append(f"[2:v]trim={a2}:{b2},setpts=PTS-STARTPTS,crop=621:520:{x2}:0,{look}" + (",fade=t=in:d=0.12:color=white" if j == 0 else "") + f"[br{j}]")
+    k = add_input(ARCH, a2, b2)
+    fc.append(f"[{k}:v]trim=0:{b2-a2},setpts=PTS-STARTPTS,crop=621:520:{x2}:0,{look}" + (",fade=t=in:d=0.12:color=white" if j == 0 else "") + f"[br{j}]")
 fc.append("".join(f"[br{j}]" for j in range(len(BR))) + f"concat=n={len(BR)}:v=1:a=0,setpts=PTS+{BR_AT}/TB[brall]")
 fc.append("[cv0][brall]overlay=0:0:eof_action=pass[cv]")
-
 fc.append(f"color=c=0x0A0A0A:s=1080x1920:r=30:d={TOTAL}[bg]")
-# lime frame around video
-fc.append("[cv]pad=1092:916:6:6:color=0xD7FF1F[cvb]")
-fc.append(f"[bg][cvb]overlay=-6:629:enable='lt(t,{END_START})'[b1]")
-fc.append("[1:v]scale=300:-1[logo]")
+fc.append("[cv]pad=1092:916:6:6:color=0xD7FF1F[cvb]")  # marco lima
+fc.append("[bg][cvb]overlay=-6:629[b1]")
+fc.append("[0:v]scale=300:-1[logo]")
 fc.append("[b1][logo]overlay=(W-w)/2:62[b2]")
 fc.append(f"[b2]ass={S}/caps.ass:fontsdir={REPO}/assets/fuentes,format=yuv420p[vout]")
 fc.append("[ca]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
 
-cmd = ["ffmpeg", "-v", "error", "-y", "-i", SRC,
-       "-i", f"{REPO}/marca/02-logos/v1/logo-principal-transparente-para-fondo-oscuro.png",
-       "-i", f"{S}/up/wa.mp4",
+cmd = ["ffmpeg", "-v", "error", "-y", *inputs,
        "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-profile:v", "high", "-r", "30",
        "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-t", f"{TOTAL}", OUT]
