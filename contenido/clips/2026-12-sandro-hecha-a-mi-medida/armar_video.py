@@ -114,7 +114,7 @@ def graficos(out):
     d.rectangle([0, CAM_Y - 8, W, CAM_Y - 1], fill=LIMA)
     d.rectangle([0, CAM_Y + CAM_H, W, CAM_Y + CAM_H + 7], fill=LIMA)
     f = fuente("Inter-ExtraBold.ttf", 30)
-    texto_centrado(d, 1745, "SÁBADO DE GLORIAS  ·  SÁBADOS DE 14 A 18 H", f, LIMA)
+    texto_centrado(d, 1745, "SÁBADO DE GLORIAS  ·  SÁBADOS DE 14 A 18 HS", f, LIMA)
     bg.save(os.path.join(out, "fondo.png"))
 
     # Carteles de arriba (uno por tramo)
@@ -154,12 +154,16 @@ def graficos(out):
     d.rectangle([140, 790, W - 140, 796], fill=LIMA)
     texto_centrado(d, 850, "SÁBADO DE GLORIAS", fuente("ArchivoBlack-Regular.ttf", 76), LIMA)
     texto_centrado(d, 950, "con Charly Moreno", fuente("Inter-SemiBold.ttf", 44), BLANCO)
-    texto_centrado(d, 1060, "SÁBADOS DE 14 A 18 H", fuente("Inter-ExtraBold.ttf", 54), BLANCO)
+    texto_centrado(d, 1060, "SÁBADOS DE 14 A 18 HS", fuente("Inter-ExtraBold.ttf", 54), BLANCO)
     texto_centrado(d, 1135, "Música del recuerdo, en vivo y en video", fuente("Inter-Regular.ttf", 38), "#BBBBBB")
     texto_centrado(d, 1190, "También en LV7 Radio Tucumán", fuente("Inter-Regular.ttf", 38), "#BBBBBB")
-    bx0, by0 = 250, 1320
-    d.rounded_rectangle([bx0, by0, W - bx0, by0 + 100], 50, fill=LIMA)
-    texto_centrado(d, by0 + 24, "SEGUÍ A RUIDO TV", fuente("ArchivoBlack-Regular.ttf", 44), NEGRO)
+    texto_centrado(d, 1290, "MIRALO EN VIVO EN KICK", fuente("Inter-ExtraBold.ttf", 44), BLANCO)
+    fk = fuente("ArchivoBlack-Regular.ttf", 50)
+    tk = "kick.com/RadioTV_ok"
+    tw = d.textlength(tk, font=fk)
+    by0 = 1365
+    d.rounded_rectangle([(W - tw) / 2 - 50, by0, (W + tw) / 2 + 50, by0 + 110], 55, fill=LIMA)
+    texto_centrado(d, by0 + 22, tk, fk, NEGRO)
     pf.save(os.path.join(out, "placa_final.png"))
 
 

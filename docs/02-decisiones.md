@@ -22,3 +22,5 @@
 | 2026-12-13 | La placa final de los clips no muestra usuarios ni web hasta que estén activos | Regla de "nada falso": las cuentas no se renombraron y la web no existe | Propuesta |
 | 2026-12-13 | Clip de Sandro v2 con la grabación original y escenas de la película | Pedido del dueño: más atractivo. Riesgo de reclamos en YouTube/Facebook, lo asume el dueño; para esas plataformas queda la v1 sin tema | Aprobada por el dueño (pedido directo) |
 | 2026-12-13 | El tema de fondo no se agrega donde Charly ya tiene música sonando | Que no se encimen dos temas | Pedido del dueño |
+| 2026-12-13 | El horario se escribe "14 A 18 HS" (no "H") | Pedido del dueño | Aprobada |
+| 2026-12-13 | La placa final de los clips muestra el Kick: kick.com/RadioTV_ok | Dato y pedido del dueño | Aprobada |

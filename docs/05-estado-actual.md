@@ -1,4 +1,4 @@
-# Estado actual del proyecto — LEER PRIMERO (actualizado 2026-12-06)
+# Estado actual del proyecto — LEER PRIMERO (actualizado 2026-12-13)
 
 Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle está en `01-registro-avances.md`, `02-decisiones.md`, `03-pendientes.md` y `04-versiones.md`.
 
@@ -33,7 +33,7 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - Diseño TikTok: radio arriba, cámara al medio, espacio libre abajo para los comentarios.
 
 ## Redes
-- Se reutilizan las cuentas de Pixel Rescate (Kick: Nico_Pompier). Todavía no se renombraron.
+- Kick de RUIDO TV: **RadioTV_ok** (kick.com/RadioTV_ok), dato del dueño del 2026-12-13. El resto de las cuentas de Pixel Rescate todavía no se renombraron.
 - Piezas de Kick (avatar 1080x1080, banner en línea 1200x134, banner fuera de línea 1200x675): `marca/05-redes-sociales/v1/kick/`.
 - Avatar y banner de YouTube: `marca/05-redes-sociales/v1/`.
 - Textos de KickBot (3 mensajes programados + 5 comandos): `redes/plantillas/kickbot-v1.md`.
@@ -50,3 +50,6 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 ## Cómo trabajar
 - Seguir `CLAUDE.md`: pedir aprobación antes de los cambios grandes, nada de datos inventados, costos mínimos y registro al día.
 - Video y audio pesado van a Google Drive, no al repositorio.
+
+## Clips para redes
+- Clip de Sandro (Sábado de Glorias): `contenido/clips/2026-12-sandro-hecha-a-mi-medida/`. v2 aprobada por el dueño ("hermoso quedó"), con placa final con Kick. Horarios se escriben **"14 A 18 HS"** (no "H").

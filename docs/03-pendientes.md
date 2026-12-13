@@ -40,5 +40,6 @@
 - [ ] Sin empezar (ver `CLAUDE.md`)
 
 ## Redes — clips
-- [ ] Aprobar o pedir cambios al clip de Sandro v2 (v1 = versión sin tema para YouTube/Facebook) (`contenido/clips/2026-12-sandro-hecha-a-mi-medida/`)
-- [ ] Cuando estén renombradas las cuentas: agregar el @usuario en la placa final de los clips
+- [x] Clip de Sandro v2 aprobado
+- [ ] Agregar en las placas los usuarios de las demás redes cuando estén renombradas (Kick ya está: RadioTV_ok)
+- [ ] Revisar las otras piezas (marcos de OBS, banners, video de espera) donde dice "14 a 18 h" y pasarlo a "HS" si el dueño quiere

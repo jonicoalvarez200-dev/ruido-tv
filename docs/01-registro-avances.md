@@ -40,3 +40,4 @@
 - Se cortó antes de la grabación original del tema para evitar reclamos de derechos.
 - Guion y script para regenerarlo: `contenido/clips/2026-12-sandro-hecha-a-mi-medida/`. El MP4 no se sube al repo. **Esperando aprobación del dueño.**
 - Clip de Sandro v2, a pedido del dueño: escenas de la película de Sandro intercaladas (sin el logo de TikTok), tema de fondo solo donde Charly no tenía música y estribillo al final antes de la placa de RUIDO TV. **Esperando aprobación.**
+- Clip de Sandro v2: el dueño lo aprobó. Ajustes de la placa final: se agregó Kick (kick.com/RadioTV_ok) y el horario pasó a "14 A 18 HS".
