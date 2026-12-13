@@ -38,3 +38,7 @@
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
+
+## Redes — clips
+- [ ] Aprobar el clip "La ardillita" v1, subirlo al Drive y publicarlo (`redes/clips/la-ardillita/`)
+- [ ] Pasar "14 A 18 H" a "14 A 18 HS" en los marcos de OBS v1/v2, video de espera y demás piezas
