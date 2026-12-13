@@ -37,10 +37,11 @@
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
 ## Contenido / redes
+- [ ] ¿Pasar "Stand by Me" al estilo lima de "Saludo" v3?
 - [ ] Clip "Stand by Me" v5: revisarlo y aprobarlo; al publicar, poner el crédito a @chierryss en la descripción (`contenido/clips/stand-by-me/`)
 - [ ] Subir `stand-by-me-reel-v5.mp4` a Drive (pesa más de lo que acepta la conexión)
 
-- [ ] Clip "Saludo" v2: revisarlo y aprobarlo; confirmar las frecuencias FM 102.7 y AM 930
+- [ ] Clip "Saludo" v3: revisarlo y aprobarlo; confirmar las frecuencias FM 102.7 y AM 930
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

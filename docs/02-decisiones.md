@@ -25,3 +25,4 @@
 | 2026-12-13 | Usuario de Kick: **RadioTV_ok** | Lo confirmó el dueño | Aprobada |
 | 2026-12-13 | En los clips de Sábado de Glorias, el "sábado, sábado, sábado" de Charly va entero | Es parte de la identidad del programa (dueño) | Aprobada |
 | 2026-12-13 | Fondo de los clips verticales: imagen del estudio desenfocada en lugar de negro liso | Pedido del dueño | Propuesta (v2) |
+| 2026-12-13 | Estilo de los clips verticales: fondo lima con "HACEMOS RUIDO", carteles negros, cámara con borde y sombra, subtítulos con la palabra resaltada, ecualizador abajo | Referencia que pasó el dueño | Propuesta (v3 de "Saludo") |
