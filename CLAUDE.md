@@ -14,6 +14,7 @@ Brief completo del dueño del proyecto: `docs/00-brief.md`. Leerlo antes de trab
    - `docs/03-pendientes.md` (qué falta)
    - `docs/04-versiones.md` (versiones de entregables)
 5. Escribir en español rioplatense (vos), claro y sin jerga técnica innecesaria.
+6. **Todo video que se haga sale con portada** (miniatura): vertical 1080x1920 para shorts y reels, horizontal 1280x720 para videos largos de YouTube. Se entregan junto con el video.
 
 ## Etapas (ver estado en docs/03-pendientes.md)
 1 Concepto y nombre · 2 Identidad visual · 3 UX · 4 Web · 5 Panel admin · 6 OBS y plataformas · 7 Automatización · 8 Comercial · 9 Pruebas y lanzamiento · 10 Expansión

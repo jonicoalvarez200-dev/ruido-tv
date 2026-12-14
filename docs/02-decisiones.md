@@ -22,3 +22,4 @@
 | 2026-12-13 | Para videos subidos (no en vivo) se usa un fondo de marca sin "EN VIVO" ni paneles de chat/donaciones | Un video grabado no debe decir "en vivo"; los paneles vacíos no aportan | Aprobada por el dueño |
 | 2026-12-13 | Shorts de lunes a viernes (12 y 19 h) y video largo el viernes 19 h | Llegar al programa del sábado con datos para elegir temas | Aprobada por el dueño (horarios: sugerencia inicial) |
 | 2026-12-13 | Kick sigue como **radiotv_ok** unos 50 días más; después pasa a RUIDO TV | Decisión del dueño | Aprobada |
+| 2026-12-14 | Todo video que se haga se entrega con portada (miniatura) | Pedido del dueño | Aprobada (regla en `CLAUDE.md`) |

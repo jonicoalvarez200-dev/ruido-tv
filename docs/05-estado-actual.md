@@ -52,5 +52,6 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 6. **El repositorio es PÚBLICO:** pasarlo a privado antes de cargar contratos, precios o datos de clientes. Las fotos de personas no se suben al repositorio.
 
 ## Cómo trabajar
+- **Todo video sale con portada** (pedido del dueño, 2026-12-14): vertical 1080x1920 para shorts, 1280x720 para videos largos.
 - Seguir `CLAUDE.md`: pedir aprobación antes de los cambios grandes, nada de datos inventados, costos mínimos y registro al día.
 - Video y audio pesado van a Google Drive, no al repositorio.
