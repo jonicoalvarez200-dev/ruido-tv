@@ -21,7 +21,7 @@ Quedaron afuera: las pruebas de micrófono del 4/12, "Grupo sombra 1" (presenta 
 - **Content ID:** sin la canción el riesgo baja mucho, pero no es cero (puede quedar algún resto de la música). Si YouTube reclama, se puede recortar el tramo desde YouTube Studio.
 - El televisor del fondo del estudio muestra otro programa de LV7 (pendiente ya anotado).
 - Que Charly confirme los títulos de los temas (sobre todo el de Sandro) y los datos de las historias.
-- Completar el usuario de Kick en las descripciones.
+- Kick: las descripciones dicen kick.com/radiotv_ok. Cuando la cuenta pase a RUIDO TV, corregirlo en todos los videos.
 
 ## Rehacerlos
 Herramientas en `herramientas/`:

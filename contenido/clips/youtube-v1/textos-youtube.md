@@ -9,13 +9,13 @@ Texto fijo para el final de todas las descripciones:
 ```
 🎙️ Sábado de Glorias, con Charly Moreno.
 Sábados de 14 a 18 h por LV7 Radio Tucumán (AM 930 · FM 102.7).
-También en vivo por Kick: [COMPLETAR usuario de Kick].
+En vivo por Kick: kick.com/radiotv_ok
 La canción completa la escuchás en el programa, por la radio.
 
 RUIDO TV · Hacemos ruido.
 ```
 
-> ⚠️ Completar antes de publicar el usuario de Kick (las cuentas todavía no se renombraron a RUIDO TV).
+> ⚠️ El usuario de Kick es **radiotv_ok** hasta que se cambie a RUIDO TV (en unos 50 días, a principios de febrero de 2027). Ese día hay que corregir el enlace en las descripciones de todos los videos.
 
 ---
 
@@ -39,6 +39,7 @@ Descripción de cada short (cambiar la primera línea):
 [Título del short]. La cuenta Charly Moreno en Sábado de Glorias.
 
 🎙️ Sábados de 14 a 18 h por LV7 Radio Tucumán.
+📺 En vivo por Kick: kick.com/radiotv_ok
 RUIDO TV · Hacemos ruido.
 ```
 
@@ -73,6 +74,7 @@ Capítulos:
 
 🎙️ Sábado de Glorias, con Charly Moreno.
 Sábados de 14 a 18 h por LV7 Radio Tucumán.
+📺 En vivo por Kick: kick.com/radiotv_ok
 La canción completa la escuchás en el programa, por la radio.
 
 RUIDO TV · Hacemos ruido.

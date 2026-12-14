@@ -42,3 +42,4 @@
 - Textos para YouTube (títulos, descripciones, etiquetas, capítulos y subtítulos .srt). Nada publicado. `contenido/clips/youtube-v1/`.
 - "NICO RETADA" no tiene sonido.
 - El dueño aprobó los videos. Calendario de la semana del 14 al 18/12: `redes/calendario/youtube-semana-2026-12-14.md`. La programación en YouTube la hace él.
+- Usuario de Kick confirmado: radiotv_ok (pasa a RUIDO TV en unos 50 días). Agregado a las descripciones de YouTube.

@@ -39,7 +39,8 @@
 ## YouTube — clips de Sábado de Glorias
 - [~] 9 shorts y 1 video largo v1 armados (`contenido/clips/youtube-v1/`): falta aprobación del dueño
 - [ ] Que Charly confirme títulos de temas y datos (sobre todo Sandro)
-- [ ] Completar usuario de Kick en las descripciones
+- [x] Usuario de Kick en las descripciones: radiotv_ok
+- [ ] ~2/2/2027: cuando Kick pase a RUIDO TV, cambiar el enlace en las descripciones de todos los videos de YouTube
 - [x] Aprobados por el dueño (2026-12-13)
 - [ ] Programar en YouTube según `redes/calendario/youtube-semana-2026-12-14.md` (lo hace el dueño)
 - [ ] Sábado 19/12: revisar qué short anduvo mejor para elegir temas de la semana
