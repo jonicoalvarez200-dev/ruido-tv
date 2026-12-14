@@ -4,6 +4,7 @@
 - **9 shorts** verticales (1080x1920), de 38 a 80 segundos, uno por historia de canción.
 - **1 video largo** horizontal (1920x1080, 32 min) con todas las historias. Capítulos: `video-largo-historias-vol1-capitulos.txt`. Subtítulos: `video-largo-historias-vol1.srt`.
 - Los textos para subir (títulos, descripciones, etiquetas): `textos-youtube.md`.
+- **10 portadas**: 9 verticales 1080x1920 (una por short) y 1 horizontal 1280x720 (video largo). Mismos nombres que los videos, en .jpg. Llevan la cara de Charly, así que no se suben al repositorio; se generan con `herramientas/portadas.py` y `herramientas/portadas.json`.
 
 Los videos **no están en el repositorio** (son pesados). Se entregaron por el chat y van a Google Drive, carpeta "Sábados de Gloria".
 

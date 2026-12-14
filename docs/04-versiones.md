@@ -19,3 +19,4 @@
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-13 | Shorts de YouTube Sábado de Glorias (9) | v1 | `contenido/clips/youtube-v1/` (videos en Drive) | Aprobado |
 | 2026-12-13 | Video largo "Las historias detrás de las canciones Vol. 1" | v1 | `contenido/clips/youtube-v1/` (video en Drive) | Aprobado |
+| 2026-12-14 | Portadas YouTube Sábado de Glorias (10) | v1 | `contenido/clips/youtube-v1/herramientas/portadas.py` (imágenes fuera del repo) | Entregado |

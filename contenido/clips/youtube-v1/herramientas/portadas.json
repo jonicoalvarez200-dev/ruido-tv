@@ -1,0 +1,84 @@
+[
+ {
+  "archivo": "short-01-fresa-salvaje",
+  "clip": "camilo-sesto",
+  "seg": 169.75,
+  "gancho": "¡LA ESCRIBIÓ ÉL!",
+  "tema": "FRESA SALVAJE",
+  "artista": "CAMILO SESTO"
+ },
+ {
+  "archivo": "short-02-quinceanera",
+  "clip": "caricia1",
+  "seg": 63.83,
+  "gancho": "¿ERA UNA CUMBIA?",
+  "tema": "QUINCEAÑERA",
+  "artista": "GRUPO CARICIA"
+ },
+ {
+  "archivo": "short-03-suspicious-minds",
+  "clip": "elvis-2",
+  "seg": 189.96,
+  "gancho": "LA HISTORIA REAL",
+  "tema": "SUSPICIOUS MINDS",
+  "artista": "ELVIS PRESLEY"
+ },
+ {
+  "archivo": "short-04-live-is-life-maradona",
+  "clip": "live-is-life",
+  "seg": 96.38,
+  "gancho": "¿QUÉ TIENE QUE VER MARADONA?",
+  "tema": "LIVE IS LIFE",
+  "artista": "OPUS · 1985"
+ },
+ {
+  "archivo": "short-05-san-francisco",
+  "clip": "san-francisco-2",
+  "seg": 37.02,
+  "gancho": "ESCRITA EN 20 MINUTOS",
+  "tema": "SAN FRANCISCO",
+  "artista": "SCOTT MCKENZIE"
+ },
+ {
+  "archivo": "short-06-stand-by-me-lennon",
+  "clip": "stand-by-me-2",
+  "seg": 337.88,
+  "gancho": "¿POR QUÉ LA GRABÓ LENNON?",
+  "tema": "STAND BY ME",
+  "artista": "JOHN LENNON"
+ },
+ {
+  "archivo": "short-07-la-ardillita",
+  "clip": "la-ardillita",
+  "seg": 51.25,
+  "gancho": "DEL PERÚ AL ARPA",
+  "tema": "LA ARDILLITA",
+  "artista": "HUGO BLANCO"
+ },
+ {
+  "archivo": "short-08-sandro",
+  "clip": "sandro-2",
+  "seg": 171.88,
+  "gancho": "AMOR SIN RESERVAS",
+  "tema": "SANDRO",
+  "artista": "EL GITANO"
+ },
+ {
+  "archivo": "short-09-los-iracundos",
+  "clip": "los-iracundos",
+  "seg": 240.12,
+  "gancho": "¿LOS BEATLES SUDAMERICANOS?",
+  "tema": "LOS IRACUNDOS",
+  "artista": "EDUARDO FRANCO"
+ },
+ {
+  "tipo": "largo",
+  "archivo": "video-largo-historias-vol1",
+  "clip": "stand-by-me-2",
+  "seg": 337.88,
+  "arriba": "SÁBADO DE GLORIAS",
+  "gancho": "LAS HISTORIAS DETRÁS DE LAS CANCIONES",
+  "abajo": "Elvis · Lennon · Sandro · Camilo Sesto y más",
+  "sello": "VOL. 1"
+ }
+]

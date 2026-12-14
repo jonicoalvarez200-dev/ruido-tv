@@ -44,7 +44,7 @@
 - [x] Aprobados por el dueño (2026-12-13)
 - [ ] Programar en YouTube según `redes/calendario/youtube-semana-2026-12-14.md` (lo hace el dueño)
 - [ ] Sábado 19/12: revisar qué short anduvo mejor para elegir temas de la semana
-- [ ] Miniatura del video largo
+- [x] Portadas de los 10 videos (2026-12-14)
 - [ ] "NICO RETADA" no tiene sonido: ¿existe otra versión?
 
 ## Etapas 3 a 10

@@ -43,3 +43,7 @@
 - "NICO RETADA" no tiene sonido.
 - El dueño aprobó los videos. Calendario de la semana del 14 al 18/12: `redes/calendario/youtube-semana-2026-12-14.md`. La programación en YouTube la hace él.
 - Usuario de Kick confirmado: radiotv_ok (pasa a RUIDO TV en unos 50 días). Agregado a las descripciones de YouTube.
+
+## 2026-12-14 — Portadas de YouTube
+- 10 portadas para los videos de Sábado de Glorias (9 shorts verticales + 1 horizontal del video largo). Se generan por código: `contenido/clips/youtube-v1/herramientas/portadas.py`. Las imágenes no van al repositorio porque muestran a Charly.
+- Nueva regla del dueño: todo video que se haga sale con portada (agregada a `CLAUDE.md`).
