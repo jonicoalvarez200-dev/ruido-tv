@@ -40,7 +40,8 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - Publicaciones programadas pausadas (ver registro del 2026-12-05).
 
 ## YouTube (clips de Sábado de Glorias)
-- 9 shorts + 1 video largo v1 con las historias de las canciones, **sin la música original** (voz separada con Demucs). Sin publicar, esperando aprobación. Ver `contenido/clips/youtube-v1/LEEME.md`.
+- 9 shorts + 1 video largo con las historias de las canciones, **sin la música original** (voz separada con Demucs). v1 aprobada; v2 (2026-12-14) con "Karicia" corregido, fotos de lo que cuenta Charly y nuevo final. La programación en YouTube la hace el dueño. Ver `contenido/clips/youtube-v1/LEEME.md`.
+- **Fotos de terceros (prueba):** solo de Wikimedia Commons con licencia libre o dominio público. Créditos en comentario fijado, nunca dentro del video (`contenido/clips/youtube-v1/creditos-imagenes.md`). Si hay reclamos, anotarlos en `03-pendientes.md`.
 - Los clips originales están en Drive, carpeta "Sábados de Gloria".
 
 ## Pendientes principales

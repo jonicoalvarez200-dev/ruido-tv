@@ -23,3 +23,4 @@
 | 2026-12-13 | Shorts de lunes a viernes (12 y 19 h) y video largo el viernes 19 h | Llegar al programa del sábado con datos para elegir temas | Aprobada por el dueño (horarios: sugerencia inicial) |
 | 2026-12-13 | Kick sigue como **radiotv_ok** unos 50 días más; después pasa a RUIDO TV | Decisión del dueño | Aprobada |
 | 2026-12-14 | Todo video que se haga se entrega con portada (miniatura) | Pedido del dueño | Aprobada (regla en `CLAUDE.md`) |
+| 2026-12-14 | Fotos de terceros dentro de los videos, con créditos solo en el comentario fijado | Pedido del dueño. Se usan solo fotos de Wikimedia Commons con licencia libre o dominio público | Aprobada como prueba: si hay reclamos se anotan y se ajusta para los próximos |

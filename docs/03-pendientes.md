@@ -46,6 +46,10 @@
 - [ ] Sábado 19/12: revisar qué short anduvo mejor para elegir temas de la semana
 - [x] Portadas de los 10 videos (2026-12-14)
 - [ ] "NICO RETADA" no tiene sonido: ¿existe otra versión?
+- [ ] Reemplazar en YouTube los videos ya programados por la v2 (Karicia, fotos, nuevo final)
+- [ ] Pegar los créditos de imágenes como comentario fijado en cada video (`contenido/clips/youtube-v1/creditos-imagenes.md`)
+- [ ] Anotar acá cualquier reclamo de derechos por las fotos (prueba del 2026-12-14)
+- [ ] Conseguir fotos de Grupo Karicia (¿Charly o el grupo tienen fotos propias que se puedan usar?)
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

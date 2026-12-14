@@ -47,3 +47,10 @@
 ## 2026-12-14 — Portadas de YouTube
 - 10 portadas para los videos de Sábado de Glorias (9 shorts verticales + 1 horizontal del video largo). Se generan por código: `contenido/clips/youtube-v1/herramientas/portadas.py`. Las imágenes no van al repositorio porque muestran a Charly.
 - Nueva regla del dueño: todo video que se haga sale con portada (agregada a `CLAUDE.md`).
+
+## 2026-12-14 — Clips v2: Karicia, fotos y nuevo final
+- Se corrigió el nombre del grupo: **Karicia** (con K) en el short de Quinceañera, el video largo, la portada y los textos de YouTube.
+- Pedido del dueño: que se vea lo que cuenta Charly. Se buscaron fotos libres (dominio público o Creative Commons) en Wikimedia Commons y se intercalan sobre la cámara cuando Charly habla del tema, sin música. Los créditos no van en el video: van en un comentario fijado (`contenido/clips/youtube-v1/creditos-imagenes.md`).
+- No había fotos libres de Grupo Karicia, Scott McKenzie ni Mark James: en esos tramos queda Charly. Se descartaron fotos de homónimos.
+- Video largo: nuevo cierre (despedida de Charly + placa final con horario, Kick y "Suscribite").
+- Herramientas nuevas: `buscar_imagenes.py`, `inserts.json` (dónde va cada foto) y `creditos.py`.
