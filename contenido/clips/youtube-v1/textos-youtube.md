@@ -46,7 +46,7 @@ RUIDO TV · Hacemos ruido.
 
 ## Video largo (horizontal 1920x1080)
 
-**Archivo:** `video-largo-historias-vol1.mp4`
+**Archivo:** `video-largo-historias-vol1.mp4` (32 min)
 
 **Título (opciones):**
 1. Las historias detrás de las canciones | Sábado de Glorias con Charly Moreno (Vol. 1)
@@ -59,7 +59,17 @@ RUIDO TV · Hacemos ruido.
 Charly Moreno nos cuenta la historia detrás de canciones que marcaron épocas: Camilo Sesto, Grupo Caricia, Elvis Presley, Opus y Maradona, Scott McKenzie, John Lennon, Sandro, Los Iracundos y Hugo Blanco.
 
 Capítulos:
-[pegar acá el contenido de video-largo-historias-vol1-capitulos.txt]
+0:00 Bienvenida
+0:37 Fresa salvaje — Camilo Sesto
+4:47 Quinceañera — Grupo Caricia
+7:47 Suspicious Minds — Elvis Presley
+13:57 Live is Life y Maradona
+15:49 San Francisco — Scott McKenzie
+18:53 Stand by Me — John Lennon
+23:18 Sandro
+26:17 Los Iracundos — Tú me diste amor
+29:47 La ardillita — Hugo Blanco
+31:23 Despedida
 
 🎙️ Sábado de Glorias, con Charly Moreno.
 Sábados de 14 a 18 h por LV7 Radio Tucumán.

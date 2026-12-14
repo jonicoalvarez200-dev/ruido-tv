@@ -2,7 +2,7 @@
 
 ## Qué hay
 - **9 shorts** verticales (1080x1920), de 38 a 80 segundos, uno por historia de canción.
-- **1 video largo** horizontal (1920x1080) con todas las historias, capítulos y subtítulos `.srt`.
+- **1 video largo** horizontal (1920x1080, 32 min) con todas las historias. Capítulos: `video-largo-historias-vol1-capitulos.txt`. Subtítulos: `video-largo-historias-vol1.srt`.
 - Los textos para subir (títulos, descripciones, etiquetas): `textos-youtube.md`.
 
 Los videos **no están en el repositorio** (son pesados). Se entregaron por el chat y van a Google Drive, carpeta "Sábados de Gloria".

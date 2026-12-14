@@ -113,8 +113,8 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Placa,Archivo Black,96,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,300,300,0,1
 Style: PlacaSub,Inter ExtraBold,40,&H001FFFD7,&H00FFFFFF,&H000A0A0A,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,300,300,0,1
-Style: Zocalo,Archivo Black,44,&H00FFFFFF,&H00FFFFFF,&HCC2A2A2A,&HCC2A2A2A,0,0,0,0,100,100,0,0,3,18,0,1,320,0,160,1
-Style: ZocaloSub,Inter SemiBold,30,&H001FFFD7,&H00FFFFFF,&HCC2A2A2A,&HCC2A2A2A,0,0,0,0,100,100,0,0,3,14,0,1,320,0,112,1
+Style: Zocalo,Archivo Black,46,&H00FFFFFF,&H00FFFFFF,&H002A2A2A,&H002A2A2A,0,0,0,0,100,100,0,0,3,16,0,1,0,0,0,1
+Style: ZocaloSub,Inter SemiBold,30,&H001FFFD7,&H00FFFFFF,&H002A2A2A,&H002A2A2A,0,0,0,0,100,100,0,0,3,16,0,1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -195,8 +195,8 @@ def largo(item):
             cams.append(cam)
             srt += [(a + t0, b + t0, w) for a, b, w in ws]
             t0 += d
-        ev.append(f"Dialogue: 0,{ass_tiempo(ini_bloque)},{ass_tiempo(ini_bloque + 7)},Zocalo,,0,0,0,,{{\\fad(300,300)}}{bloque['titulo']}")
-        ev.append(f"Dialogue: 0,{ass_tiempo(ini_bloque)},{ass_tiempo(ini_bloque + 7)},ZocaloSub,,0,0,0,,{{\\fad(300,300)}}{bloque['sub']}")
+        ev.append(f"Dialogue: 0,{ass_tiempo(ini_bloque)},{ass_tiempo(ini_bloque + 7)},Zocalo,,0,0,0,,{{\\an1\\pos(336,872)\\fad(300,300)}}{bloque['titulo']}")
+        ev.append(f"Dialogue: 0,{ass_tiempo(ini_bloque)},{ass_tiempo(ini_bloque + 7)},ZocaloSub,,0,0,0,,{{\\an1\\pos(336,918)\\fad(300,300)}}{bloque['sub']}")
     lst = f"{TMP}/{nombre}_all.txt"
     open(lst, "w").write("".join(f"file '{c}'\n" for c in cams))
     cam = f"{TMP}/{nombre}_cam_all.mkv"
