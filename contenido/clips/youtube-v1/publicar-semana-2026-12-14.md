@@ -1,13 +1,13 @@
 # Para copiar y pegar en YouTube — semana del 14 al 18/12/2026 (v2)
 
-Hora de Argentina. Revisar en YouTube Studio que la zona horaria sea Argentina.
+Títulos de hasta 100 caracteres. Hora de Argentina. Revisar en YouTube Studio que la zona horaria sea Argentina.
 Después de publicar, pegar los créditos de las imágenes como comentario fijado (`creditos-imagenes.md`).
 
 ## 1. Lunes 14/12 · 12:00 · short-04-live-is-life-maradona.mp4
 
 Título:
 ```
-¿Por qué "Live is Life" nos recuerda a Maradona? ⚽
+¿Por qué "Live is Life" nos recuerda a Maradona? La historia del precalentamiento más famoso ⚽
 ```
 Descripción:
 ```
@@ -24,7 +24,7 @@ RUIDO TV · Hacemos ruido.
 
 Título:
 ```
-Camilo Sesto no solo cantó "Fresa salvaje": también la escribió 🍓
+Camilo Sesto no solo cantó "Fresa salvaje": también la escribió y se la regaló a otro cantante 🍓
 ```
 Descripción:
 ```
@@ -41,7 +41,7 @@ RUIDO TV · Hacemos ruido.
 
 Título:
 ```
-"Quinceañera" no nació como vals: era una cumbia 🎂
+"Quinceañera" del Grupo Karicia no nació como vals: era una cumbia romántica 🎂 | Sábado de Glorias
 ```
 Descripción:
 ```
@@ -58,7 +58,7 @@ RUIDO TV · Hacemos ruido.
 
 Título:
 ```
-La historia real detrás de "Suspicious Minds" de Elvis
+La historia real detrás de "Suspicious Minds" de Elvis Presley: un triángulo amoroso de 1968 💔
 ```
 Descripción:
 ```
@@ -75,7 +75,7 @@ RUIDO TV · Hacemos ruido.
 
 Título:
 ```
-"San Francisco" se escribió en 20 minutos 🌸
+"San Francisco" de Scott McKenzie se escribió en solo 20 minutos: el himno hippie de 1967 🌸
 ```
 Descripción:
 ```
@@ -92,7 +92,7 @@ RUIDO TV · Hacemos ruido.
 
 Título:
 ```
-Sandro y una declaración de amor sin reservas ❤️
+Sandro y una declaración de amor sin reservas: la historia detrás de esta canción de 1971 ❤️
 ```
 Descripción:
 ```
@@ -109,7 +109,7 @@ RUIDO TV · Hacemos ruido.
 
 Título:
 ```
-"La ardillita": de la cumbia peruana al arpa de Hugo Blanco
+"La ardillita": de la cumbia peruana de Los Destellos al arpa llanera de Hugo Blanco 🐿️
 ```
 Descripción:
 ```
@@ -126,7 +126,7 @@ RUIDO TV · Hacemos ruido.
 
 Título:
 ```
-Por qué John Lennon grabó "Stand by Me"
+Por qué John Lennon grabó "Stand by Me", la canción de Ben E. King que lo marcó de pibe 🎸
 ```
 Descripción:
 ```
@@ -143,7 +143,7 @@ RUIDO TV · Hacemos ruido.
 
 Título:
 ```
-¿Los Beatles sudamericanos? Los Iracundos 🇺🇾
+¿Los Beatles sudamericanos? Los Iracundos y la historia de "Tú me diste amor" 🇺🇾
 ```
 Descripción:
 ```
@@ -160,7 +160,7 @@ RUIDO TV · Hacemos ruido.
 
 Título:
 ```
-Las historias detrás de las canciones | Sábado de Glorias con Charly Moreno (Vol. 1)
+Las historias detrás de las canciones: Camilo Sesto, Elvis, Lennon, Sandro y más | Sábado de Glorias
 ```
 Descripción:
 ```
