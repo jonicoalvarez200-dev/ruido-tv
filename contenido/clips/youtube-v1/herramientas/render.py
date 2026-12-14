@@ -31,9 +31,48 @@ def run(cmd):
         print(" ".join(cmd)); print(r.stderr[-3000:]); sys.exit(1)
 
 
+# Nombres que la transcripción automática escribe mal: (palabras como salen) -> (como van)
+CORRECCIONES = [
+    (["caricia"], ["Karicia"]),
+    (["camilos", "esto"], ["Camilo", "Sesto"]),
+    (["charli"], ["Charly"]), (["charlie"], ["Charly"]),
+    (["el", "biz"], ["Elvis"]), (["biz"], ["Elvis"]),
+    (["seis", "pais", "shows", "minds"], ["Suspicious", "Minds"]),
+    (["se", "espáis", "shows", "minds"], ["Suspicious", "Minds"]),
+    (["runi", "seinborn"], ["Rodney", "Zambon"]),
+    (["cuerpa", "de", "agüefa"], ["Copa", "de", "la", "UEFA"]),
+    (["país", "andú"], ["Paysandú"]),
+    (["benny", "king"], ["Ben", "E.", "King"]),
+    (["sul"], ["soul"]),
+    (["lb", "7"], ["LV7"]),
+]
+
+
+def _norm(w):
+    return w.lower().strip(".,;:¿?¡!\"'")
+
+
+def corregir(ws):
+    out, i = [], 0
+    while i < len(ws):
+        for mal, bien in CORRECCIONES:
+            n = len(mal)
+            if [_norm(w[2]) for w in ws[i:i + n]] == mal:
+                s, e = ws[i][0], ws[i + n - 1][1]
+                cola = ws[i + n - 1][2][len(ws[i + n - 1][2].rstrip(".,;:?!")):]
+                paso = (e - s) / len(bien)
+                for k, b in enumerate(bien):
+                    out.append((s + k * paso, s + (k + 1) * paso, b + (cola if k == len(bien) - 1 else "")))
+                i += n
+                break
+        else:
+            out.append(ws[i]); i += 1
+    return out
+
+
 def palabras(clip):
     d = json.load(open(f"{T}/work/tr/{clip}.json"))
-    return [(w[0], w[1], w[2].strip()) for s in d for w in s["w"]]
+    return corregir([(w[0], w[1], w[2].strip()) for s in d for w in s["w"]])
 
 
 def tramos_con_voz(clip, ini, fin, quitar=()):
@@ -58,23 +97,53 @@ def ass_tiempo(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
+# Imágenes que se muestran mientras Charly habla, en segundos del clip ORIGINAL:
+# {"clip": [[inicio, fin, "imagen.jpg"], ...]}. Las imágenes están en <trabajo>/img/.
+RUTA_INSERTOS = os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])), "inserts.json")
+INSERTOS = json.load(open(RUTA_INSERTOS)) if os.path.exists(RUTA_INSERTOS) else {}
+
+
+def clip_imagen(img, dur, W, H):
+    """Convierte una foto en video: fondo desenfocado + foto entera + zoom lento."""
+    out = f"{TMP}/ins_{os.path.splitext(img)[0]}_{W}x{H}_{dur:.2f}.mp4"
+    if os.path.exists(out): return out
+    fg_w, fg_h = int(W * 0.94) // 2 * 2, int(H * 0.94) // 2 * 2
+    run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", f"{dur:.3f}", "-i", f"{T}/img/{img}", "-filter_complex",
+         f"[0]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:5,eq=brightness=-0.25[bg];"
+         f"[b]scale={fg_w}:{fg_h}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"
+         f"scale={2 * W}:{2 * H},zoompan=z='min(1+0.0012*on,1.10)':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps=30,setsar=1",
+         "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", out])
+    return out
+
+
 def cortar(clip, spans, formato, nombre):
     """Corta y une los tramos. Devuelve (mp4 de cámara+voz, palabras con tiempo nuevo, duración)."""
     voz = f"{T}/sep/htdemucs/{clip}/vocals.wav"
     vid = f"{T}/dl/{clip}.mp4"
     if formato == "short":   # recorte 4:3 centrado en la cámara -> 1080x810
+        W, H = 1080, 810
         cw = 536; crop = f"crop={cw}:{CAM['h']}:{CAM['x'] + (CAM['w'] - cw) // 2}:{CAM['y']},scale=1080:810:flags=lanczos"
     else:                    # cámara completa -> 1344x836
+        W, H = 1344, 836
         crop = f"crop={CAM['w']}:{CAM['h']}:{CAM['x']}:{CAM['y']},scale=1344:836:flags=lanczos"
     parts, nuevas, t = [], [], 0.0
     for i, (s, e, wl) in enumerate(spans):
         p = f"{TMP}/{nombre}_{i:03d}.mp4"
         d = e - s
-        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s:.3f}", "-t", f"{d:.3f}", "-i", vid,
-             "-ss", f"{s:.3f}", "-t", f"{d:.3f}", "-i", voz,
-             "-map", "0:v", "-map", "1:a",
-             "-vf", crop + ",setsar=1,fps=30",
+        entradas = ["-ss", f"{s:.3f}", "-t", f"{d:.3f}", "-i", vid, "-ss", f"{s:.3f}", "-t", f"{d:.3f}", "-i", voz]
+        filtro = f"[0:v]{crop},setsar=1,fps=30[v0]"
+        ult, k = "v0", 2
+        for a, b, img in INSERTOS.get(clip, []):
+            o1, o2 = max(a, s), min(b, e)
+            if o2 - o1 < 0.3: continue
+            ic = clip_imagen(img, b - a, W, H)
+            entradas += ["-ss", f"{o1 - a:.3f}", "-t", f"{o2 - o1:.3f}", "-i", ic]
+            filtro += f";[{k}:v]setpts=PTS-STARTPTS+{o1 - s:.3f}/TB[i{k}];[{ult}][i{k}]overlay=eof_action=pass[v{k}]"
+            ult, k = f"v{k}", k + 1
+        run(["ffmpeg", "-v", "error", "-y", *entradas, "-filter_complex", filtro,
+             "-map", f"[{ult}]", "-map", "1:a",
              "-af", f"afade=t=in:d=0.03,afade=t=out:st={max(0, d - 0.04):.3f}:d=0.04",
+             "-t", f"{d:.3f}", "-r", "30",
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2", p])
         parts.append(p)
         for w in wl:
@@ -114,6 +183,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Placa,Archivo Black,96,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,300,300,0,1
 Style: PlacaSub,Inter ExtraBold,40,&H001FFFD7,&H00FFFFFF,&H000A0A0A,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,300,300,0,1
 Style: Zocalo,Archivo Black,46,&H00FFFFFF,&H00FFFFFF,&H002A2A2A,&H002A2A2A,0,0,0,0,100,100,0,0,3,16,0,1,0,0,0,1
+Style: Cierre,Inter SemiBold,34,&H00FFFFFF,&H00FFFFFF,&H000A0A0A,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,300,300,0,1
 Style: ZocaloSub,Inter SemiBold,30,&H001FFFD7,&H00FFFFFF,&H002A2A2A,&H002A2A2A,0,0,0,0,100,100,0,0,3,16,0,1,0,0,0,1
 
 [Events]
@@ -197,6 +267,20 @@ def largo(item):
             t0 += d
         ev.append(f"Dialogue: 0,{ass_tiempo(ini_bloque)},{ass_tiempo(ini_bloque + 7)},Zocalo,,0,0,0,,{{\\an1\\pos(336,872)\\fad(300,300)}}{bloque['titulo']}")
         ev.append(f"Dialogue: 0,{ass_tiempo(ini_bloque)},{ass_tiempo(ini_bloque + 7)},ZocaloSub,,0,0,0,,{{\\an1\\pos(336,918)\\fad(300,300)}}{bloque['sub']}")
+    if item.get("cierre"):
+        # placa final (sin música): logo de fondo, líneas de cierre
+        c = item["cierre"]; dur = c.get("duracion", 8)
+        placa = f"{TMP}/{nombre}_cierre.mkv"
+        run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=0x0A0A0A:s=1344x836:r=30:d={dur}",
+             "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", str(dur),
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-c:a", "pcm_s16le", placa])
+        cams.append(placa)
+        estilos = ["Placa", "PlacaSub", "Cierre", "Cierre"]
+        ys = [430, 520, 600, 650]
+        for i, linea in enumerate(c["lineas"][:4]):
+            ev.append(f"Dialogue: 0,{ass_tiempo(t0 + 0.2 + i * 0.4)},{ass_tiempo(t0 + dur)},{estilos[i]},,0,0,0,,{{\\pos(960,{ys[i]})\\fad(400,600)}}{linea}")
+        capitulos_fin = t0
+        t0 += dur
     lst = f"{TMP}/{nombre}_all.txt"
     open(lst, "w").write("".join(f"file '{c}'\n" for c in cams))
     cam = f"{TMP}/{nombre}_cam_all.mkv"

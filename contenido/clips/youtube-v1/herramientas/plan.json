@@ -1,46 +1,281 @@
 [
-  {"archivo": "short-01-fresa-salvaje", "pre": "LA HISTORIA DE", "titulo": "FRESA SALVAJE\\N{\\fs56\\c&H1FFFD7&}CAMILO SESTO",
-   "tramos": [["camilo-sesto", 161, 191], ["camilo-sesto", 258, 295.5]]},
-  {"archivo": "short-02-quinceanera", "pre": "LA HISTORIA DE", "titulo": "QUINCEAÑERA\\N{\\fs56\\c&H1FFFD7&}GRUPO CARICIA",
-   "tramos": [["caricia1", 40, 92]]},
-  {"archivo": "short-03-suspicious-minds", "pre": "LA HISTORIA REAL DE", "titulo": "SUSPICIOUS MINDS\\N{\\fs56\\c&H1FFFD7&}ELVIS PRESLEY",
-   "tramos": [["elvis-2", 134, 213]]},
-  {"archivo": "short-04-live-is-life-maradona", "pre": "QUÉ TIENE QUE VER", "titulo": "LIVE IS LIFE\\N{\\fs56\\c&H1FFFD7&}CON MARADONA",
-   "tramos": [["live-is-life", 72, 117]]},
-  {"archivo": "short-05-san-francisco", "pre": "ESCRITA EN 20 MINUTOS", "titulo": "SAN FRANCISCO\\N{\\fs56\\c&H1FFFD7&}SCOTT MCKENZIE",
-   "tramos": [["san-francisco-2", 34, 106.5]]},
-  {"archivo": "short-06-stand-by-me-lennon", "pre": "POR QUÉ LENNON GRABÓ", "titulo": "STAND BY ME\\N{\\fs56\\c&H1FFFD7&}JOHN LENNON",
-   "tramos": [["stand-by-me-2", 301, 360]]},
-  {"archivo": "short-07-la-ardillita", "pre": "LA HISTORIA DE", "titulo": "LA ARDILLITA\\N{\\fs56\\c&H1FFFD7&}HUGO BLANCO",
-   "tramos": [["la-ardillita", 0, 82]]},
-  {"archivo": "short-08-sandro", "pre": "UNA DECLARACIÓN DE AMOR", "titulo": "SIN RESERVAS\\N{\\fs56\\c&H1FFFD7&}SANDRO",
-   "tramos": [["sandro-2", 115, 180]]},
-  {"archivo": "short-09-los-iracundos", "pre": "LOS BEATLES SUDAMERICANOS", "titulo": "LOS IRACUNDOS\\N{\\fs56\\c&H1FFFD7&}EDUARDO FRANCO",
-   "tramos": [["los-iracundos", 195, 252]]},
-
-  {"archivo": "video-largo-historias-vol1",
-   "bloques": [
-     {"titulo": "SÁBADO DE GLORIAS", "sub": "CON CHARLY MORENO", "capitulo": "Bienvenida",
-      "tramos": [["saludo", 133, 168.5]]},
-     {"titulo": "FRESA SALVAJE", "sub": "CAMILO SESTO · 1972", "capitulo": "Fresa salvaje — Camilo Sesto",
-      "tramos": [["camilo-sesto", 63, 345.5]]},
-     {"titulo": "QUINCEAÑERA", "sub": "GRUPO CARICIA", "capitulo": "Quinceañera — Grupo Caricia",
-      "tramos": [["caricia1", 13, 205.5]]},
-     {"titulo": "SUSPICIOUS MINDS", "sub": "ELVIS PRESLEY", "capitulo": "Suspicious Minds — Elvis Presley",
-      "tramos": [["elvis-1", 0, 127], ["elvis-2", 0, 243.5]]},
-     {"titulo": "LIVE IS LIFE", "sub": "Y EL BAILE DE MARADONA", "capitulo": "Live is Life y Maradona",
-      "tramos": [["live-is-life", 0, 117]]},
-     {"titulo": "SAN FRANCISCO", "sub": "SCOTT MCKENZIE · 1967", "capitulo": "San Francisco — Scott McKenzie",
-      "tramos": [["san-francisco-1", 0, 23], ["san-francisco-2", 0, 166.5]]},
-     {"titulo": "STAND BY ME", "sub": "LA VERSIÓN DE JOHN LENNON", "capitulo": "Stand by Me — John Lennon",
-      "tramos": [["stand-by-me-2", 53, 367.5]]},
-     {"titulo": "SANDRO", "sub": "EL GITANO", "capitulo": "Sandro",
-      "tramos": [["sandro-2", 0, 180.5]]},
-     {"titulo": "LOS IRACUNDOS", "sub": "TÚ ME DISTE AMOR", "capitulo": "Los Iracundos — Tú me diste amor",
-      "tramos": [["los-iracundos", 43, 259.5]]},
-     {"titulo": "LA ARDILLITA", "sub": "HUGO BLANCO", "capitulo": "La ardillita — Hugo Blanco",
-      "tramos": [["la-ardillita", 0, 94.5]]},
-     {"titulo": "HASTA EL SÁBADO", "sub": "SÁBADOS 14 A 18 H · LV7", "capitulo": "Despedida",
-      "tramos": [["saludo", 0, 20.5], ["saludo", 175, 190.5]]}
-   ]}
+ {
+  "archivo": "short-01-fresa-salvaje",
+  "pre": "LA HISTORIA DE",
+  "titulo": "FRESA SALVAJE\\N{\\fs56\\c&H1FFFD7&}CAMILO SESTO",
+  "tramos": [
+   [
+    "camilo-sesto",
+    161,
+    191
+   ],
+   [
+    "camilo-sesto",
+    258,
+    295.5
+   ]
+  ]
+ },
+ {
+  "archivo": "short-02-quinceanera",
+  "pre": "LA HISTORIA DE",
+  "titulo": "QUINCEAÑERA\\N{\\fs56\\c&H1FFFD7&}GRUPO KARICIA",
+  "tramos": [
+   [
+    "caricia1",
+    40,
+    92
+   ]
+  ]
+ },
+ {
+  "archivo": "short-03-suspicious-minds",
+  "pre": "LA HISTORIA REAL DE",
+  "titulo": "SUSPICIOUS MINDS\\N{\\fs56\\c&H1FFFD7&}ELVIS PRESLEY",
+  "tramos": [
+   [
+    "elvis-2",
+    134,
+    213
+   ]
+  ]
+ },
+ {
+  "archivo": "short-04-live-is-life-maradona",
+  "pre": "QUÉ TIENE QUE VER",
+  "titulo": "LIVE IS LIFE\\N{\\fs56\\c&H1FFFD7&}CON MARADONA",
+  "tramos": [
+   [
+    "live-is-life",
+    72,
+    117
+   ]
+  ]
+ },
+ {
+  "archivo": "short-05-san-francisco",
+  "pre": "ESCRITA EN 20 MINUTOS",
+  "titulo": "SAN FRANCISCO\\N{\\fs56\\c&H1FFFD7&}SCOTT MCKENZIE",
+  "tramos": [
+   [
+    "san-francisco-2",
+    34,
+    106.5
+   ]
+  ]
+ },
+ {
+  "archivo": "short-06-stand-by-me-lennon",
+  "pre": "POR QUÉ LENNON GRABÓ",
+  "titulo": "STAND BY ME\\N{\\fs56\\c&H1FFFD7&}JOHN LENNON",
+  "tramos": [
+   [
+    "stand-by-me-2",
+    301,
+    360
+   ]
+  ]
+ },
+ {
+  "archivo": "short-07-la-ardillita",
+  "pre": "LA HISTORIA DE",
+  "titulo": "LA ARDILLITA\\N{\\fs56\\c&H1FFFD7&}HUGO BLANCO",
+  "tramos": [
+   [
+    "la-ardillita",
+    0,
+    82
+   ]
+  ]
+ },
+ {
+  "archivo": "short-08-sandro",
+  "pre": "UNA DECLARACIÓN DE AMOR",
+  "titulo": "SIN RESERVAS\\N{\\fs56\\c&H1FFFD7&}SANDRO",
+  "tramos": [
+   [
+    "sandro-2",
+    115,
+    180
+   ]
+  ]
+ },
+ {
+  "archivo": "short-09-los-iracundos",
+  "pre": "LOS BEATLES SUDAMERICANOS",
+  "titulo": "LOS IRACUNDOS\\N{\\fs56\\c&H1FFFD7&}EDUARDO FRANCO",
+  "tramos": [
+   [
+    "los-iracundos",
+    195,
+    252
+   ]
+  ]
+ },
+ {
+  "archivo": "video-largo-historias-vol1",
+  "bloques": [
+   {
+    "titulo": "SÁBADO DE GLORIAS",
+    "sub": "CON CHARLY MORENO",
+    "capitulo": "Bienvenida",
+    "tramos": [
+     [
+      "saludo",
+      133,
+      168.5
+     ]
+    ]
+   },
+   {
+    "titulo": "FRESA SALVAJE",
+    "sub": "CAMILO SESTO · 1972",
+    "capitulo": "Fresa salvaje — Camilo Sesto",
+    "tramos": [
+     [
+      "camilo-sesto",
+      63,
+      345.5
+     ]
+    ]
+   },
+   {
+    "titulo": "QUINCEAÑERA",
+    "sub": "GRUPO KARICIA",
+    "capitulo": "Quinceañera — Grupo Karicia",
+    "tramos": [
+     [
+      "caricia1",
+      13,
+      205.5
+     ]
+    ]
+   },
+   {
+    "titulo": "SUSPICIOUS MINDS",
+    "sub": "ELVIS PRESLEY",
+    "capitulo": "Suspicious Minds — Elvis Presley",
+    "tramos": [
+     [
+      "elvis-1",
+      0,
+      127
+     ],
+     [
+      "elvis-2",
+      0,
+      243.5
+     ]
+    ]
+   },
+   {
+    "titulo": "LIVE IS LIFE",
+    "sub": "Y EL BAILE DE MARADONA",
+    "capitulo": "Live is Life y Maradona",
+    "tramos": [
+     [
+      "live-is-life",
+      0,
+      117
+     ]
+    ]
+   },
+   {
+    "titulo": "SAN FRANCISCO",
+    "sub": "SCOTT MCKENZIE · 1967",
+    "capitulo": "San Francisco — Scott McKenzie",
+    "tramos": [
+     [
+      "san-francisco-1",
+      0,
+      23
+     ],
+     [
+      "san-francisco-2",
+      0,
+      166.5
+     ]
+    ]
+   },
+   {
+    "titulo": "STAND BY ME",
+    "sub": "LA VERSIÓN DE JOHN LENNON",
+    "capitulo": "Stand by Me — John Lennon",
+    "tramos": [
+     [
+      "stand-by-me-2",
+      53,
+      367.5
+     ]
+    ]
+   },
+   {
+    "titulo": "SANDRO",
+    "sub": "EL GITANO",
+    "capitulo": "Sandro",
+    "tramos": [
+     [
+      "sandro-2",
+      0,
+      180.5
+     ]
+    ]
+   },
+   {
+    "titulo": "LOS IRACUNDOS",
+    "sub": "TÚ ME DISTE AMOR",
+    "capitulo": "Los Iracundos — Tú me diste amor",
+    "tramos": [
+     [
+      "los-iracundos",
+      43,
+      259.5
+     ]
+    ]
+   },
+   {
+    "titulo": "LA ARDILLITA",
+    "sub": "HUGO BLANCO",
+    "capitulo": "La ardillita — Hugo Blanco",
+    "tramos": [
+     [
+      "la-ardillita",
+      0,
+      94.5
+     ]
+    ]
+   },
+   {
+    "titulo": "LA DESPEDIDA",
+    "sub": "CON CHARLY MORENO",
+    "capitulo": "Despedida",
+    "tramos": [
+     [
+      "saludo",
+      2.4,
+      20.3
+     ],
+     [
+      "saludo",
+      70.3,
+      73.45
+     ],
+     [
+      "saludo",
+      169.3,
+      190.45
+     ]
+    ]
+   }
+  ],
+  "cierre": {
+   "duracion": 8,
+   "lineas": [
+    "HASTA EL SÁBADO",
+    "SÁBADO DE GLORIAS · SÁBADOS 14 A 18 H",
+    "LV7 Radio Tucumán · En vivo por Kick: kick.com/radiotv_ok",
+    "Suscribite a RUIDO TV · Hacemos ruido."
+   ]
+  }
+ }
 ]

@@ -24,7 +24,7 @@ RUIDO TV · Hacemos ruido.
 | # | Archivo | Título | Hashtags |
 |---|---|---|---|
 | 1 | `short-01-fresa-salvaje.mp4` | Camilo Sesto no solo cantó "Fresa salvaje": también la escribió 🍓 | #CamiloSesto #FresaSalvaje #MusicaDelRecuerdo #Shorts |
-| 2 | `short-02-quinceanera.mp4` | "Quinceañera" no nació como vals: era una cumbia 🎂 | #GrupoCaricia #Quinceañera #Cumbia #Shorts |
+| 2 | `short-02-quinceanera.mp4` | "Quinceañera" no nació como vals: era una cumbia 🎂 | #GrupoKaricia #Quinceañera #Cumbia #Shorts |
 | 3 | `short-03-suspicious-minds.mp4` | La historia real detrás de "Suspicious Minds" de Elvis | #ElvisPresley #SuspiciousMinds #MusicaDelRecuerdo #Shorts |
 | 4 | `short-04-live-is-life-maradona.mp4` | ¿Por qué "Live is Life" nos recuerda a Maradona? ⚽ | #Maradona #LiveIsLife #Napoli #Shorts |
 | 5 | `short-05-san-francisco.mp4` | "San Francisco" se escribió en 20 minutos 🌸 | #ScottMcKenzie #SanFrancisco #Hippies #Shorts |
@@ -57,12 +57,12 @@ RUIDO TV · Hacemos ruido.
 **Descripción:**
 
 ```
-Charly Moreno nos cuenta la historia detrás de canciones que marcaron épocas: Camilo Sesto, Grupo Caricia, Elvis Presley, Opus y Maradona, Scott McKenzie, John Lennon, Sandro, Los Iracundos y Hugo Blanco.
+Charly Moreno nos cuenta la historia detrás de canciones que marcaron épocas: Camilo Sesto, Grupo Karicia, Elvis Presley, Opus y Maradona, Scott McKenzie, John Lennon, Sandro, Los Iracundos y Hugo Blanco.
 
 Capítulos:
 0:00 Bienvenida
 0:37 Fresa salvaje — Camilo Sesto
-4:47 Quinceañera — Grupo Caricia
+4:47 Quinceañera — Grupo Karicia
 7:47 Suspicious Minds — Elvis Presley
 13:57 Live is Life y Maradona
 15:49 San Francisco — Scott McKenzie
@@ -80,7 +80,7 @@ La canción completa la escuchás en el programa, por la radio.
 RUIDO TV · Hacemos ruido.
 ```
 
-**Etiquetas:** sábado de glorias, charly moreno, lv7 radio tucumán, música del recuerdo, historias de canciones, camilo sesto, elvis presley, john lennon, sandro, los iracundos, grupo caricia, hugo blanco, maradona live is life, tucumán, ruido tv
+**Etiquetas:** sábado de glorias, charly moreno, lv7 radio tucumán, música del recuerdo, historias de canciones, camilo sesto, elvis presley, john lennon, sandro, los iracundos, grupo karicia, hugo blanco, maradona live is life, tucumán, ruido tv
 
 **Subtítulos:** subir `video-largo-historias-vol1.srt` (Estudio de YouTube → Subtítulos → Español → Subir archivo → "Con sincronización"). Salen de una transcripción automática: conviene revisarlos.
 
