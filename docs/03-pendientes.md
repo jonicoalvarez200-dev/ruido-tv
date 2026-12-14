@@ -23,6 +23,7 @@
 - [ ] Confirmar con Carlos Moreno: simultáneo con LV7 o versión aparte, permiso de LV7, secciones, uso de nombre e imagen
 
 ## Redes actuales
+- [ ] YouTube: aprobar y cargar la descripción del canal (`redes/plantillas/youtube-descripcion-canal-v1.md`); falta elegir el mail comercial y confirmar si ruidotv.com ya está online
 - [ ] Kick: subir avatar y banners de RUIDO TV (listos en `marca/05-redes-sociales/v1/kick/`) y cambiar identificador y biografía
 - [ ] Cuando se apruebe el nombre: decidir si se publican los teasers (borradores en vidIQ) y cambiar nombre, usuario, foto y bio en TikTok, Instagram y YouTube
 

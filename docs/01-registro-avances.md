@@ -34,3 +34,6 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-14 — Descripción del canal de YouTube
+- Propuesta de descripción del canal de YouTube (versión completa y corta, palabras clave y lista de cosas a confirmar). Borrador, sin cargar en YouTube. `redes/plantillas/youtube-descripcion-canal-v1.md`.
