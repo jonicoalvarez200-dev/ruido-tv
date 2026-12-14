@@ -41,4 +41,4 @@
 - Se sacó la música con derechos: voz separada con Demucs y cortes donde sonaba la canción sola. Fondo de marca nuevo, sin "EN VIVO".
 - Textos para YouTube (títulos, descripciones, etiquetas, capítulos y subtítulos .srt). Nada publicado. `contenido/clips/youtube-v1/`.
 - "NICO RETADA" no tiene sonido.
-
+- El dueño aprobó los videos. Calendario de la semana del 14 al 18/12: `redes/calendario/youtube-semana-2026-12-14.md`. La programación en YouTube la hace él.

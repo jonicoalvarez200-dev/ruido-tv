@@ -40,7 +40,9 @@
 - [~] 9 shorts y 1 video largo v1 armados (`contenido/clips/youtube-v1/`): falta aprobación del dueño
 - [ ] Que Charly confirme títulos de temas y datos (sobre todo Sandro)
 - [ ] Completar usuario de Kick en las descripciones
-- [ ] Subir los videos a Drive y, con el "sí", a YouTube (privado primero para ver si hay reclamos de Content ID)
+- [x] Aprobados por el dueño (2026-12-13)
+- [ ] Programar en YouTube según `redes/calendario/youtube-semana-2026-12-14.md` (lo hace el dueño)
+- [ ] Sábado 19/12: revisar qué short anduvo mejor para elegir temas de la semana
 - [ ] Miniatura del video largo
 - [ ] "NICO RETADA" no tiene sonido: ¿existe otra versión?
 
