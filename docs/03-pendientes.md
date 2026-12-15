@@ -39,6 +39,7 @@
 ## Redes: resumen semanal de noticias
 - [ ] Aprobar y publicar el carrusel del martes 15/12 (`redes/resumen-semanal/2026-12-15/`); el del 14/12 quedó sin usar
 - [ ] Configurar Metricool para el resumen semanal
+- [ ] Aprobar y publicar la placa del clima del 15/12 (`redes/clima/2026-12-15/`)
 - [ ] Pasar el resumen del lunes anterior para igualar formato
 - [ ] Decidir si se pide permiso a los medios por las fotos (el crédito no reemplaza el permiso)
 

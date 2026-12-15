@@ -13,3 +13,5 @@ node_modules/
 # Fotos de terceros (medios) y placas que las usan: no van al repo público
 redes/resumen-semanal/*/fotos/
 redes/resumen-semanal/*/placas/
+redes/clima/*/fotos/
+redes/clima/*/placas/

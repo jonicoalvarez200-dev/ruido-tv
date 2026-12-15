@@ -1,0 +1,16 @@
+{
+  "foto": "calor-sincodigo.jpg",
+  "etiqueta": "EL TIEMPO EN TUCUMÁN",
+  "titulo": "Vuelve el calor",
+  "dias": [
+    {"dia": "MIÉRCOLES 16", "cielo": "Parcialmente nublado, sin lluvias", "min": "17-19", "max": "30-32"},
+    {"dia": "JUEVES 17", "cielo": "Mucho sol. El día más caluroso", "min": "22", "max": "33-34"},
+    {"dia": "VIERNES 18", "cielo": "Calor y tormentas a la tarde y noche", "min": "21", "max": "33"}
+  ],
+  "nota": "Fin de semana: podría seguir inestable.",
+  "_fuentes": {
+    "Contexto Tucumán (14/12, cita pronóstico oficial del SMN)": "Mié 17/30, Jue máx 33",
+    "Sin Código Tucumán (14/12)": "Mié 19/32, Jue 22/34, Vie 21/33 con tormentas",
+    "nota": "Donde no coinciden se muestra el rango. El SMN no se pudo consultar directo."
+  }
+}

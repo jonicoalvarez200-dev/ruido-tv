@@ -44,3 +44,4 @@
 ## 2026-12-15 — Resumen semanal pasado al martes
 - El carrusel del 14/12 no se publicó. Se rehízo para el martes 15 sin mencionarlo: semana del 8 al 14/12, entra Troglio en Atlético, sale la zafra, y se actualizan Jaldo/Corte, aguinaldo y veda. Cierre: "El resumen de noticias de la semana." Créditos en la descripción. `redes/resumen-semanal/2026-12-15/`. Sin publicar: espera aprobación.
 - Por pedido del dueño se sacaron de las placas el crédito sobre la foto y el pie "Fuente:". Quedó como regla general en `CLAUDE.md` (regla 6) para fotos y videos en todas las redes y conectores.
+- Placa aparte "El tiempo en Tucumán: Vuelve el calor" (miércoles 16 a viernes 18), con rangos donde las fuentes no coinciden y foto real de archivo. Sin fuentes en la placa (regla 6). `redes/clima/2026-12-15/`. Sin publicar: espera aprobación.
