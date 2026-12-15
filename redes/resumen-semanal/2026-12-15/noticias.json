@@ -1,6 +1,6 @@
 {
-  "fecha_publicacion": "Lunes 14 de diciembre de 2026",
-  "semana": "Del 7 al 13 de diciembre",
+  "fecha_publicacion": "Martes 15 de diciembre de 2026",
+  "semana": "Del 8 al 14 de diciembre",
   "noticias": [
     {
       "foto": "01-river.jpg",
@@ -10,6 +10,15 @@
       "fuente": "La Nación / El Intransigente",
       "credito_foto": "Foto: La Nación",
       "url": "https://www.lanacion.com.ar/deportes/futbol/river-campeon-del-torneo-clausura-2026-resumen-goles-y-resultado-de-la-final-ante-rosario-central-nid12122026/"
+    },
+    {
+      "foto": "09-troglio.jpg",
+      "seccion": "FÚTBOL TUCUMANO",
+      "titulo": "Troglio ya es el DT de Atlético",
+      "texto": "Firmó el lunes en el José Fierro y dirigió su primera práctica. La pretemporada sigue hasta el 22 y vuelve el 26 de diciembre.",
+      "fuente": "Tucumán a las 7 / Contexto Tucumán (14/12)",
+      "credito_foto": "Foto: Contexto Tucumán",
+      "url": "https://tucumanalas7.com.ar/principal/troglio-fue-presentado-en-atletico-y-encabeza-hoy-su-primera-practica/"
     },
     {
       "foto": "02-clasico-eltucumano.png",
@@ -23,11 +32,11 @@
     {
       "foto": "04-tafi.jpg",
       "seccion": "POLÍTICA",
-      "titulo": "Reelección de Jaldo: la Corte tomó el caso",
-      "texto": "La Corte Suprema le dio plazo a la Provincia hasta el 22 de diciembre para responder a la oposición. Todavía no hay fallo de fondo.",
-      "fuente": "Enterate Noticias (10 y 11/12)",
+      "titulo": "Reelección: Jaldo responde antes a la Corte",
+      "texto": "La Corte Suprema tomó el caso y la Provincia tiene hasta el 22 de diciembre. Jaldo dijo que contestará antes y que acatará el fallo.",
+      "fuente": "Sin Código Tucumán / Enterate Noticias (14/12)",
       "credito_foto": "Foto: Comunicación Pública de Tucumán",
-      "url": "https://www.enteratenoticias.com.ar/politica/reeleccion-jaldo-constitucion-tucuman-corte-suprema/"
+      "url": "https://sincodigotucuman.com/reeleccion-jaldo-adelantara-su-presentacion-ante-la-corte-suprema-y-aseguro-que-acatara-el-fallo/"
     },
     {
       "foto": "04-tafi-turismo.jpg",
@@ -39,19 +48,10 @@
       "url": "https://www.comunicaciontucuman.gob.ar/noticia/gobernacion/244684/jaldo-destaco-reconocimiento-internacional-tafi-valle"
     },
     {
-      "foto": "05-zafra.jpg",
-      "seccion": "ECONOMÍA",
-      "titulo": "Terminó la zafra 2026",
-      "texto": "Fueron 211 días y 18,15 millones de toneladas de caña molida, un 2,7% más que en 2025. Sigue la campaña de alcohol.",
-      "fuente": "Comunicación Pública / IPAAT (11/12)",
-      "credito_foto": "Foto: Comunicación Pública de Tucumán",
-      "url": "https://www.comunicaciontucuman.gob.ar/noticia/economia-produccion/244693/argentina-solo-ingenio-continua-molienda"
-    },
-    {
       "foto": "06-aguinaldo.jpg",
       "seccion": "TU BOLSILLO",
-      "titulo": "Aguinaldo: del 16 al 19 de diciembre",
-      "texto": "Los estatales cobran escalonado según la repartición. Además, Jaldo anunció una ayuda social de $200.000.",
+      "titulo": "Aguinaldo: arranca este miércoles 16",
+      "texto": "Los estatales cobran escalonado hasta el sábado 19, según la repartición. La ayuda social de $200.000 se acredita el 18 y 19.",
       "fuente": "Comunicación Pública / Tucumán a las 7",
       "credito_foto": "Foto de archivo: Comunicación Pública de Tucumán",
       "url": "https://www.comunicaciontucuman.gob.ar/noticia/economia-produccion/244687/cuando-cobran-segundo-aguinaldo-empleados-publicos-tucuman"
@@ -68,7 +68,7 @@
     {
       "foto": "08-pesca-commons.jpg",
       "seccion": "AMBIENTE",
-      "titulo": "Veda de pesca desde el miércoles 16",
+      "titulo": "Veda de pesca desde este miércoles 16",
       "texto": "Arranca la veda de pesca deportiva en ríos, diques y embalses para proteger la reproducción de los peces.",
       "fuente": "Sin Código Tucumán (12/12)",
       "credito_foto": "Foto ilustrativa: Lectornet, CC BY-SA 4.0",

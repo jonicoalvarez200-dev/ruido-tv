@@ -18,3 +18,4 @@
 | 2026-12-05 | Marco vertical TikTok con movimiento | v2 | `streaming/obs/overlays/v2/` | Entregado para usar (sin probar en LIVE Studio) |
 | 2026-12-05 | Avatar y banners de Kick | v1 | `marca/05-redes-sociales/v1/kick/` | Entregado para usar |
 | 2026-12-13 | Carrusel "Lo que pasó esta semana" (7 al 13/12) | v1 | `redes/resumen-semanal/2026-12-14/` | Borrador, espera aprobación |
+| 2026-12-15 | Carrusel "Lo que pasó esta semana" (8 al 14/12) | v2 | `redes/resumen-semanal/2026-12-15/` | Borrador, espera aprobación |

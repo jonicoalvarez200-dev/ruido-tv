@@ -40,3 +40,6 @@
 - Fotos reales tomadas de los medios y del gobierno provincial; una de Wikimedia Commons (licencia libre). Se descartaron un montaje, unos escudos y dos imágenes que parecen hechas con IA.
 - Las fotos y las placas quedan fuera del repositorio (`.gitignore`); en el repo quedan los textos (`noticias.json`, `publicacion.md`) y el generador `redes/resumen-semanal/generar_resumen.py`.
 - No se encontró el resumen del lunes anterior para copiar el formato. **Sin publicar: espera aprobación del dueño.**
+
+## 2026-12-15 — Resumen semanal pasado al martes
+- El carrusel del 14/12 no se publicó. Se rehízo para el martes 15 sin mencionarlo: semana del 8 al 14/12, entra Troglio en Atlético, sale la zafra, y se actualizan Jaldo/Corte, aguinaldo y veda. Cierre: "El resumen de noticias de la semana." Créditos en la descripción. `redes/resumen-semanal/2026-12-15/`. Sin publicar: espera aprobación.

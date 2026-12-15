@@ -37,7 +37,8 @@
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
 ## Redes: resumen semanal de noticias
-- [ ] Aprobar el carrusel del lunes 14/12 (`redes/resumen-semanal/2026-12-14/`) y publicarlo
+- [ ] Aprobar y publicar el carrusel del martes 15/12 (`redes/resumen-semanal/2026-12-15/`); el del 14/12 quedó sin usar
+- [ ] Configurar Metricool para el resumen semanal
 - [ ] Pasar el resumen del lunes anterior para igualar formato
 - [ ] Decidir si se pide permiso a los medios por las fotos (el crédito no reemplaza el permiso)
 
