@@ -18,5 +18,6 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
-| 2026-12-13 | Resumen semanal de noticias: créditos de fotos en la descripción de la publicación y también, chiquitos, en cada placa (la placa de cierre no los menciona) | Pedido del dueño + buena práctica; la licencia CC BY-SA exige atribución | Propuesta |
+| 2026-12-13 | Resumen semanal de noticias: créditos de fotos en la descripción de la publicación, nunca sobre las fotos | Pedido del dueño + buena práctica; la licencia CC BY-SA exige atribución | Propuesta |
 | 2026-12-13 | Fotos de medios y placas del resumen no se suben al repositorio | El repo es público y las fotos tienen derechos de terceros | Propuesta |
+| 2026-12-15 | Ninguna fuente ni crédito dentro de fotos, placas o videos: solo en la descripción. Regla para todo el contenido y todos los conectores | Pedido del dueño | Aprobada (regla 6 de `CLAUDE.md`) |

@@ -83,12 +83,7 @@ def placa(x, i, total):
     lienzo.paste(Image.new("RGB", (ANCHO, 220), NEGRO), (0, alto_foto - 220), grad)
     d = ImageDraw.Draw(lienzo)
 
-    # crédito sobre la foto
-    fc = fuente("Inter-Regular.ttf", 22)
-    cred = x["credito_foto"]
-    w = d.textlength(cred, font=fc)
-    d.rectangle([ANCHO - w - 40, 24, ANCHO - 16, 62], fill=(10, 10, 10))
-    d.text((ANCHO - w - 28, 30), cred, font=fc, fill=BLANCO)
+    # Regla del dueño: ni fuentes ni créditos sobre fotos o videos; van en la descripción.
 
     # número y sección
     y = alto_foto - 70
@@ -110,7 +105,6 @@ def placa(x, i, total):
 
     # pie
     d.line([MARGEN, ALTO - 120, ANCHO - MARGEN, ALTO - 120], fill=GRIS, width=2)
-    d.text((MARGEN, ALTO - 96), f"Fuente: {x['fuente']}", font=fuente("Inter-Regular.ttf", 26), fill="#BBBBBB")
     lienzo = lienzo.convert("RGBA")
     iso = Image.open(LOGOS / "isotipo-transparente.png").convert("RGBA")
     iso = iso.resize((56, int(iso.height * 56 / iso.width)), Image.LANCZOS)
