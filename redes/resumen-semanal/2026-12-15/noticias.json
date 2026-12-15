@@ -1,0 +1,78 @@
+{
+  "fecha_publicacion": "Lunes 14 de diciembre de 2026",
+  "semana": "Del 7 al 13 de diciembre",
+  "noticias": [
+    {
+      "foto": "01-river.jpg",
+      "seccion": "FÚTBOL",
+      "titulo": "River, campeón del Clausura",
+      "texto": "Empató 0 a 0 con Rosario Central en la final del sábado y ganó 4 a 2 por penales. Se clasificó a la Libertadores 2027.",
+      "fuente": "La Nación / El Intransigente",
+      "credito_foto": "Foto: La Nación",
+      "url": "https://www.lanacion.com.ar/deportes/futbol/river-campeon-del-torneo-clausura-2026-resumen-goles-y-resultado-de-la-final-ante-rosario-central-nid12122026/"
+    },
+    {
+      "foto": "02-clasico-eltucumano.png",
+      "seccion": "FÚTBOL TUCUMANO",
+      "titulo": "Vuelve el clásico, con las dos hinchadas",
+      "texto": "Atlético y San Martín acordaron dos amistosos de verano: 10 de enero en el José Fierro y 17 en La Ciudadela. Falta el anuncio oficial con horarios y entradas.",
+      "fuente": "Contexto Tucumán (12/12)",
+      "credito_foto": "Foto: El Tucumano",
+      "url": "https://www.contextotucuman.com/nota/431063/vuelve-el-clasico-tucumano-atletico-y-san-martin-jugaran-dos-partidos-con-publico-visitante.html"
+    },
+    {
+      "foto": "04-tafi.jpg",
+      "seccion": "POLÍTICA",
+      "titulo": "Reelección de Jaldo: la Corte tomó el caso",
+      "texto": "La Corte Suprema le dio plazo a la Provincia hasta el 22 de diciembre para responder a la oposición. Todavía no hay fallo de fondo.",
+      "fuente": "Enterate Noticias (10 y 11/12)",
+      "credito_foto": "Foto: Comunicación Pública de Tucumán",
+      "url": "https://www.enteratenoticias.com.ar/politica/reeleccion-jaldo-constitucion-tucuman-corte-suprema/"
+    },
+    {
+      "foto": "04-tafi-turismo.jpg",
+      "seccion": "TURISMO",
+      "titulo": "Tafí del Valle, finalista mundial",
+      "texto": "Llegó a la final de Best Tourism Villages de ONU Turismo. Esta vez los premiados argentinos fueron Puerto Pirámides y El Trapiche.",
+      "fuente": "Comunicación Pública de Tucumán (11/12)",
+      "credito_foto": "Foto: Ente Tucumán Turismo",
+      "url": "https://www.comunicaciontucuman.gob.ar/noticia/gobernacion/244684/jaldo-destaco-reconocimiento-internacional-tafi-valle"
+    },
+    {
+      "foto": "05-zafra.jpg",
+      "seccion": "ECONOMÍA",
+      "titulo": "Terminó la zafra 2026",
+      "texto": "Fueron 211 días y 18,15 millones de toneladas de caña molida, un 2,7% más que en 2025. Sigue la campaña de alcohol.",
+      "fuente": "Comunicación Pública / IPAAT (11/12)",
+      "credito_foto": "Foto: Comunicación Pública de Tucumán",
+      "url": "https://www.comunicaciontucuman.gob.ar/noticia/economia-produccion/244693/argentina-solo-ingenio-continua-molienda"
+    },
+    {
+      "foto": "06-aguinaldo.jpg",
+      "seccion": "TU BOLSILLO",
+      "titulo": "Aguinaldo: del 16 al 19 de diciembre",
+      "texto": "Los estatales cobran escalonado según la repartición. Además, Jaldo anunció una ayuda social de $200.000.",
+      "fuente": "Comunicación Pública / Tucumán a las 7",
+      "credito_foto": "Foto de archivo: Comunicación Pública de Tucumán",
+      "url": "https://www.comunicaciontucuman.gob.ar/noticia/economia-produccion/244687/cuando-cobran-segundo-aguinaldo-empleados-publicos-tucuman"
+    },
+    {
+      "foto": "07-clases-gob.jpg",
+      "seccion": "EDUCACIÓN",
+      "titulo": "Chau clases: el viernes 18 terminan",
+      "texto": "Termina el ciclo lectivo 2026. Las clases vuelven el lunes 1 de marzo de 2027.",
+      "fuente": "Sin Código Tucumán (12/12)",
+      "credito_foto": "Foto: Comunicación Pública de Tucumán",
+      "url": "https://sincodigotucuman.com/chau-clases-hasta-marzo-tucuman-despede-el-ciclo-lectivo-2026/"
+    },
+    {
+      "foto": "08-pesca-commons.jpg",
+      "seccion": "AMBIENTE",
+      "titulo": "Veda de pesca desde el miércoles 16",
+      "texto": "Arranca la veda de pesca deportiva en ríos, diques y embalses para proteger la reproducción de los peces.",
+      "fuente": "Sin Código Tucumán (12/12)",
+      "credito_foto": "Foto ilustrativa: Lectornet, CC BY-SA 4.0",
+      "url": "https://sincodigotucuman.com/desde-el-16-de-diciembre-comenzara-la-veda-de-pesca-deportiva-en-tucuman/"
+    }
+  ]
+}
