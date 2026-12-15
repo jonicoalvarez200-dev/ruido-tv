@@ -21,7 +21,6 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - **LV7 autorizó** retransmitir el programa en video (falta tenerlo por escrito).
 - Ficha: `contenido/programas/sabado-de-glorias/ficha.md`.
 - Música y derechos: `contenido/programas/sabado-de-glorias/musica-y-derechos.md`. Spotify y YouTube no sirven como fuente; la música del recuerdo famosa no es libre.
-- **Regla del dueño (2026-12-15):** nada de fuentes ni créditos dentro de fotos o videos; van en la descripción.
 - **Decisión del dueño:** audio separado por plataforma. Con música en Kick y Twitch (el dueño asume el riesgo); sin música con derechos en YouTube y Facebook.
 
 ## Transmisión (OBS)
@@ -34,6 +33,7 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - Diseño TikTok: radio arriba, cámara al medio, espacio libre abajo para los comentarios.
 
 ## Redes
+- **Regla del dueño (2026-12-15):** nada de fuentes ni créditos dentro de fotos o videos; van en la descripción.
 - Se reutilizan las cuentas de Pixel Rescate (Kick: Nico_Pompier). Todavía no se renombraron.
 - Piezas de Kick (avatar 1080x1080, banner en línea 1200x134, banner fuera de línea 1200x675): `marca/05-redes-sociales/v1/kick/`.
 - Avatar y banner de YouTube: `marca/05-redes-sociales/v1/`.
