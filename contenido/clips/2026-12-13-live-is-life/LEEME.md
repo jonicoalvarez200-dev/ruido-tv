@@ -4,6 +4,13 @@
 - **Resultado:** `ruido-tv-live-is-life-resumen-v6.mp4`, vertical 1080x1920, 30 fps, 97 s, audio a -14 LUFS. Una sola versión, con la canción (los créditos van en el comentario).
   El MP4 **no va en este repositorio**: subirlo a Google Drive.
 
+## Descripción de la publicación (propuesta, en revisión)
+> Cómo nació «Live is Life» y cómo Diego la hizo eterna en el precalentamiento de 1989. Lo cuenta Charly Moreno en Sábado de Glorias. ⚽🎶
+>
+> Sábados de 14 a 18 h por LV7 Radio Tucumán y en vivo por Kick: RadioTV_ok
+>
+> #Maradona #LiveIsLife #Diego10 #Napoli #MusicaDelRecuerdo #SabadoDeGlorias #RuidoTV #Tucuman
+
 ## Primer comentario (créditos) — pegar al publicar
 > 🎵 "Live Is Life" — Opus (1984).
 > 🎥 Imágenes del precalentamiento de Diego Maradona con el Napoli (19/04/1989), tomadas de @AFASeleccionEN en TikTok.
