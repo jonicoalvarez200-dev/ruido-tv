@@ -43,3 +43,4 @@
 - Comprobado: Metricool (marca "ruidotv") tiene conectadas Instagram @ruidotv_ok, Facebook, TikTok ruido_tv y YouTube @ruidotv_ok. En vidIQ, Instagram sigue vencido.
 - El dueño dejó autorización permanente para publicar en redes (registrada en `docs/02-decisiones.md`).
 - Placa de anuncio de Sábado de Glorias v1 (cuadrada y vertical) con generador por código: `marca/07-placas-publicitarias/v1/`.
+- Regla nueva: Charly Moreno como colaborador en todas las publicaciones de IG y FB (ver plantillas).

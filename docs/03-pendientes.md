@@ -43,6 +43,7 @@
 - [ ] Opcional: reconectar Instagram en vidIQ (sigue vencido como @pixelrescate_sos)
 - [ ] Renombrar TikTok e Instagram a RUIDO TV
 - [x] Placa de anuncio semanal v1 (`marca/07-placas-publicitarias/v1/`)
+- [ ] Pasar el usuario de Instagram y la página/perfil de Facebook de Charly Moreno (para ponerlo como colaborador)
 - [ ] Vincular Google Drive en la cuenta de Metricool (para tomar los videos de las carpetas)
 - [ ] Confirmar desde qué sábado sale el vivo por RUIDO TV (y si hay programa el 26/12 y el 2/1)
 - [x] Carpetas en Drive `Ruido tv/Redes/` por red (con música: TikTok, IG, FB, X; sin música: YouTube)

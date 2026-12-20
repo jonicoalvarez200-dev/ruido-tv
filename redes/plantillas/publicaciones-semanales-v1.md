@@ -3,6 +3,10 @@
 Redes: **Instagram, TikTok, YouTube y Facebook**. Kick no se programa (solo KickBot en el chat).
 Lo que está entre corchetes se completa cada semana. **Nada se publica sin el "sí" del dueño.**
 
+## Regla fija: colaborador Charly Moreno (pedido del dueño, 2026-12-20)
+- **Instagram:** toda publicación de Sábado de Glorias (post, Reel) se sube con **Charly Moreno como colaborador** (`collaborators` en Metricool). Usuario: **[FALTA: usuario de Instagram de Charly]**. Él tiene que aceptar la invitación para que aparezca en su perfil. Las historias no admiten colaborador: se lo etiqueta con @.
+- **Facebook:** Metricool no tiene opción de colaborador para Facebook. Se lo **menciona con @** en el texto. Página o perfil: **[FALTA]**. Si se quiere colaboración real en Facebook, hay que hacerla a mano desde Meta Business Suite.
+
 Firma y hashtags base (todas las piezas):
 `Hacemos ruido. 🔊` · `#RuidoTV #SabadoDeGlorias #MusicaDelRecuerdo #Tucuman`
 
