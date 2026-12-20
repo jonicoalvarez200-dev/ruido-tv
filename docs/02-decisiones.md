@@ -23,3 +23,6 @@
 | 2026-12-20 | Clips para redes sin canciones con derechos (solo charla) | La música del recuerdo famosa no es libre en ninguna de las 4 redes | Reemplazada el mismo día (ver abajo) |
 | 2026-12-20 | Clips de redes: **con música** en TikTok, Instagram, Facebook y X (a futuro); **sin música solo en YouTube** | Decisión del dueño, que asume el riesgo (silenciado, bloqueo o advertencias de Meta/TikTok). Reemplaza la propuesta de clips sin música | Aprobada por el dueño |
 | 2026-12-20 | Carpeta de Drive `Ruido tv/Redes/` con una subcarpeta por red | Pedido del dueño; separa versiones con y sin música | Aprobada y creada |
+| 2026-12-20 | **Autorización permanente** para programar y publicar en IG, TikTok, YouTube y Facebook vía Metricool, sin pedir permiso cada vez | Dicho por el dueño: "Dejo autorizado siempre". Límites: se avisa lo programado; se consulta si gasta dinero/créditos o si es una pieza nueva | Aprobada por el dueño |
+| 2026-12-20 | Plantillas y calendario semanal v1 | Incluidos en la autorización permanente | Aprobados |
+| 2026-12-20 | Publicar directo con Metricool (no el modo "para revisión", que pide plan pago) | Costos mínimos | Aprobada |

@@ -38,11 +38,13 @@
 
 ## Etapa 7 — Automatización de redes (adelantada)
 - [x] Redes elegidas: Instagram, TikTok, YouTube y Facebook
-- [ ] Aprobar plantillas y calendario v1 (`redes/plantillas/publicaciones-semanales-v1.md`, `redes/calendario/semanal-v1.md`)
+- [x] Aprobar plantillas y calendario v1 (autorización permanente) (`redes/plantillas/publicaciones-semanales-v1.md`, `redes/calendario/semanal-v1.md`)
 - [x] Instagram, Facebook, TikTok y YouTube conectados en Metricool (2026-12-20)
 - [ ] Opcional: reconectar Instagram en vidIQ (sigue vencido como @pixelrescate_sos)
 - [ ] Renombrar TikTok e Instagram a RUIDO TV
-- [ ] Placas de anuncio semanal
+- [x] Placa de anuncio semanal v1 (`marca/07-placas-publicitarias/v1/`)
+- [ ] Vincular Google Drive en la cuenta de Metricool (para tomar los videos de las carpetas)
+- [ ] Confirmar desde qué sábado sale el vivo por RUIDO TV (y si hay programa el 26/12 y el 2/1)
 - [x] Carpetas en Drive `Ruido tv/Redes/` por red (con música: TikTok, IG, FB, X; sin música: YouTube)
 - [ ] Confirmar si Facebook pasa a ir CON música también en el vivo (hoy el vivo de FB va sin música)
 

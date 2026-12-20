@@ -41,3 +41,5 @@
 - Borradores v1: plantillas de textos (`redes/plantillas/publicaciones-semanales-v1.md`) y calendario semanal (`redes/calendario/semanal-v1.md`). **Esperando aprobación.** No se programó ni publicó nada.
 - Se creó en Google Drive la carpeta `Ruido tv/Redes/` con subcarpetas: grabaciones del vivo, TikTok, Instagram, Facebook, X (a futuro) —todas con música— y YouTube (sin música).
 - Comprobado: Metricool (marca "ruidotv") tiene conectadas Instagram @ruidotv_ok, Facebook, TikTok ruido_tv y YouTube @ruidotv_ok. En vidIQ, Instagram sigue vencido.
+- El dueño dejó autorización permanente para publicar en redes (registrada en `docs/02-decisiones.md`).
+- Placa de anuncio de Sábado de Glorias v1 (cuadrada y vertical) con generador por código: `marca/07-placas-publicitarias/v1/`.
