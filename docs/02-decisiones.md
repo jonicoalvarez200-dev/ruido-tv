@@ -26,4 +26,4 @@
 | 2026-12-20 | **Autorización permanente** para programar y publicar en IG, TikTok, YouTube y Facebook vía Metricool, sin pedir permiso cada vez | Dicho por el dueño: "Dejo autorizado siempre". Límites: se avisa lo programado; se consulta si gasta dinero/créditos o si es una pieza nueva | Aprobada por el dueño |
 | 2026-12-20 | Plantillas y calendario semanal v1 | Incluidos en la autorización permanente | Aprobados |
 | 2026-12-20 | Publicar directo con Metricool (no el modo "para revisión", que pide plan pago) | Costos mínimos | Aprobada |
-| 2026-12-20 | En Instagram y Facebook, Charly Moreno va siempre como colaborador | Pedido del dueño. En IG se hace con la opción de colaborador de Metricool; en FB Metricool no lo permite, se lo menciona con @ | Aprobada por el dueño; falta el usuario de Charly |
+| 2026-12-20 | En Instagram y Facebook, Charly Moreno va siempre como colaborador | Pedido del dueño. En IG se hace con la opción de colaborador de Metricool; en FB Metricool no lo permite, se lo menciona con @ | Aprobada por el dueño. IG: @charly_moreno86; falta su Facebook |
