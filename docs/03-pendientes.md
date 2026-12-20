@@ -39,7 +39,8 @@
 ## Etapa 7 — Automatización de redes (adelantada)
 - [x] Redes elegidas: Instagram, TikTok, YouTube y Facebook
 - [ ] Aprobar plantillas y calendario v1 (`redes/plantillas/publicaciones-semanales-v1.md`, `redes/calendario/semanal-v1.md`)
-- [ ] Conectar Instagram (vencido) y Facebook en Metricool
+- [x] Instagram, Facebook, TikTok y YouTube conectados en Metricool (2026-12-20)
+- [ ] Opcional: reconectar Instagram en vidIQ (sigue vencido como @pixelrescate_sos)
 - [ ] Renombrar TikTok e Instagram a RUIDO TV
 - [ ] Placas de anuncio semanal
 - [x] Carpetas en Drive `Ruido tv/Redes/` por red (con música: TikTok, IG, FB, X; sin música: YouTube)

@@ -35,7 +35,7 @@ Nombre sugerido de cada archivo: `AAAA-MM-DD_sabado-de-glorias_clip01.mp4`.
 \* Se eligen con el "mejor horario" de Metricool cuando haya datos reales de las cuentas.
 
 ## Qué hace falta antes de arrancar
-- [ ] Conectar **Instagram** y **Facebook** en Metricool (la conexión de Instagram está vencida; Facebook no está conectado).
+- [x] Las 4 redes conectadas en Metricool (comprobado 2026-12-20): Instagram @ruidotv_ok, Facebook, TikTok ruido_tv y YouTube @ruidotv_ok.
 - [ ] Renombrar TikTok e Instagram a RUIDO TV (hoy figuran como Pixel Rescate).
 - [ ] Placas del anuncio con la identidad v1 (propuesta pendiente).
 - [x] Carpetas de Drive creadas (`Ruido tv/Redes/`).
