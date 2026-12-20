@@ -42,7 +42,8 @@
 - [ ] Conectar Instagram (vencido) y Facebook en Metricool
 - [ ] Renombrar TikTok e Instagram a RUIDO TV
 - [ ] Placas de anuncio semanal
-- [ ] Definir dónde se sube la grabación de cada vivo para sacar clips
+- [x] Carpetas en Drive `Ruido tv/Redes/` por red (con música: TikTok, IG, FB, X; sin música: YouTube)
+- [ ] Confirmar si Facebook pasa a ir CON música también en el vivo (hoy el vivo de FB va sin música)
 
 ## Etapas 3 a 5 y 8 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

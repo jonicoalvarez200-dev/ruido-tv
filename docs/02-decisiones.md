@@ -20,4 +20,6 @@
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
 | 2026-12-20 | Redes a automatizar: Instagram, TikTok, YouTube y Facebook | Pedido del dueño | Aprobada por el dueño |
 | 2026-12-20 | Programar con Metricool en modo "para revisión" (nada sale sin aprobación) | Cumple la regla de aprobación previa y el plan gratis alcanza para empezar | Propuesta |
-| 2026-12-20 | Clips para redes sin canciones con derechos (solo charla) | La música del recuerdo famosa no es libre en ninguna de las 4 redes | Propuesta |
+| 2026-12-20 | Clips para redes sin canciones con derechos (solo charla) | La música del recuerdo famosa no es libre en ninguna de las 4 redes | Reemplazada el mismo día (ver abajo) |
+| 2026-12-20 | Clips de redes: **con música** en TikTok, Instagram, Facebook y X (a futuro); **sin música solo en YouTube** | Decisión del dueño, que asume el riesgo (silenciado, bloqueo o advertencias de Meta/TikTok). Reemplaza la propuesta de clips sin música | Aprobada por el dueño |
+| 2026-12-20 | Carpeta de Drive `Ruido tv/Redes/` con una subcarpeta por red | Pedido del dueño; separa versiones con y sin música | Aprobada y creada |

@@ -39,3 +39,4 @@
 - El dueño pidió automatizar las redes en **Instagram, TikTok, YouTube y Facebook**.
 - Revisión de conexiones: vidIQ publica en YouTube (@ruidotv_ok) y TikTok; Instagram tiene la conexión vencida; Facebook no está conectado. En Metricool (marca "pixelrescate_sos") hay TikTok y YouTube.
 - Borradores v1: plantillas de textos (`redes/plantillas/publicaciones-semanales-v1.md`) y calendario semanal (`redes/calendario/semanal-v1.md`). **Esperando aprobación.** No se programó ni publicó nada.
+- Se creó en Google Drive la carpeta `Ruido tv/Redes/` con subcarpetas: grabaciones del vivo, TikTok, Instagram, Facebook, X (a futuro) —todas con música— y YouTube (sin música).

@@ -34,7 +34,10 @@ Firma y hashtags base (todas las piezas):
 
 ## 4. Clip de la semana — lunes a miércoles
 **Formato:** vertical 1080x1920, 30 a 60 segundos, con subtítulos.
-**⚠️ Sin canciones con derechos:** solo charla, anécdotas, saludos, presentaciones.
+**Música (decisión del dueño, 2026-12-20):**
+- **TikTok, Instagram, Facebook (y X a futuro): CON música.** El dueño asume el riesgo.
+- **YouTube: SIN música.** Solo charla, anécdotas, saludos, presentaciones.
+Cada clip se exporta en dos versiones y se guarda en su carpeta de Drive (ver `redes/calendario/semanal-v1.md`).
 > [Frase gancho del clip]
 > Lo de este sábado en **Sábado de Glorias** 📻
 > Todos los sábados de 14 a 18 h en RUIDO TV.

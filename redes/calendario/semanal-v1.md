@@ -9,6 +9,19 @@ Textos: `redes/plantillas/publicaciones-semanales-v1.md`.
 3. Metricool publica a la hora indicada.
 4. El lunes, resumen de métricas reales de Metricool.
 
+## Carpetas en Google Drive (creadas 2026-12-20)
+Drive → `Ruido tv/Redes/`:
+| Carpeta | Qué va | Música |
+|---|---|---|
+| `00 Grabaciones del vivo (sin editar)` | La grabación completa de cada sábado | — |
+| `TikTok (con música)` | Clips para TikTok | Con música |
+| `Instagram (con música)` | Reels e historias | Con música |
+| `Facebook (con música)` | Reels e historias | Con música |
+| `X - Twitter (con música, a futuro)` | Cuando se sume X | Con música |
+| `YouTube (SIN música)` | Shorts y videos | **Sin música** |
+
+Nombre sugerido de cada archivo: `AAAA-MM-DD_sabado-de-glorias_clip01.mp4`.
+
 ## Semana tipo
 | Día | Hora | Qué | IG | TikTok | YouTube | Facebook |
 |---|---|---|---|---|---|---|
@@ -25,6 +38,7 @@ Textos: `redes/plantillas/publicaciones-semanales-v1.md`.
 - [ ] Conectar **Instagram** y **Facebook** en Metricool (la conexión de Instagram está vencida; Facebook no está conectado).
 - [ ] Renombrar TikTok e Instagram a RUIDO TV (hoy figuran como Pixel Rescate).
 - [ ] Placas del anuncio con la identidad v1 (propuesta pendiente).
-- [ ] Grabación de cada vivo subida a Google Drive para sacar los clips.
+- [x] Carpetas de Drive creadas (`Ruido tv/Redes/`).
+- [ ] Subir la grabación de cada vivo a `00 Grabaciones del vivo (sin editar)`.
 - [ ] Permiso de Carlos Moreno para usar su nombre e imagen en redes.
 - [ ] Link fijo del vivo (canal de YouTube @ruidotv_ok o el que se elija).
