@@ -18,3 +18,6 @@
 | 2026-12-05 | En pantalla el conductor figura como **"Charly Moreno"** | Pedido del dueño | Aprobada |
 | 2026-12-05 | Marcos animados como FONDO (video MP4) con las fuentes encima | Los MP4 no tienen transparencia y así funcionan en OBS y en TikTok LIVE Studio | Propuesta técnica |
 | 2026-12-05 | Layout TikTok: radio arriba, cámara al medio, espacio libre abajo | Pedido del dueño | Aprobada |
+| 2026-12-20 | Redes a automatizar: Instagram, TikTok, YouTube y Facebook | Pedido del dueño | Aprobada por el dueño |
+| 2026-12-20 | Programar con Metricool en modo "para revisión" (nada sale sin aprobación) | Cumple la regla de aprobación previa y el plan gratis alcanza para empezar | Propuesta |
+| 2026-12-20 | Clips para redes sin canciones con derechos (solo charla) | La música del recuerdo famosa no es libre en ninguna de las 4 redes | Propuesta |

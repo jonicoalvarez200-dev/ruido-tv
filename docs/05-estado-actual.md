@@ -38,6 +38,7 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - Avatar y banner de YouTube: `marca/05-redes-sociales/v1/`.
 - Textos de KickBot (3 mensajes programados + 5 comandos): `redes/plantillas/kickbot-v1.md`.
 - Publicaciones programadas pausadas (ver registro del 2026-12-05).
+- **Automatización (2026-12-20):** redes elegidas IG, TikTok, YouTube y Facebook. Plantillas y calendario v1 en revisión (`redes/`). Falta conectar IG y Facebook en Metricool.
 
 ## Pendientes principales
 1. Confirmar cómo llega el audio de LV7 (voz y música separadas o mezcladas), la velocidad de subida y la versión de OBS.

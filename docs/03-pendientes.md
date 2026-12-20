@@ -36,5 +36,13 @@
 - [ ] Probar los marcos v2 en OBS y en TikTok LIVE Studio (¿repite el video en bucle?)
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
-## Etapas 3 a 10
+## Etapa 7 — Automatización de redes (adelantada)
+- [x] Redes elegidas: Instagram, TikTok, YouTube y Facebook
+- [ ] Aprobar plantillas y calendario v1 (`redes/plantillas/publicaciones-semanales-v1.md`, `redes/calendario/semanal-v1.md`)
+- [ ] Conectar Instagram (vencido) y Facebook en Metricool
+- [ ] Renombrar TikTok e Instagram a RUIDO TV
+- [ ] Placas de anuncio semanal
+- [ ] Definir dónde se sube la grabación de cada vivo para sacar clips
+
+## Etapas 3 a 5 y 8 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

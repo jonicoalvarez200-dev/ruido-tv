@@ -34,3 +34,8 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-20 — Etapa 7: automatización de redes (propuesta)
+- El dueño pidió automatizar las redes en **Instagram, TikTok, YouTube y Facebook**.
+- Revisión de conexiones: vidIQ publica en YouTube (@ruidotv_ok) y TikTok; Instagram tiene la conexión vencida; Facebook no está conectado. En Metricool (marca "pixelrescate_sos") hay TikTok y YouTube.
+- Borradores v1: plantillas de textos (`redes/plantillas/publicaciones-semanales-v1.md`) y calendario semanal (`redes/calendario/semanal-v1.md`). **Esperando aprobación.** No se programó ni publicó nada.
