@@ -13,3 +13,8 @@ Video: v4 vertical (`contenido/clips/2026-12-13-fresa-salvaje/`). Publicado por 
 
 ## Textos
 Ver el chat del 2026-12-21; son los aprobados (sin el @ del crédito).
+
+## Enlaces (publicado, confirmado en Metricool)
+- Instagram: https://www.instagram.com/reel/DhNtvY-OoJ-/
+- Facebook: https://facebook.com/reel/1710905240585416
+- TikTok: https://www.tiktok.com/@ruido_tv/video/7721767468703796498
