@@ -29,3 +29,4 @@
 | 2026-12-20 | En Instagram y Facebook, Charly Moreno va siempre como colaborador | Pedido del dueño. En IG se hace con la opción de colaborador de Metricool; en FB Metricool no lo permite, se lo menciona con @ | Aprobada por el dueño. IG: @charly_moreno86; falta su Facebook |
 | 2026-12-21 | Facebook: el **vivo va sin música**; los **Reels van con música** | Confirmado por el dueño | Aprobada |
 | 2026-12-21 | Cada clip se edita en un chat aparte en 2 versiones: CON música (IG, TikTok, FB) y SIN música (YouTube, solo la historia) | Decisión del dueño | Aprobada. Guía de entrega: `redes/plantillas/entrega-de-clips-v1.md` |
+| 2026-12-21 | Publicación automática con **vidIQ** (gratis en IG, TikTok, FB y YouTube; X cobra créditos): Claude baja los clips de Drive, los sube a vidIQ y publica | Evita pagar la integración de Drive de Metricool y permite colaborador en IG. Metricool queda para métricas y como respaldo | Aprobada por el dueño |
