@@ -3,6 +3,7 @@
 Nombre: **RUIDO TV** (aprobado el 2026-12-05; ver `docs/02-decisiones.md`).
 Brief completo del dueño del proyecto: `docs/00-brief.md`. Leerlo antes de trabajar.
 **Estado actual y dónde está cada cosa (logos, marcos, OBS, redes): `docs/05-estado-actual.md`. Leerlo primero.**
+**Para publicar videos en redes (cuentas, pasos y reglas): `redes/como-publicar.md`.**
 
 ## Reglas de trabajo (obligatorias)
 1. **Aprobación previa.** Antes de cualquier cambio importante, diseño definitivo o publicación en redes: presentar la propuesta, explicar las decisiones y esperar el "sí".

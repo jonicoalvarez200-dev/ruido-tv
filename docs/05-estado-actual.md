@@ -33,6 +33,7 @@ Resumen para que cualquier chat nuevo arranque con todo el contexto. El detalle 
 - Diseño TikTok: radio arriba, cámara al medio, espacio libre abajo para los comentarios.
 
 ## Redes
+- **Cómo publicar (paso a paso, cuentas e IDs): `redes/como-publicar.md`.**
 - **Cuentas conectadas a vidIQ para publicar:** Instagram @ruidotv_ok, página de Facebook "Ruido Tv", TikTok @ruido_tv (en vidIQ figura como "Pixel Rescate") y YouTube "Ruido TV" (@ruidotv_ok).
 - **Kick: RadioTV_ok** (kick.com/RadioTV_ok, confirmado por el dueño el 2026-12-13). Las demás cuentas son las reutilizadas de Pixel Rescate.
 - Piezas de Kick (avatar 1080x1080, banner en línea 1200x134, banner fuera de línea 1200x675): `marca/05-redes-sociales/v1/kick/`.
