@@ -5,7 +5,7 @@ Lo que está entre corchetes se completa cada semana. **Nada se publica sin el "
 
 ## Regla fija: colaborador Charly Moreno (pedido del dueño, 2026-12-20)
 - **Instagram:** toda publicación de Sábado de Glorias (post, Reel) se sube con **Charly Moreno como colaborador** (`collaborators` en Metricool). Usuario: **@charly_moreno86** (confirmado por el dueño, 2026-12-20). Él tiene que aceptar la invitación para que aparezca en su perfil. Las historias no admiten colaborador: se lo etiqueta con @.
-- **Facebook:** Metricool no tiene opción de colaborador para Facebook. Se lo **menciona con @** en el texto. Página o perfil: **[FALTA]**. Si se quiere colaboración real en Facebook, hay que hacerla a mano desde Meta Business Suite.
+- **Facebook:** Metricool no tiene opción de colaborador para Facebook. Se lo **menciona con @** en el texto. Perfil: **Charly Moreno** (perfil personal, modo creador digital; confirmado por el dueño 2026-12-21). Ojo: desde una página, las herramientas de programación no suelen poder etiquetar perfiles personales; si la mención no queda enlazada, se lo etiqueta a mano después de publicar. Si se quiere colaboración real en Facebook, hay que hacerla a mano desde Meta Business Suite.
 
 Firma y hashtags base (todas las piezas):
 `Hacemos ruido. 🔊` · `#RuidoTV #SabadoDeGlorias #MusicaDelRecuerdo #Tucuman`

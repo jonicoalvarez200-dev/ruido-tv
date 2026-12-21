@@ -27,3 +27,4 @@
 | 2026-12-20 | Plantillas y calendario semanal v1 | Incluidos en la autorización permanente | Aprobados |
 | 2026-12-20 | Publicar directo con Metricool (no el modo "para revisión", que pide plan pago) | Costos mínimos | Aprobada |
 | 2026-12-20 | En Instagram y Facebook, Charly Moreno va siempre como colaborador | Pedido del dueño. En IG se hace con la opción de colaborador de Metricool; en FB Metricool no lo permite, se lo menciona con @ | Aprobada por el dueño. IG: @charly_moreno86; falta su Facebook |
+| 2026-12-21 | Facebook: el **vivo va sin música**; los **Reels van con música** | Confirmado por el dueño | Aprobada |

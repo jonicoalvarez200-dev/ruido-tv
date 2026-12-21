@@ -44,11 +44,11 @@
 - [ ] Renombrar TikTok e Instagram a RUIDO TV
 - [x] Placa de anuncio semanal v1 (`marca/07-placas-publicitarias/v1/`)
 - [x] Instagram de Charly Moreno: @charly_moreno86
-- [ ] Página o perfil de Facebook de Charly Moreno (para mencionarlo)
-- [ ] Vincular Google Drive en la cuenta de Metricool (para tomar los videos de las carpetas)
+- [x] Facebook de Charly Moreno: perfil personal "Charly Moreno" (creador digital)
+- [ ] Cómo llegan los videos a Metricool: la integración con Google Drive es de plan pago (Starter o superior). Decidir: pagar, o subir el video a mano en Metricool, o probar otra vía con el primer clip
 - [ ] Confirmar desde qué sábado sale el vivo por RUIDO TV (y si hay programa el 26/12 y el 2/1)
 - [x] Carpetas en Drive `Ruido tv/Redes/` por red (con música: TikTok, IG, FB, X; sin música: YouTube)
-- [ ] Confirmar si Facebook pasa a ir CON música también en el vivo (hoy el vivo de FB va sin música)
+- [x] Facebook: el vivo sigue SIN música; los Reels van CON música (confirmado 2026-12-21)
 
 ## Etapas 3 a 5 y 8 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)

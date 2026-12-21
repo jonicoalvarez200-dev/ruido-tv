@@ -45,3 +45,8 @@
 - Placa de anuncio de Sábado de Glorias v1 (cuadrada y vertical) con generador por código: `marca/07-placas-publicitarias/v1/`.
 - Regla nueva: Charly Moreno como colaborador en todas las publicaciones de IG y FB (ver plantillas).
 - Instagram de Charly Moreno confirmado: @charly_moreno86.
+
+## 2026-12-21
+- Facebook de Charly Moreno: perfil personal "Charly Moreno" (creador digital).
+- Confirmado: vivo de Facebook sin música; Reels de Facebook con música.
+- La integración de Google Drive en Metricool es de plan pago (Starter o superior, según la ayuda oficial). Queda por decidir cómo se suben los videos.
