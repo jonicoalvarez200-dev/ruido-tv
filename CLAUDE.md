@@ -14,7 +14,7 @@ Brief completo del dueño del proyecto: `docs/00-brief.md`. Leerlo antes de trab
    - `docs/03-pendientes.md` (qué falta)
    - `docs/04-versiones.md` (versiones de entregables)
 5. Escribir en español rioplatense (vos), claro y sin jerga técnica innecesaria.
-6. **Clips para redes:** cada vez que se entrega la versión final de un video, entregar también los textos para publicar (TikTok, Instagram, YouTube Shorts y Facebook) y guardarlos en `textos-redes.md`, en la carpeta del clip. Canal de Kick: **kick.com/RadioTV_ok**. **No etiquetar ni mencionar otras cuentas (@) en los textos ni en los videos:** eso lo agrega el dueño si quiere.
+6. **Clips para redes:** cada vez que se entrega la versión final de un video, entregar también los textos para publicar (TikTok, Instagram, YouTube Shorts y Facebook) y guardarlos en `textos-redes.md`, en la carpeta del clip. Canal de Kick: **kick.com/RadioTV_ok**. **Créditos y etiquetas:** ningún video, foto ni descripción lleva créditos, etiquetas ni menciones a otras cuentas (@). Los créditos van siempre en un texto aparte, `creditos.md` en la carpeta del clip, que se le pasa al dueño para que los agregue él a mano.
 
 ## Etapas (ver estado en docs/03-pendientes.md)
 1 Concepto y nombre · 2 Identidad visual · 3 UX · 4 Web · 5 Panel admin · 6 OBS y plataformas · 7 Automatización · 8 Comercial · 9 Pruebas y lanzamiento · 10 Expansión

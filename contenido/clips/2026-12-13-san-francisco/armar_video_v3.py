@@ -163,7 +163,6 @@ cd.rounded_rectangle((W/2 - 290, 1140, W/2 + 290, 1220), radius=40, fill=LIMA)
 cd.text((W/2, 1180), "SÁBADOS 14 A 18 H", font=font("Inter-ExtraBold.ttf", 40), fill=NEGRO, anchor="mm")
 cd.text((W/2, 1280), "También en LV7 Radio Tucumán", font=font("Inter-SemiBold.ttf", 36), fill="#BDBDBD", anchor="mm")
 cd.text((W/2, 1420), "Seguinos para más historias", font=font("Inter-ExtraBold.ttf", 40), fill=BLANCO, anchor="mm")
-cd.text((W/2, 1840), "Imágenes de archivo: edición de @franklafey", font=font("Inter-Regular.ttf", 26), fill="#6E6E6E", anchor="mm")
 card.save(f"{OUT}/placa.png")
 
 # ---------- video ----------

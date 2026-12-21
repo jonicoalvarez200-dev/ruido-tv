@@ -168,7 +168,6 @@ KICK_URL = "kick.com/RadioTV_ok"   # canal de Kick confirmado por el dueño
 f_k = font("ArchivoBlack-Regular.ttf", 50); kw = cd.textlength(KICK_URL, font=f_k)
 cd.rounded_rectangle((W/2 - kw/2 - 44, 1450, W/2 + kw/2 + 44, 1550), radius=50, fill="#53FC18")
 cd.text((W/2, 1500), KICK_URL, font=f_k, fill=NEGRO, anchor="mm")
-cd.text((W/2, 1840), "Imágenes de archivo: edición de @franklafey", font=font("Inter-Regular.ttf", 26), fill="#6E6E6E", anchor="mm")
 card.save(f"{OUT}/placa.png")
 
 # ---------- video ----------

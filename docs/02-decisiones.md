@@ -26,3 +26,4 @@
 | 2026-12-13 | El canal de Kick es **RadioTV_ok** (kick.com/RadioTV_ok) y va en las placas finales de los clips | Dato del dueño | Aprobada |
 | 2026-12-13 | Cada video final se entrega con sus textos para redes (`textos-redes.md` en la carpeta del clip) | Pedido del dueño | Aprobada, agregada a las reglas de `CLAUDE.md` |
 | 2026-12-21 | No etiquetar ni mencionar otras cuentas en textos ni videos | Pedido del dueño: las etiquetas las pone él | Aprobada, agregada a `CLAUDE.md` |
+| 2026-12-21 | Ningún video, foto ni descripción lleva créditos ni etiquetas; se entregan aparte en `creditos.md` | Pedido del dueño: los agrega él a mano | Aprobada, en `CLAUDE.md` |
