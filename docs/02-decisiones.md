@@ -30,3 +30,4 @@
 | 2026-12-21 | Facebook: el **vivo va sin música**; los **Reels van con música** | Confirmado por el dueño | Aprobada |
 | 2026-12-21 | Cada clip se edita en un chat aparte en 2 versiones: CON música (IG, TikTok, FB) y SIN música (YouTube, solo la historia) | Decisión del dueño | Aprobada. Guía de entrega: `redes/plantillas/entrega-de-clips-v1.md` |
 | 2026-12-21 | Publicación automática con **vidIQ** (gratis en IG, TikTok, FB y YouTube; X cobra créditos): Claude baja los clips de Drive, los sube a vidIQ y publica | Evita pagar la integración de Drive de Metricool y permite colaborador en IG. Metricool queda para métricas y como respaldo | Aprobada por el dueño |
+| 2026-12-21 | Ajustes fijos de publicación: TikTok público, con comentarios, y se acepta la confirmación de uso de música de TikTok; YouTube Shorts públicos; no hace falta poner créditos de origen en los clips | Pedido del dueño: no consultar estos ajustes en cada publicación | Aprobada por el dueño |

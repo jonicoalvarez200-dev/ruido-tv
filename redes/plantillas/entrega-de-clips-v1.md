@@ -30,3 +30,9 @@ La versión CON música es **un solo archivo** que sirve para las tres redes.
 - Si aparece algún invitado (para etiquetarlo)
 
 Con eso, el chat de redes arma los textos, pone a **@charly_moreno86** como colaborador en Instagram (y la mención en Facebook) y lo programa en Metricool.
+
+## Ajustes fijos al publicar (decisión del dueño, 2026-12-21)
+- TikTok: público, comentarios activados, confirmación de música aceptada.
+- YouTube: Short público.
+- Instagram: Reel con @charly_moreno86 como colaborador. Facebook: Reel en la página Ruido Tv.
+- Sin créditos de origen en el texto.
