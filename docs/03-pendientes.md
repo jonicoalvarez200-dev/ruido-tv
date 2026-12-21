@@ -41,7 +41,7 @@
 - [x] Aprobar plantillas y calendario v1 (autorización permanente) (`redes/plantillas/publicaciones-semanales-v1.md`, `redes/calendario/semanal-v1.md`)
 - [x] Instagram, Facebook, TikTok y YouTube conectados en Metricool (2026-12-20)
 - [x] Instagram @ruidotv_ok reconectado en vidIQ (2026-12-21)
-- [ ] Conectar la página de Facebook de RUIDO TV en vidIQ (dio error el primer intento)
+- [x] Página de Facebook "Ruido Tv" conectada en vidIQ (2026-12-21). Las 4 redes listas para publicar con vidIQ.
 - [ ] Renombrar TikTok e Instagram a RUIDO TV
 - [x] Placa de anuncio semanal v1 (`marca/07-placas-publicitarias/v1/`)
 - [x] Instagram de Charly Moreno: @charly_moreno86
