@@ -48,4 +48,5 @@
 ## 2026-12-21 — Publicación del clip de San Francisco
 - Con la aprobación del dueño, se publicó la v5 del clip "¿Cómo nació San Francisco?" desde vidIQ en Instagram (@ruidotv_ok), Facebook (página "Ruido Tv") y TikTok (público, con comentarios). En YouTube no se subió, por decisión del dueño.
 - Los textos usados son los de `contenido/clips/2026-12-13-san-francisco/textos-redes.md`.
+- Links: Instagram https://www.instagram.com/reel/DhMKfe8CUsb/ · Facebook https://www.facebook.com/reel/1221395873547510 · TikTok https://www.tiktok.com/@ruido_tv/video/7721543557609311508 (la cuenta de TikTok es @ruido_tv).
 
