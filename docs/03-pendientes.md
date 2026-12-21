@@ -44,5 +44,6 @@
 - [x] Sumarle la canción y el videoclip (v2)
 - [ ] Subir el MP4 final a Google Drive
 - [x] Sacar la marca de agua de TikTok (v3; queda un crédito chico a @franklafey en la placa)
-- [ ] Publicarlo (con aprobación previa). En YouTube y Facebook la canción puede tener reclamo de derechos
+- [x] Publicado en Instagram, Facebook y TikTok (2026-12-21). YouTube: no, por decisión del dueño
+- [ ] Revisar en unos días si Facebook le puso reclamo por la canción
 
