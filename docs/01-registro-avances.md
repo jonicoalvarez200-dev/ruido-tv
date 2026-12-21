@@ -34,3 +34,19 @@
 - Los teasers de "Ruido TV" siguen como borradores sin publicar.
 - YouTube: los remasters EP08 a EP14 ya estaban subidos a YouTube como privados con fecha de publicación (5 al 10/12). vidIQ no los puede cancelar sin créditos: hay que pasarlos a "Privado" sin fecha desde YouTube Studio.
 - Se creó `docs/05-estado-actual.md` (resumen para chats nuevos) y se enlazó desde `CLAUDE.md`.
+
+## 2026-12-13 — Clip para redes: Charly y "San Francisco"
+- Se armó un video resumen vertical 9:16 (86 s) con dos videos de Charly hablando de "San Francisco" (Scott McKenzie), tomados de Google Drive. Gancho, historia y cierre que lleva a la canción, con subtítulos y la marca RUIDO TV. Detalle y guion: `contenido/clips/2026-12-13-san-francisco/LEEME.md`.
+- De los "tres" videos, dos eran el mismo archivo duplicado; se usaron los dos distintos.
+- El MP4 no se subió al repositorio (es pesado). Falta sumarle la canción al final y publicarlo.
+- v2 del clip: se sumó el videoclip de "San Francisco" que mandó el dueño (imágenes de 1967 que entran mientras habla Charly, la canción desde "así nació San Francisco", final a pleno con la letra traducida) y la placa de RUIDO TV al cierre. 99 s.
+- v3 del clip (pedido del dueño): sin marcas ni sonido de TikTok, canción bajita en todo el video (en loop), fondo con el videoclip desenfocado y más imágenes de 1967 mientras habla Charly. 98 s.
+- v4 del clip: bajo la voz de Charly suena solo la música de la canción (se le sacó la voz de Scott McKenzie con demucs), más baja; al final entra la canción completa. Voz clara y sin la sensación de canciones encimadas.
+- v5 del clip: se agregó el canal de Kick (kick.com/RadioTV_ok, confirmado por el dueño; se había puesto por error el viejo Nico_Pompier) en la placa final. El dueño dio el visto bueno al resto.
+- Textos para publicar el clip de San Francisco (TikTok, Instagram, YouTube Shorts, Facebook): `contenido/clips/2026-12-13-san-francisco/textos-redes.md`.
+
+## 2026-12-21 — Publicación del clip de San Francisco
+- Con la aprobación del dueño, se publicó la v5 del clip "¿Cómo nació San Francisco?" desde vidIQ en Instagram (@ruidotv_ok), Facebook (página "Ruido Tv") y TikTok (público, con comentarios). En YouTube no se subió, por decisión del dueño.
+- Los textos usados son los de `contenido/clips/2026-12-13-san-francisco/textos-redes.md`.
+- Links: Instagram https://www.instagram.com/reel/DhMKfe8CUsb/ · Facebook https://www.facebook.com/reel/1221395873547510 · TikTok https://www.tiktok.com/@ruido_tv/video/7721543557609311508 (la cuenta de TikTok es @ruido_tv).
+- Guía para publicar en redes desde cualquier chat: `redes/como-publicar.md` (enlazada desde `CLAUDE.md` y `docs/05-estado-actual.md`).

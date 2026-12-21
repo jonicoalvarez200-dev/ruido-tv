@@ -38,3 +38,12 @@
 
 ## Etapas 3 a 10
 - [ ] Sin empezar (ver `CLAUDE.md`)
+
+## Clips de redes
+- [x] Clip "¿Cómo nació San Francisco?" terminado (v5)
+- [x] Sumarle la canción y el videoclip (v2)
+- [ ] Subir el MP4 final a Google Drive
+- [x] Sacar la marca de agua de TikTok (v3; queda un crédito chico a @franklafey en la placa)
+- [x] Publicado en Instagram, Facebook y TikTok (2026-12-21). YouTube: no, por decisión del dueño
+- [ ] Revisar en unos días si Facebook le puso reclamo por la canción
+- [ ] Sacar la mención a @franklafey de las descripciones ya publicadas (Instagram y Facebook se pueden editar; TikTok no permite editar la descripción)
