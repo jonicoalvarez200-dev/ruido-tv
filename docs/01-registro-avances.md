@@ -50,3 +50,4 @@
 - Facebook de Charly Moreno: perfil personal "Charly Moreno" (creador digital).
 - Confirmado: vivo de Facebook sin música; Reels de Facebook con música.
 - La integración de Google Drive en Metricool es de plan pago (Starter o superior, según la ayuda oficial). Queda por decidir cómo se suben los videos.
+- Guía para el chat que edita los clips: `redes/plantillas/entrega-de-clips-v1.md` (dos versiones, nombres de archivo, carpetas).

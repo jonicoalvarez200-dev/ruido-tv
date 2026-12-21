@@ -20,3 +20,4 @@
 | 2026-12-20 | Plantillas de publicaciones semanales | v1 | `redes/plantillas/publicaciones-semanales-v1.md` | En revisión |
 | 2026-12-20 | Calendario semanal de redes | v1 | `redes/calendario/semanal-v1.md` | En revisión |
 | 2026-12-20 | Placa de anuncio Sábado de Glorias (1080x1080 y 1080x1920) | v1 | `marca/07-placas-publicitarias/v1/` | Entregada para usar |
+| 2026-12-21 | Guía de entrega de clips | v1 | `redes/plantillas/entrega-de-clips-v1.md` | Entregada |
