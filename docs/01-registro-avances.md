@@ -40,3 +40,6 @@
 - v2 vertical para redes (1:22, 1080x1920) con título, subtítulos grandes, zócalo y placa final, a pedido del dueño. En revisión, no publicado.
 - v3: se sacó el dato de que el cantante "Santiago" grabó la canción en 1972 (no se encontró ninguna fuente que lo confirme) y se reemplazó por la explicación del título. 1:20. En revisión.
 - v4: el horario ahora dice "14 a 18 HS" en el pie y en la placa final.
+
+## 2026-12-21 — Publicación de "Fresa salvaje"
+- v4 publicado por Metricool en Instagram (@ruidotv_ok), Facebook (Ruido Tv) y TikTok (@ruido_tv), con textos aprobados por el dueño. Detalle: `redes/publicaciones/2026-12-21-fresa-salvaje.md`.

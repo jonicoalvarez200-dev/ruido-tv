@@ -37,7 +37,9 @@
 - [ ] Resto de escenas: Está sonando, Tanda, Problemas técnicos, Cierre
 
 ## Redes — clips
-- [ ] Revisar el video "Fresa salvaje" v1, definir en qué redes va y subir el MP4 a Drive
+- [x] Publicar "Fresa salvaje" (21/12, Instagram, Facebook y TikTok)
+- [ ] Poner el crédito @rockolavideobar en los comentarios de las 3 publicaciones
+- [ ] Subir el MP4 final a Drive
 - [x] Versión vertical corta para Reels/TikTok (v2, en revisión)
 
 - [ ] Preguntarle a Charly de dónde sacó el dato de "Santiago" (Fresa salvaje 1972)

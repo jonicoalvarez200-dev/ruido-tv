@@ -22,3 +22,6 @@
 | 2026-12-13 | Estilo de clips para redes: vertical 9:16, título fijo arriba, subtítulos grandes con la palabra activa en lima, zócalo y placa final con logo; menos de 1:30 | Formato que rinde en Reels, TikTok y Shorts | Propuesta, a confirmar por el dueño |
 | 2026-12-13 | En los clips para redes no van datos que no se puedan confirmar con una fuente | Regla "nada falso"; evita correcciones en comentarios | Aprobada por el dueño (caso "Santiago") |
 | 2026-12-13 | El horario se escribe "14 a 18 HS" | Pedido del dueño | Aprobada (aplicar también en marcos y piezas que digan "14 a 18 h") |
+| 2026-12-21 | Publicar "Fresa salvaje" también en Facebook, aunque tiene música con derechos | Decisión del dueño; asume el riesgo | Aprobada (excepción a la decisión del 2026-12-05) |
+| 2026-12-21 | Para RUIDO TV se usa la cuenta de TikTok @ruido_tv (por Metricool), no la de Pixel Rescate | Pedido del dueño | Aprobada |
+| 2026-12-21 | El crédito a la fuente del clip va en los comentarios, no en la descripción | Pedido del dueño | Aprobada |
