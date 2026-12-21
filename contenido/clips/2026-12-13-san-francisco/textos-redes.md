@@ -1,13 +1,11 @@
 # Textos para redes — "¿Cómo nació San Francisco?" (v5)
 
-Datos usados: solo lo que cuenta Charly en el video. Crédito de las imágenes de archivo: @franklafey.
+Datos usados: solo lo que cuenta Charly en el video. Sin etiquetas ni menciones a otras cuentas: las pone el dueño si quiere.
 
 ## TikTok
 La escribió en 20 minutos y se convirtió en el himno de una generación 🌼
 Charly Moreno te cuenta cómo nació "San Francisco" de Scott McKenzie.
 🎙️ Sábado de Glorias · sábados de 14 a 18 h · en vivo en Kick: RadioTV_ok
-Imágenes de archivo: @franklafey
-
 #SanFrancisco #ScottMcKenzie #MusicaDelRecuerdo #Hippies #1967 #SabadoDeGlorias #RuidoTV #Tucuman
 
 ## Instagram (Reels)
@@ -19,7 +17,6 @@ Charly Moreno lo cuenta en Sábado de Glorias 🎙️
 📻 Sábados de 14 a 18 h · también en LV7 Radio Tucumán
 🔴 En vivo en Kick: kick.com/RadioTV_ok
 
-Imágenes de archivo: @franklafey
 #SanFrancisco #ScottMcKenzie #MusicaDelRecuerdo #Hippies #FlowerPower #1967 #SabadoDeGlorias #RuidoTV #HacemosRuido #Tucuman
 
 ## YouTube Shorts
@@ -32,7 +29,6 @@ Sábado de Glorias · música del recuerdo · sábados de 14 a 18 h
 También en LV7 Radio Tucumán
 En vivo en Kick: https://kick.com/RadioTV_ok
 
-Imágenes de archivo: @franklafey
 #SanFrancisco #ScottMcKenzie #MusicaDelRecuerdo #RuidoTV
 
 ## Facebook
@@ -42,7 +38,6 @@ Charly Moreno nos cuenta la historia de "San Francisco", de Scott McKenzie, en S
 
 📻 Sábados de 14 a 18 h · también en LV7 Radio Tucumán
 🔴 En vivo en Kick: kick.com/RadioTV_ok
-Imágenes de archivo: @franklafey
 #SanFrancisco #MusicaDelRecuerdo #SabadoDeGlorias #RuidoTV
 
 ## Antes de publicar
