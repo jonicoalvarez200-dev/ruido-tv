@@ -28,3 +28,4 @@
 | 2026-12-21 | No etiquetar ni mencionar otras cuentas en textos ni videos | Pedido del dueño: las etiquetas las pone él | Aprobada, agregada a `CLAUDE.md` |
 | 2026-12-21 | Ningún video, foto ni descripción lleva créditos ni etiquetas; se entregan aparte en `creditos.md` | Pedido del dueño: los agrega él a mano | Aprobada, en `CLAUDE.md` |
 | 2026-12-22 | Los videos de calor atribuyen las alertas al SMN y solo las mediciones a la Estación Obispo Colombres; el pronóstico va como rango entre fuentes | La Estación no emite alertas y las fuentes no coinciden en la máxima | Propuesta, en revisión con los videos |
+| 2026-12-22 | Los videos de RUIDO TV y los de Bomberos no comparten formato: RUIDO TV va con estilo de informe realista | Pedido del dueño | Pedido aprobado; pieza v2 en revisión |

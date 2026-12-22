@@ -22,3 +22,10 @@ La web del SMN no se pudo abrir directo. La Estación Obispo Colombres aporta me
 - La alerta por tormentas vence la noche del martes 22: después hay que sacar esa escena.
 - El pronóstico puede cambiar: revisarlo el mismo día.
 - Los clips de personas, autos y animales son de archivo y lo dicen en pantalla ("Imágenes ilustrativas").
+
+## RUIDO TV v2 (22/12/2026)
+Pedido del dueño: que no se parezca al de Bomberos y que sea realista. Se rehízo como informe de 1:26: imagen satelital real de la provincia en 3D, guion, voz, tomas y música nuevos, sin placas de colores.
+- Mapa de calor: **estimación** propia a partir de 32 estaciones de la EEAOC (16 a 17 h), corregida por altura. Relieve exagerado 2,6 veces. En pantalla dice "Calor estimado".
+- Viclos 41,4°, Monte Toro 41,1° (17:00) y Casas Viejas 40,5° (17:15).
+- No nombra la alerta por tormentas del martes a la noche, así no vence enseguida.
+- Programas: `armado-ruido-v2/`.

@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><style>
+@font-face{font-family:AB;src:url(f/ArchivoBlack-Regular.ttf)}@font-face{font-family:I;font-weight:800;src:url(f/Inter-ExtraBold.ttf)}@font-face{font-family:I;font-weight:600;src:url(f/Inter-SemiBold.ttf)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#000;font:600 40px I;color:#fff}
+.f,.a{position:absolute}.f{inset:0;overflow:hidden}.im{position:absolute;width:1080px;height:1920px;object-fit:cover}canvas{position:absolute;left:0;top:0}
+#vg{background:radial-gradient(ellipse 75% 65% at 50% 45%,transparent 55%,rgba(0,0,0,.5)),linear-gradient(180deg,rgba(0,0,0,.5),transparent 16%,transparent 52%,rgba(0,0,0,.55) 74%,rgba(0,0,0,.82))}
+.g{filter:contrast(1.07) saturate(.9)}
+.lt{left:70px}.lt i{display:block;height:6px;background:#D7FF1F;margin-bottom:22px}.lt b{display:block;font:400 78px/1.02 AB;letter-spacing:-.015em;text-shadow:0 4px 24px rgba(0,0,0,.55)}.lt span{display:block;margin-top:14px;font-size:38px;opacity:.95;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+#cap{left:70px;right:110px;top:1400px;font:600 54px/1.28 I;text-shadow:0 2px 14px rgba(0,0,0,.9),0 0 3px rgba(0,0,0,.8);text-wrap:balance}
+.st{transform:translate(-50%,-100%);text-align:center;white-space:nowrap;text-shadow:0 2px 12px rgba(0,0,0,.9)}.st b{display:block;font:400 104px/1 AB}.st span{font-size:36px}.st i{display:block;width:4px;height:110px;margin:12px auto 0;background:linear-gradient(#fff,rgba(255,255,255,.25))}
+</style><body><div id="A" class="f g"></div><div id="B" class="f g"></div><div id="vg" class="f"></div><div id="lay" class="f"></div><div id="cap" class="a"></div>
+<img id="lg" src="ruido.png" class="a" style="left:54px;top:64px;width:210px;opacity:.95"><div id="nt" class="a" style="right:64px;top:92px;font-size:26px;text-shadow:0 1px 6px #000"></div>
+<script type="importmap">{"imports":{"three":"./three/package/build/three.module.js"}}</script>
+<script type="module">
+import * as T from 'three';
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),io=x=>{x=cl(x);return x*x*x*(x*(6*x-15)+10)},ez=x=>1-(1-cl(x))**3;
+const D=86,X=.36;let W,CH=[],S=[],L=[],V=[],ST=[],geo,ren,scn,cam,heat,line,FX={};
+const nz=s=>s.normalize('NFD').replace(/[^a-zA-Z0-9]/g,'').toLowerCase(),at=(i,w,n=0)=>{const f=W.filter(x=>x[3]==i&&nz(x[0]).startsWith(w));if(!f[n])throw Error('cue '+i+w);return f[n][1]};
+const J=u=>fetch(u).then(r=>r.json());
+function add(h,a,b,st,cls='',k={}){const d=document.createElement('div');d.className='a '+cls;d.style.cssText=st;d.innerHTML=h;$('lay').append(d);L.push({d,a,b,...k})}
+const lt=(b,s,a,z,y=1130,fs=78)=>add(`<i></i><b style="font-size:${fs}px">${b}</b>${s?`<span>${s}</span>`:''}`,a,z,`top:${y}px`,'lt',{lt:1});
+async function init(){
+ W=await J('w_r2.json');for(const f of ['80px AB','600 40px I','800 40px I'])await document.fonts.load(f);
+ for(let i=0;i<8;i++)S.push(W.find(x=>x[3]==i)[1]);S[0]=0;S.push(D);const s=S.map((x,i)=>i&&i<8?x-.35:x);
+ // 3D
+ const dem=await J('dem.json');geo=await J('geo3.json');const {w,h,gw,gh,e}=dem,K=10/w,Z=e=>e/136*K*2.6; // exageración vertical 2,6
+ const ht=(x,y)=>{const i=cl(x/4,0,gw-1.01),j=cl(y/4,0,gh-1.01),a=i|0,b=j|0,u=i-a,v=j-b;return Z((e[b*gw+a]*(1-u)+e[b*gw+a+1]*u)*(1-v)+(e[(b+1)*gw+a]*(1-u)+e[(b+1)*gw+a+1]*u)*v)};
+ const P=(x,y,up=0)=>new T.Vector3((x-w/2)*K,ht(x,y)+up,(y-h/2)*K);
+ ren=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});ren.setSize(1080,1920);ren.outputColorSpace=T.SRGBColorSpace;scn=new T.Scene();scn.background=new T.Color(0x0b0f14);scn.fog=new T.Fog(0x9fb0bd,6,17);
+ cam=new T.PerspectiveCamera(38,1080/1920,.01,60);
+ const g=new T.PlaneGeometry(10,10*h/w,gw-1,gh-1);g.rotateX(-Math.PI/2);const p=g.attributes.position;for(let i=0;i<p.count;i++)p.setY(i,Z(e[i]));g.computeVertexNormals();
+ const tx=u=>new T.TextureLoader().loadAsync(u).then(t=>{t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t});
+ const mk=(t,o={})=>new T.Mesh(g,new T.MeshLambertMaterial({map:t,...o}));
+ const base=mk(await tx('sat3d.jpg')),out=mk(await tx('out.png'),{transparent:true,polygonOffset:true,polygonOffsetFactor:-1});heat=mk(await tx('heat.png'),{transparent:true,polygonOffset:true,polygonOffsetFactor:-2,depthWrite:false});out.material.depthWrite=false;FX.out=out;out.renderOrder=1;heat.renderOrder=2;
+ scn.add(base,out,heat,new T.AmbientLight(0xffffff,1.5));const sun=new T.DirectionalLight(0xfff0d8,2.6);sun.position.set(-5,5,-4);scn.add(sun);
+ const pts=[];geo.line.forEach((q,i)=>{const n=geo.line[(i+1)%geo.line.length],m=Math.ceil(Math.hypot(n[0]-q[0],n[1]-q[1])/6);for(let k=0;k<m;k++)pts.push(P(q[0]+(n[0]-q[0])*k/m,q[1]+(n[1]-q[1])*k/m,.012))});pts.push(pts[0].clone());
+ const tube=new T.TubeGeometry(new T.CatmullRomCurve3(pts,true),pts.length*2,.009,5,true);line=new T.Mesh(tube,new T.MeshBasicMaterial({color:0xffffff,fog:false}));scn.add(line);
+ // camara: [t, destino(x,y px), distancia, inclinacion°, giro°]
+ const v=geo.e.find(q=>q.n=='Viclos'),m=geo.e.find(q=>q.n=='Monte Toro'),c=geo.e.find(q=>q.n=='Casas Viejas'),t1=at(1,'viclos'),t2=at(1,'monte'),t3=at(1,'casas'),t4=at(1,'son');
+ FX.cam=[[2.6,1010,1080,17,2,0],[8.6,1010,1140,10.5,40,-14],[t1+.5,v.x-60,v.y+40,4.6,56,-24],[t2-.4,v.x-60,v.y+40,4.2,57,-18],[t2+1.1,m.x,m.y,4.3,55,10],[t3-.4,m.x,m.y,4,56,15],[t3+1.1,c.x,c.y-30,4.1,54,24],[t4,c.x,c.y-30,3.9,54,28],[t4+3,1020,1150,11.5,38,-8],[25.5,1020,1150,11.2,38,4]];FX.P=P;FX.h=at(0,'eso');
+ for(const [q,a,z] of [[v,t1+.5,t2-.1],[m,t2+.8,t3-.1],[c,t3+.8,t4+.2]])add(`<b>${q.t.toFixed(1).replace('.',',')}°</b><span>${q.n} · ${q.dep}</span><i></i>`,a,z,'','st',{pin:P(q.x,q.y,.02)});
+ const top=geo.e;
+ V=[ // fondos
+ {u:'c/bici',a:0,n:75,z:[1.02,1.1]},{u:'3d',a:2.6},
+ {u:'p0.jpg',a:s[2],pan:[20,42],z:[1.05,1.05]},{u:'p0.jpg',a:at(2,'jueves')-.3,pan:[62,78],z:[1.12,1.12],dk:.72},{u:'c/lluvia',a:at(2,'sabado')-.3,n:140,z:[1,1.05]},
+ {u:'c/ruta',a:s[3],n:150,fx:'sepia(.55) saturate(1.5) brightness(1.1)',z:[1,1.05]},{u:'c/obra',a:at(3,'trabaja')-.9,n:170,z:[1,1.06]},{u:'c/sudor',a:at(3,'entrena')-.9,n:220,z:[1,1.05]},{u:'c/ventana',a:at(3,'persona')-.4,n:200,z:[1.02,1.1]},
+ {u:'c/gorro',a:s[4],n:150,z:[1,1.05]},{u:'c/atleta',a:at(4,'frena')-.8,n:200,z:[1,1.06]},
+ {u:'c/frente',a:s[5],n:250,z:[1,1.08]},{u:'c/fono',a:at(5,'llama')-.35,n:75,z:[1,1.06],slow:.75},{u:'c/cara',a:at(5,'mientras')-.3,n:200,z:[1,1.08]},
+ {u:'sat_sm.jpg',a:s[6],z:[2.1,1.15],pos:'62% 50%'},{u:'p1.jpg',a:at(6,'golpeale')-.3,z:[1.04,1.14],pos:'50% 50%'},{u:'p0.jpg',a:s[7]-.05,pan:[45,52],z:[1.05,1.05],dk:.3,bl:8}];
+ lt('41 grados','Tucumán, martes 22 de diciembre, 17 h',.35,4.1,1090,124);
+ add('<div style="display:flex;align-items:center;gap:16px;font-size:30px"><span>18°</span><div style="width:420px;height:16px;border-radius:8px;background:linear-gradient(90deg,#285aaa,#469696 43%,#e6c846 64%,#ff961e 77%,#fa5014 85%,#e11414 94%,#960028)"></div><span>41°</span></div><div style="font-size:28px;margin-top:12px;opacity:.9">Calor estimado con las mediciones de 32 estaciones · 16 a 17 h</div>',5.6,s[2],'left:70px;top:1262px;text-shadow:0 1px 8px #000');
+ lt('Estaciones de la<br>Obispo Colombres','',t4+.3,s[2],1040,64);
+ lt('Miércoles<br>37 a 41°','Máxima prevista en San Miguel de Tucumán',at(2,'miercoles')-.2,at(2,'jueves')-.35,1040,112);
+ lt('Jueves<br>34 a 36°','Nochebuena · máxima prevista',at(2,'jueves')-.1,at(2,'sabado')-.35,1040,112);
+ lt('Sábado<br>26°','Con lluvia · el pronóstico puede cambiar',at(2,'sabado')-.1,s[3]-.05,1040,112);
+ lt('El cuerpo avisa','Sed · mareos · dolor de cabeza',s[4]+.5,at(4,'frena')-.85);
+ lt('Sombra y agua','Frená apenas te sientas mal',at(4,'frena')-.3,s[5]-.05);
+ lt('Golpe de calor','Confusión · desmayo · piel ardiendo',s[5]+.5,at(5,'llama')-.4);
+ lt('107','Emergencias médicas · Tucumán',at(5,'llama')-.1,at(5,'mientras')-.35,1010,210);
+ lt('Mientras llega la ayuda','Agua fresca · paños mojados · aire',at(5,'mientras'),s[6]-.05,1130,66);
+ lt('San Miguel de Tucumán','Imagen satelital de archivo',s[6]+.4,at(6,'golpeale')-.35,1130,64);
+ add('<img src="ruido.png" style="width:760px;display:block;margin:0 auto 40px"><div style="font:400 66px AB;color:#D7FF1F">Hacemos ruido.</div><div style="margin-top:70px;font-size:40px">En vivo en Kick<br><b style="font-weight:800;font-size:48px">kick.com/RadioTV_ok</b></div>',s[7]+.2,D+9,'left:0;right:0;top:620px;text-align:center');
+ let q=[];const fl=()=>{q.length&&CH.push(q);q=[]};W.forEach(x=>{if(x[3]==7)return;const n=q.reduce((a,y)=>a+y[0].length+1,0);if(q.length&&(q[0][3]!=x[3]||n+x[0].length>52||/[.:?]$/.test(q.at(-1)[0])||(n>26&&/,$/.test(q.at(-1)[0]))))fl();q.push(x)});fl();
+ for(const id of 'AB'){const i=document.createElement('img');i.className='im';$(id).append(i)}
+ $('A').append(ren.domElement);await Promise.all([...document.images].filter(i=>i.src).map(i=>i.decode()));document.title='ok'}
+function draw3(t){const c=FX.cam;let k=c.findLastIndex(x=>x[0]<=t);k=cl(k,0,c.length-2);const a=c[k],b=c[k+1],u=io((t-a[0])/(b[0]-a[0])),q=a.map((x,i)=>x+(b[i]-x)*u),o=FX.P(q[1],q[2]);
+ if(Math.abs(b[3]-a[3])<1&&b[0]-a[0]<1.6)q[3]+=1.6*Math.sin(Math.PI*u);
+ const f=q[4]*Math.PI/180,g=q[5]*Math.PI/180;o.y*=.6;cam.position.set(o.x+q[3]*Math.sin(f)*Math.sin(g),o.y+q[3]*Math.cos(f),o.z+q[3]*Math.sin(f)*Math.cos(g));cam.lookAt(o);cam.setViewOffset(1080,1920,0,150,1080,1920);scn.fog.near=q[3]*1.15;scn.fog.far=q[3]*3+4;
+ const s=ez((t-4.6)/1.4);heat.material.opacity=s;FX.out.material.opacity=ez((t-3.8)/1);line.scale.y=1;line.geometry.setDrawRange(0,Math.floor(line.geometry.index.count*io((t-3.1)/1.8)/3)*3);ren.render(scn,cam)}
+async function paint(id,b,t,end){const im=$(id).querySelector('img'),cv=$(id).querySelector('canvas'),d=b.u=='3d';
+ if(d&&!cv)$(id).append(ren.domElement);const c2=$(id).querySelector('canvas');if(c2)c2.style.display=d?'':'none';im.style.display=d?'none':'';if(d)return draw3(t);
+ let u=b.u,q=t-b.a;if(b.n){const p=2*b.n-2;let f=Math.floor(q*25*(b.slow||1)+1e-3)%p;if(f>=b.n)f=p-f;u+=`/${String(f+1).padStart(4,'0')}.jpg`}
+ if(im.dataset.u!=u){im.dataset.u=u;im.src=u;await im.decode()}const e=cl(q/(end-b.a+X));im.style.objectPosition=b.pan?`${b.pan[0]+(b.pan[1]-b.pan[0])*e}% 50%`:b.pos||'50% 50%';im.style.transform=`scale(${b.z[0]+(b.z[1]-b.z[0])*e})`;im.style.filter=b.dk?`brightness(${b.dk}) blur(${b.bl||0}px)`:b.fx||''}
+window.frame=async t=>{const k=V.findLastIndex(b=>b.a<=t+1e-6),b=V[k],e=V[k+1]?.a??D,x=(t-b.a)/X;
+ if(k&&x<1){await paint('A',V[k-1],t,b.a);await paint('B',b,t,e);$('B').style.opacity=io(x)}else{await paint('A',b,t,e);$('B').style.opacity=0}
+ $('nt').textContent=b.u[0]=='c'?'Imágenes ilustrativas':/^p/.test(b.u)&&t<S[7]-.4?'Tucumán · foto de archivo':'';
+ $('lg').style.opacity=t<S[7]-.35?.95:0;
+ for(const o of L){const i=ez((t-o.a)/.55),f=1-cl((t-o.b+.25)/.25),v=t>=o.a&&t<o.b;o.d.style.visibility=v?'visible':'hidden';if(!v)continue;o.d.style.opacity=i*f;
+  if(o.lt){o.d.children[0].style.width=130*i+'px';o.d.children[1].style.transform=`translateY(${26*(1-i)}px)`}
+  if(o.pin){const p=o.pin.clone().project(cam);o.d.style.left=(p.x+1)*540+'px';o.d.style.top=(1-p.y)*960+'px'}}
+ const c=CH.findLast(g=>g[0][1]<=t+.08),n=CH[CH.indexOf(c)+1];let end=c?Math.min(c.at(-1)[2]+.7,n?n[0][1]-.08:1e9):0;$('cap').textContent=c&&t<end?c.map(w=>w[0]).join(' '):'';$('cap').style.opacity=c?ez((t-c[0][1]+.1)/.2):0;
+ document.body.style.filter=t>D-.5?`brightness(${cl((D-t)/.5)})`:''};
+init().catch(e=>{document.title='ERR '+e.stack});
+</script></body></html>

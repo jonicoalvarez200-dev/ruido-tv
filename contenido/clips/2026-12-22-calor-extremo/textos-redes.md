@@ -1,39 +1,45 @@
 # Textos para redes — Calor extremo en Tucumán (22/12/2026)
 
-**BORRADOR, sin publicar.** La alerta por tormentas vale solo para el **martes 22 a la noche**: si se publica después, sacar esa línea (y la escena del video).
+**BORRADOR, sin publicar.** En el video de Bomberos, la alerta por tormentas vale solo para el **martes 22 a la noche**: si se publica después, sacar esa escena del video.
 
-## Video RUIDO TV
+## Video RUIDO TV (v2, informe realista)
 
 ### TikTok
-🔥 Calor extremo en Tucumán: la sensación térmica llegó a 48°. Cómo sigue la semana y cómo reconocer un golpe de calor. Si alguien se confunde o se desmaya, llamá al 107. Compartilo con quien trabaja al sol.
-#Tucumán #Calor #AlertaAmarilla #GolpeDeCalor
+🌡️ 41,4° este martes a las 17 en Viclos, Leales. Así se ve el calor en Tucumán desde el satélite, y esto es lo que viene. Si alguien se confunde o se desmaya, llamá al 107.
+#Tucumán #Calor #OlaDeCalor #GolpeDeCalor
 
 ### Instagram
-🔥 CALOR EXTREMO EN TUCUMÁN
+🌡️ TUCUMÁN, 41 GRADOS
 
-📍 Alerta amarilla por calor del Servicio Meteorológico Nacional.
-🌡️ Miércoles 23: máxima de entre 37 y 41°.
-⛈️ Martes 22 a la noche: alerta amarilla por tormentas.
+Este martes a las 5 de la tarde, las estaciones de la Obispo Colombres marcaban:
+📍 Viclos (Leales): 41,4°
+📍 Monte Toro (Graneros): 41,1°
+📍 Casas Viejas (La Cocha): 40,5°
 
-💧 Un vaso de agua por hora, aunque no tengas sed.
-☀️ Evitá el sol de 11 a 17.
-🚗 Nunca dejes a nadie en un auto cerrado. Tampoco a tu mascota.
+Lo que viene en la capital:
+Miércoles: 37 a 41°
+Jueves: 34 a 36°
+Sábado: lluvia y cerca de 26°
 
-🚨 Confusión, desmayo o piel muy caliente: es una emergencia. Llamá al 107.
+🚨 Confusión, desmayo o piel ardiendo puede ser un golpe de calor. Llamá al 107 y, mientras llega la ayuda, enfriá a la persona con agua fresca, paños mojados y aire.
 
-Guardalo y mandáselo a alguien que lo necesite.
-Seguinos en vivo en Kick: kick.com/RadioTV_ok
+Hoy hacé algo simple: golpeale la puerta a tu vecino y preguntale si está bien.
 
-#Tucumán #Calor #AlertaAmarilla #GolpeDeCalor #RuidoTV
+En vivo en Kick: kick.com/RadioTV_ok
+
+#Tucumán #Calor #OlaDeCalor #GolpeDeCalor #RuidoTV
 
 ### YouTube Shorts
-**Título:** Calor extremo en Tucumán: cómo sigue y cómo cuidarte
-**Descripción:** Alerta amarilla por calor, pronóstico para los próximos días y qué hacer ante un golpe de calor. Emergencias médicas: 107. En vivo en Kick: kick.com/RadioTV_ok
+**Título:** 41 grados en Tucumán: el calor visto desde el satélite
+**Descripción:** Las temperaturas de este martes, cómo sigue la semana y qué hacer ante un golpe de calor. Emergencias médicas: 107. En vivo en Kick: kick.com/RadioTV_ok
 #Tucumán #Calor #Shorts
 
 ### Facebook
-🔥 La sensación térmica llegó a 48° en San Miguel de Tucumán. Te contamos cómo siguen estos días y cómo cuidarte vos y tu familia. Prestá atención a bebés, personas mayores y personas con enfermedades crónicas. Ante confusión o desmayo, llamá al 107. Compartilo con tus vecinos.
-Seguinos en vivo: kick.com/RadioTV_ok
+🌡️ Más de 41 grados este martes a la tarde en Leales y Graneros. Te mostramos el mapa del calor en la provincia, cómo sigue la semana y qué hacer si alguien tiene un golpe de calor (107).
+
+Y un pedido: golpeale la puerta a tu vecino mayor y preguntale si tiene agua y si está bien.
+
+En vivo en Kick: kick.com/RadioTV_ok
 #Tucumán #Calor #GolpeDeCalor
 
 ## Video Bomberos Voluntarios de Yerba Buena

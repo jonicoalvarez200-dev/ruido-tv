@@ -24,3 +24,4 @@
 | 2026-12-13 | Clip vertical "¿Cómo nació San Francisco?" con Kick en la placa final | v5 | `contenido/clips/2026-12-13-san-francisco/` (MP4 fuera del repo) | Final, falta subir a Drive y publicar |
 | 2026-12-21 | Clip "¿Cómo nació San Francisco?" | v5 | Instagram, Facebook y TikTok | Publicado |
 | 2026-12-22 | Videos verticales "Calor extremo en Tucumán": versión RUIDO TV y versión Bomberos Voluntarios de Yerba Buena | v1 | `contenido/clips/2026-12-22-calor-extremo/` (MP4 fuera del repo) | Borrador, en revisión |
+| 2026-12-22 | Video "Calor extremo", RUIDO TV, informe realista con satélite 3D | v2 | `contenido/clips/2026-12-22-calor-extremo/` (MP4 fuera del repo) | Borrador, en revisión; reemplaza al v1 |

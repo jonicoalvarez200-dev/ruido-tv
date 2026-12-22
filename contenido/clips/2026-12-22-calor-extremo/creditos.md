@@ -16,3 +16,11 @@ Gökhan Ünlü (sol), Joerg Hartmann (ventilador), joshua sanchez (nubes), Timur
 
 ## Voz
 Voces artificiales (Google Gemini).
+
+---
+# Créditos del video RUIDO TV v2 (reemplaza al v1)
+- Música: "Echoes of Time v2" — Kevin MacLeod (incompetech.com), CC BY 4.0
+- Imágenes satelitales: Sentinel-2 cloudless (s2maps.eu) de EOX IT Services GmbH, con datos Copernicus Sentinel modificados 2016 y 2017, CC BY 4.0
+- Relieve: Terrain Tiles (Mapzen / AWS)
+- Fotos de Tucumán: aeropuertotucuman.blogspot.com.ar (CC BY-SA 4.0) y Fulviusbsas (CC BY-SA 3.0), Wikimedia Commons
+- Videos ilustrativos (Pexels, optativo): Alex Moliski, Anna Lupa, Altaf Shah, Ümit Tektaş, Julia Larson, cottonbro studio, Katya Wolf, Anna Shvets, Yaroslav Shuraev, MART PRODUCTION, RDNE Stock project
