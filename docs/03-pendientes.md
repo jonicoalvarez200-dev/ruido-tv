@@ -47,3 +47,8 @@
 - [x] Publicado en Instagram, Facebook y TikTok (2026-12-21). YouTube: no, por decisión del dueño
 - [ ] Revisar en unos días si Facebook le puso reclamo por la canción
 - [ ] Sacar la mención a @franklafey de las descripciones ya publicadas (Instagram y Facebook se pueden editar; TikTok no permite editar la descripción)
+
+## Videos de calor extremo (2026-12-22)
+- [ ] Que el dueño revise y apruebe los 2 videos (incluida la voz artificial)
+- [ ] Confirmar el WhatsApp de Bomberos: +54 9 381 202-1800
+- [ ] Si se publican después del martes 22 a la noche: sacar la escena de tormentas y actualizar el pronóstico

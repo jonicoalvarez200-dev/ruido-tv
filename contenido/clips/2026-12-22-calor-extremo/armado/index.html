@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><style>
+@font-face{font-family:AB;src:url(f/ArchivoBlack-Regular.ttf)}@font-face{font-family:IB;src:url(f/InterDisplay-Black.otf)}
+@font-face{font-family:I;font-weight:800;src:url(f/Inter-ExtraBold.ttf)}@font-face{font-family:I;font-weight:600;src:url(f/Inter-SemiBold.ttf)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#0A0A0A;font-family:I;font-weight:800;color:#fff}
+#s,.full{position:absolute;inset:0;overflow:hidden}.abs{position:absolute}
+body.ruido{--t:AB;--p:#0A0A0A;--ac:#D7FF1F;--al:#FF3B8B;--alt:#fff;--hi:#D7FF1F}
+body.bomberos{--t:IB;--p:#D62828;--ac:#FFD60A;--al:#D62828;--alt:#fff;--hi:#FFD60A}
+.T{font-family:var(--t);letter-spacing:-.01em;line-height:1}
+.pl{background:var(--p);border-radius:30px;padding:30px 44px 32px 56px;box-shadow:0 14px 34px rgba(0,0,0,.45);overflow:hidden}
+.pl:before{content:'';position:absolute;left:0;top:0;bottom:0;width:18px;background:var(--ac)}
+.pl small{display:block;font:800 38px I;color:var(--ac);margin-bottom:12px}.pl b{display:block;font:400 84px/1 var(--t)}
+.chip{background:var(--p);border-radius:26px;padding:24px 34px;font:800 50px/1.1 I;display:flex;align-items:center;gap:24px;box-shadow:0 10px 26px rgba(0,0,0,.4)}
+.chip i{width:20px;height:58px;border-radius:8px;background:var(--ac);flex:none}
+.dark{background:linear-gradient(180deg,rgba(0,0,0,.62),rgba(0,0,0,.12) 24%,rgba(0,0,0,.1) 55%,rgba(0,0,0,.72) 82%,rgba(0,0,0,.8))}
+.cap{position:absolute;left:50px;right:50px;top:1390px;text-wrap:balance;text-align:center;font:400 82px/1.16 var(--t);-webkit-text-stroke:18px #000;paint-order:stroke fill;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5))}
+.cap span{display:inline-block;margin:0 11px}.cap .on{color:var(--hi)}
+.pin{position:absolute;transform:translate(-50%,-50%);font:400 34px var(--t);color:#111;background:#ffb02e;border-radius:20px;padding:4px 12px;border:3px solid #fff}
+</style><body><div id="s">
+<div id="bgw" class="full"><img id="bg" class="abs" style="width:1080px;height:1920px;object-fit:cover"></div>
+<div id="mapw" class="full" style="background:#14100c"><div id="map" class="abs" style="left:0;top:0;transform-origin:0 0"></div></div>
+<div id="heat" class="full"></div><div class="full dark" id="dk"></div><div id="lay" class="full"></div>
+<div id="cap" class="cap"></div><div id="hd" class="full"></div><div id="ilu" class="abs" style="left:0;right:0;top:1322px;text-align:center;font:600 26px I;opacity:.85;text-shadow:0 1px 6px #000"></div><div id="flash" class="full" style="background:#fff"></div>
+<div id="bar" class="abs" style="left:0;top:0;height:12px;background:var(--ac)"></div></div>
+<script>
+const Q=new URLSearchParams(location.search),B=Q.get('b')||'ruido',R=B=='ruido';document.body.className=B;
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>1-(1-cl(x))**3,io=x=>{x=cl(x);return x*x*(3-2*x)},bk=x=>{x=cl(x);return 1+2.7*(x-1)**3+1.7*(x-1)**2};
+let W,M,SG=[],DUR,L=[],BG=[],CH=[],PINS=[];
+const nz=s=>s.normalize('NFD').replace(/[^a-zA-Z0-9]/g,'').toLowerCase();
+const at=(i,w,n=0)=>{const f=W.filter(x=>x[3]==i&&nz(x[0]).startsWith(w));if(!f[n])throw Error('cue '+i+w);return f[n][1]};
+function el(html,a,b,an='up',st='',cls=''){const d=document.createElement('div');d.className='abs '+cls;d.style.cssText=st;d.innerHTML=html;$('lay').append(d);L.push({d,a,b,an,base:(st.match(/transform:([^;]+)/)||[])[1]||''});return d}
+const plate=(s,b,a,z,st,fs)=>el(`<small>${s}</small><b ${fs?`style="font-size:${fs}px"`:''}>${b}</b>`,a,z,'left',st,'pl');
+const chip=(t,a,z,y,x=60)=>el(`<i></i>${t}`,a,z,'left',`left:${x}px;top:${y}px`,'chip');
+const bg=(src,a,o={})=>BG.push({src,a,...o});
+async function init(){
+ W=await(await fetch(`w_${B}.json`)).json();M=await(await fetch('mapa.json')).json();await document.fonts.load('80px AB');await document.fonts.load('80px IB');await document.fonts.load('800 80px I');await document.fonts.load('600 80px I');
+ for(let i=0;i<10;i++)SG.push(W.find(x=>x[3]==i)[1]);SG[0]=0;DUR=+Q.get('d');SG.push(DUR);const s=SG.map((x,i)=>i&&i<10?x-.22:x);
+ // mapa
+ let h=`<img src="mapa.jpg" style="position:absolute;filter:brightness(.8) saturate(.9)"><svg width="${M.w}" height="${M.h}" style="position:absolute"><path d="M0 0H${M.w}V${M.h}H0Z${M.prov}" fill="rgba(6,8,12,.72)" fill-rule="evenodd"/>`;
+ M.deps.forEach((d,i)=>h+=`<path id="d${i}" d="${d.d}" stroke="#fff" stroke-opacity=".75" stroke-width="2.5" fill="#FFC400" fill-opacity="0"/>`);
+ h+=`<path d="${M.prov}" fill="none" stroke="#fff" stroke-width="6"/></svg><div id="pins"></div><div id="labs"></div>`;$('map').innerHTML=h;
+ const show=M.est.filter(e=>/Benjamin Paz|Bajastine|Viclos|^El Colmenar \(2\)|^Simoca|Santa Ana|Agrot|La Cruz|Alpachiri|Colalao|Monte Toro|Monte Redondo/.test(e.n));
+ PINS=show.map(e=>{const d=document.createElement('div');d.className='pin';d.style.left=e.p[0]+'px';d.style.top=e.p[1]+'px';$('pins').append(d);return{...e,d}});
+ // 1 apertura
+ let t=s[1],m;
+ bg('p5.jpg',0,{z:[1.15,1.55]});bg('p1.jpg',t*.42,{z:[1.05,1.16],pos:'46% 50%'});bg('c/sol',t*.72);
+ el(R?'<span style="background:var(--al);color:#fff;padding:14px 30px;border-radius:16px">ALERTA</span>':'<span style="background:var(--al);color:#fff;padding:14px 30px;border-radius:16px">⚠ ALERTA</span>',.0,t,'up','left:60px;top:470px;font:800 56px I');
+ el('CALOR<br>EXTREMO',0,t,'pop',`left:56px;top:590px;font-size:${R?166:188}px;text-shadow:0 10px 40px rgba(0,0,0,.6);transform-origin:0 50%`,'T');
+ el('EN TUCUMÁN',.25,t,'up','left:60px;top:990px;font-size:104px;color:var(--hi);text-shadow:0 8px 30px rgba(0,0,0,.7)','T');
+ // 2 mapa alerta
+ bg('map',s[1],{v:[[1580,1480,.45],[1580,1480,.645]]});m=at(1,'lunes')-.35;
+ plate('SERVICIO METEOROLÓGICO NACIONAL','ALERTA AMARILLA',s[1]+.3,m,'left:60px;top:220px',82);
+ el('Por calor · 22 de diciembre',s[1]+.8,m,'up','left:70px;top:420px;font-size:44px;text-shadow:0 3px 12px #000');
+ bg('p0.jpg',m,{pan:1});
+ plate('LUNES 21 · SAN MIGUEL DE TUCUMÁN','SENSACIÓN TÉRMICA',m+.2,s[2],'left:60px;top:300px',74);
+ el('<span class="cnt" data-to="48" data-u="°"></span>',at(1,'sensacion'),s[2],'pop','left:0;right:0;top:640px;text-align:center;font-size:460px;color:var(--hi);text-shadow:0 14px 50px rgba(0,0,0,.75)','T');
+ // 3 estaciones
+ const bp=PINS.find(p=>/Benjamin/.test(p.n)),lc=PINS.find(p=>/Bajas/.test(p.n)),n1=at(2,'39')-.2,n2=at(2,'38')-.2;
+ bg('map',s[2],{v:[[1580,1480,.645],[1580,1480,.66]],heat:1});bg('map',n1,{v:[[1580,1480,.66],[bp.p[0]+40,bp.p[1]+110,1.5]],mv:.9,cut:0,heat:1});bg('map',n2,{v:[[bp.p[0]+40,bp.p[1]+110,1.5],[lc.p[0]+20,lc.p[1]+40,1.5]],mv:1.1,cut:0,heat:1});
+ plate('ESTACIONES OBISPO COLOMBRES','MARTES 22 · 12:30 H',s[2]+.2,s[3],'left:60px;top:220px',70);
+ el('Benjamín Paz<br><span style="font-size:46px;color:var(--hi)">Trancas · norte</span>',n1+.8,n2,'up','left:60px;top:1120px;font-size:76px;line-height:1.1','T pl');
+ el('Bajastiné<br><span style="font-size:46px;color:var(--hi)">La Cocha · sur</span>',n2+.9,s[3],'up','left:60px;top:1120px;font-size:76px;line-height:1.1','T pl');
+ // 4 pronostico
+ bg('c/sol',s[3],{blur:10,dim:.5});plate('SAN MIGUEL DE TUCUMÁN','LO QUE SE VIENE',s[3]+.15,s[4],'left:60px;top:220px',80);
+ const F=[['MIÉ','23','37 a 41°',41,at(3,'miercoles')],['JUE','24','34 a 36°',36,at(3,'nochebuena')],['VIE','25','31 a 35°',35,at(3,'nochebuena')+.9],['SÁB','26','26°',26,at(3,'sabado')]];
+ F.forEach((f,i)=>{const w=300+(f[3]-24)/17*360,c=['#FF3D1F','#FF8A1F','#FFB02E','#39B8FF'][i];
+  el(`<div style="width:170px"><div class="T" style="font-size:64px">${f[0]}</div><div style="font-size:36px;opacity:.8">${f[1]} dic</div></div><div class="grow" data-w="${w}" style="height:112px;border-radius:24px;background:${c};display:flex;align-items:center;padding-left:28px;white-space:nowrap;overflow:hidden;color:${i==1||i==2?'#111':'#fff'}"><span class="T" style="font-size:62px">${f[2]}</span></div><div style="font-size:60px">${['','⛈️','🌧️','⛈️'][i]}</div>`,Math.max(s[3]+.3,f[4]-.1),s[4],'left',`left:60px;top:${470+i*176}px;width:960px;display:flex;align-items:center;gap:22px;background:rgba(0,0,0,.55);border-radius:34px;padding:18px 30px;height:156px`)});
+ el('Máximas previstas. El pronóstico puede cambiar.',s[3]+.6,s[4],'up','left:66px;top:1190px;font:600 36px I;opacity:.95;text-shadow:0 2px 10px #000');
+ // 5 tormentas
+ bg('c/nubes',s[4],{storm:1});plate('MARTES 22 A LA NOCHE','ALERTA AMARILLA',s[4]+.15,s[5],'left:60px;top:300px',82);
+ el('TORMENTAS',s[4]+.5,s[5],'pop','left:60px;top:540px;font-size:130px;text-shadow:0 10px 40px #000;transform-origin:0 50%','T');
+ chip('Posible granizo',at(4,'granizo')-.1,s[5],760);chip('Ráfagas de hasta 90 km/h',at(4,'rafagas')-.1,s[5],890);chip('Entre 20 y 40 mm de lluvia',at(4,'90')+.3,s[5],1020);
+ // 6 como cuidarte
+ const a=[at(5,'toma')-.15,at(5,'evita')-.15,at(5,'usa')-.15,at(5,'evita',1)-.35];
+ bg('c/fan',s[5]);el('¿CÓMO TE<br>CUIDÁS?',s[5],a[0],'pop','left:60px;top:560px;font-size:158px;text-shadow:0 10px 40px rgba(0,0,0,.8);transform-origin:0 50%','T');
+ bg('c/agua',a[0]);bg('c/beber',at(5,'aunque')-.1);bg('c/sol',a[1],{off:60});bg('c/sombrero',a[2]);bg('c/trago',a[3]);
+ [['1','UN VASO DE AGUA','POR HORA'],['2','EVITÁ EL SOL','DE 11 A 17 H'],['3','ROPA LIVIANA','CLARA Y SUELTA'],['4','EVITÁ','ALCOHOL Y AZÚCAR']].forEach((x,i)=>{const z=i<3?a[i+1]:s[6];
+  plate(x[1],x[2],a[i]+.1,z,`left:60px;top:300px;padding-left:200px`,i==3?60:72);el(x[0],a[i]+.1,z,'left','left:104px;top:318px;font-size:130px;color:var(--ac)','T')});
+ // 7 vulnerables
+ const b2=at(6,'nunca')-.3,b3=at(6,'tampoco')-.1;bg('c/abuelo',s[6],{z:[1.3,1.36],org:'60% 0'});plate('MÁS CUIDADO CON','LOS MÁS VULNERABLES',s[6]+.1,b2,'left:60px;top:220px',66);
+ chip('Bebés y niños',at(6,'bebes')-.1,b2,850);chip('Mayores de 65 años',at(6,'mayores')-.1,b2,980);chip('Enfermedades crónicas',at(6,'personas')-.1,b2,1110);
+ bg('c/autos',b2);bg('c/perros',b3);plate('NI UN MINUTO','NADIE EN UN AUTO CERRADO',b2+.1,s[7],'left:60px;top:220px;width:900px',76);
+ // 8 señales
+ const c2=at(7,'si')-.25,c3=at(7,'es')-.1;bg('c/mareo',s[7],{z:[1.3,1.35],org:'75% 0'});bg('c/cabeza',c2);plate('PRESTÁ ATENCIÓN','SEÑALES DE ALERTA',s[7]+.05,c2,'left:60px;top:220px',74);
+ chip('Dolor de cabeza',at(7,'dolor')-.1,c2,770);chip('Mareos',at(7,'mareos')-.1,c2,900);chip('Náuseas',at(7,'nauseas')-.1,c2,1030);chip('Debilidad',at(7,'debilidad')-.1,c2,1160);
+ plate('CONFUSIÓN · DESMAYO · PIEL MUY CALIENTE','GOLPE DE CALOR',c2+.1,s[8],'left:60px;top:220px',84);
+ el('ES UNA<br>EMERGENCIA',at(7,'es')-.05,s[8],'pop','left:60px;right:60px;top:860px;text-align:center;font-size:128px;background:var(--al);border-radius:40px;padding:44px 20px','T');
+ // 9 107
+ const e=[at(8,'lleva')-.15,at(8,'mojala')-.1,at(8,'dale')-.1,at(8,'si')-.2];bg('solid',s[8]);
+ el('EMERGENCIAS MÉDICAS',s[8]+.05,s[9],'up','left:0;right:0;top:250px;text-align:center;font-size:54px;color:var(--ac)');
+ el('107',s[8]+.05,s[9],'pop','left:0;right:0;top:320px;text-align:center;font-size:330px','T');
+ [['1','A la sombra o a un lugar fresco'],['2','Mojala con agua fresca'],['3','Dale aire']].forEach((x,i)=>el(`<span class="T" style="font-size:66px;color:#111;background:var(--ac);width:100px;height:100px;border-radius:50%;display:grid;place-items:center;flex:none">${x[0]}</span>${x[1]}`,e[i],s[9],'left',`left:60px;top:${710+i*136}px;width:960px;display:flex;gap:30px;align-items:center;font-size:52px`));
+ el('✕ Confundida o desmayada:<br>NO le des nada de tomar',e[3],s[9],'pop',`left:60px;width:960px;top:1130px;font-size:54px;line-height:1.2;text-align:center;background:${R?'var(--al)':'#fff'};color:${R?'#fff':'#B00D0D'};border-radius:30px;padding:28px`);
+ // 10 cierre
+ bg('solid',s[9],{end:1});
+ if(R){el('<img src="ruido.png" style="width:820px">',s[9],DUR,'pop','left:130px;top:500px');el('Hacemos ruido.',at(9,'hacemos')-.1,DUR,'up','left:0;right:0;top:800px;text-align:center;font-size:84px;color:var(--ac)','T');
+  el('CUIDATE Y COMPARTÍ',s[9]+.4,DUR,'up','left:0;right:0;top:330px;text-align:center;font-size:62px','T');
+  el('Seguinos en vivo en Kick',at(9,'ruido')-.1,DUR,'up','left:0;right:0;top:1010px;text-align:center;font-size:44px');
+  el('<span style="background:#53FC18;color:#0A0A0A;border-radius:44px;padding:22px 46px">kick.com/RadioTV_ok</span>',at(9,'ruido')+.1,DUR,'up','left:0;right:0;top:1100px;text-align:center;font-size:54px','T');
+ }else{el('<img src="bomberos.png" style="width:330px">',s[9],DUR,'pop','left:375px;top:90px');
+  const p=(t,y,d,c,k)=>el(`<span style="background:${c};color:${k};border-radius:40px;padding:14px 36px">${t}</span>`,d,DUR,'up',`left:0;right:0;top:${y}px;text-align:center;font-size:44px`),n=(t,y,d,z)=>el(t,d,DUR,'up',`left:0;right:0;top:${y}px;text-align:center;font-size:${z}px`,'T');
+  p('EMERGENCIAS · GUARDIA',580,s[9]+.4,'#FFD60A','#111');n('100',660,at(9,'100')-.1,170);n('(381) 425-2670',840,at(9,'3814')-.1,112);
+  p('WHATSAPP',1000,at(9,'3814')+1.2,'#25D366','#06240f');n('+54 9 381 202-1800',1080,at(9,'3814')+1.3,82);
+  el('Si no es una emergencia,<br>no ocupes la línea',at(9,'si',1)-.1,DUR,'up','left:0;right:0;top:1200px;text-align:center;font-size:50px;line-height:1.2;color:#FFD60A');}
+ // cabecera
+ $('hd').innerHTML=R?`<img src="ruido.png" class="abs" style="left:46px;top:50px;width:250px"><div class="abs" style="right:60px;top:70px;background:var(--ac);color:#0A0A0A;border-radius:27px;padding:10px 22px;font-size:30px">CALOR EXTREMO</div>`:`<img src="bomberos.png" class="abs" style="right:44px;top:30px;width:130px;filter:drop-shadow(0 7px 10px rgba(0,0,0,.5))"><div class="abs" style="left:60px;top:72px;font-size:32px;text-shadow:0 2px 10px #000;line-height:1.25">BOMBEROS VOLUNTARIOS<br><span style="color:var(--ac)">YERBA BUENA</span></div>`;
+ BG.sort((x,y)=>x.a-y.a);
+ // subtitulos
+ let g=[];W.forEach((w,i)=>{const ln=g.reduce((a,x)=>a+x[0].length+1,0);if(g.length&&(g[0][3]!=w[3]||g.length>=4||ln+w[0].length>21||/[.,:?!]$/.test(g.at(-1)[0]))){CH.push(g);g=[]}g.push(w)});CH.push(g);
+ await Promise.all([...document.images].filter(i=>i.src).map(i=>i.decode()));document.title='ok'}
+let last='';async function setImg(u){if(u==last)return;last=u;const i=$('bg');i.src=u;await i.decode()}
+async function frame(t){
+ let k=0;BG.forEach((b,i)=>{if(b.a<=t+1e-6)k=i});const b=BG[k],end=BG[k+1]?.a??DUR,u=(t-b.a)/(end-b.a),q=t-b.a,isMap=b.src=='map',solid=b.src=='solid';
+ $('mapw').style.display=isMap?'':'none';$('bgw').style.display=isMap||solid?'none':'';$('dk').style.display=solid?'none':'';
+ $('s').style.background=R?'radial-gradient(circle at 50% 35%,#2A2A2A,#0A0A0A 70%)':'radial-gradient(circle at 50% 30%,#B51F1F,#4a0808 80%)';
+ const pun=b.cut===0?0:.12*(1-ez(q/.35));
+ if(isMap){const e=b.mv?io(q/b.mv):io(u*1.6),v=b.v[0].map((x,i)=>x+(b.v[1][i]-x)*e),z=v[2]*(1+pun);$('map').style.transform=`translate(${540-v[0]*z}px,${860-v[1]*z}px) scale(${z})`;
+  M.deps.forEach((d,i)=>{const o=(d.c[1]-M.b[1])/(M.b[3]-M.b[1]),x=b.heat?1:ez((t-SG[1]-.9-o*1.4)/.5);$('d'+i).setAttribute('fill-opacity',(b.heat?.3:.62+.08*Math.sin(t*4))*x)});
+  PINS.forEach((p,i)=>{const x=b.heat?bk((t-SG[2]-.3-i*.1)/.35):0,main=/Benjamin|Bajas/.test(p.n),s=x/z*(main?1.35:1);p.d.style.transform=`translate(-50%,-50%) scale(${s})`;p.d.style.background=p.t>=38?'#FF3D1F':p.t>=36?'#FF8A1F':'#FFC04A';p.d.style.color=p.t>=38?'#fff':'#111';p.d.style.zIndex=main?5:1;p.d.textContent=p.t.toFixed(1).replace('.',',')+'°'});
+ }else if(!solid){const im=$('bg');let src=b.src;if(src.startsWith('c/')){const n={sol:175,fan:150,nubes:275,agua:150,beber:150,sombrero:150,trago:150,abuelo:175,autos:150,perros:150,mareo:175,cabeza:150}[src.slice(2)];let f=Math.floor(q*25+1e-3)+(b.off||0);const p=2*n-2;f%=p;if(f>=n)f=p-f;src+=`/${String(f+1).padStart(4,'0')}.jpg`}
+  await setImg(src);const z0=b.z||[1,1.07],z=z0[0]+(z0[1]-z0[0])*u+pun;im.style.objectPosition=b.pan?`${35+45*u}% 50%`:(b.pos||'50% 50%');im.style.transformOrigin=b.org||'50% 50%';im.style.transform=`scale(${z})`;im.style.filter=b.blur?`blur(${b.blur}px) brightness(${b.dim})`:'none'}
+ const h=$('heat').style;h.background=b.storm?'rgba(10,20,60,.25)':isMap||solid?'none':'linear-gradient(180deg,rgba(255,120,0,.16),rgba(255,60,0,.05))';
+ let fl=b.cut===0||t<.05?0:.5*(1-cl(q/.14));if(b.storm){for(const z of [.9,1.05,3.6,3.72,6.8])if(q>z&&q<z+.09)fl=Math.max(fl,.45)}$('flash').style.opacity=fl;
+ for(const o of L){const v=t>=o.a&&t<o.b;o.d.style.visibility=v?'visible':'hidden';if(!v)continue;const x=(t-o.a)/.4+(o.a==0?1:0);let tr='',op=ez(x*1.4);if(o.an=='left')tr=`translateX(${-700*(1-ez(x))}px)`;if(o.an=='up')tr=`translateY(${50*(1-ez(x))}px)`;if(o.an=='pop'){tr=`scale(${.6+.4*bk(x)})`}o.d.style.transform=tr;o.d.style.opacity=op;
+  o.d.querySelectorAll('.grow').forEach(g=>g.style.width=g.dataset.w*ez((t-o.a-.1)/.7)+'px');o.d.querySelectorAll('.cnt').forEach(g=>g.textContent=Math.round(30+(g.dataset.to-30)*ez((t-o.a)/1.5))+g.dataset.u)}
+ const c=CH.findLast(g=>g[0][1]<=t+.04),n=CH[CH.indexOf(c)+1];let H='';if(c&&t<Math.min(c.at(-1)[2]+.6,n?n[0][1]-.04:1e9)&&!(!R&&t>SG[9]+99)){let on=0;c.forEach((w,i)=>{if(w[1]<=t+.04)on=i});H=c.map((w,i)=>`<span class="${i==on?'on':''}">${w[0].toUpperCase()}</span>`).join('');$('cap').style.transform=`scale(${.86+.14*bk((t-c[0][1]+.04)/.16)})`}$('cap').innerHTML=H;
+ $('ilu').textContent=b.blur||isMap||solid||b.src=='p5.jpg'?'':b.src[0]=='p'?'Foto de archivo':'Imágenes ilustrativas';$('hd').style.display=b.end?'none':'';$('bar').style.background=R?'var(--ac)':'#D62828';$('bar').style.width=1080*t/DUR+'px'}
+init().catch(e=>{document.title='ERR '+e.stack});
+</script></body></html>

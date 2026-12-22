@@ -50,3 +50,7 @@
 - Los textos usados son los de `contenido/clips/2026-12-13-san-francisco/textos-redes.md`.
 - Links: Instagram https://www.instagram.com/reel/DhMKfe8CUsb/ · Facebook https://www.facebook.com/reel/1221395873547510 · TikTok https://www.tiktok.com/@ruido_tv/video/7721543557609311508 (la cuenta de TikTok es @ruido_tv).
 - Guía para publicar en redes desde cualquier chat: `redes/como-publicar.md` (enlazada desde `CLAUDE.md` y `docs/05-estado-actual.md`).
+
+## 2026-12-22 — Videos sobre el calor extremo en Tucumán
+- Se armaron 2 videos verticales informativos: uno con la identidad de RUIDO TV y otro para Bomberos Voluntarios de Yerba Buena. Incluyen mapa de la provincia, alertas del SMN, mediciones de la Estación Obispo Colombres, pronóstico y cuidados de la OMS y la Cruz Roja.
+- Carpeta: `contenido/clips/2026-12-22-calor-extremo/` (textos, créditos, fuentes y programas). **Borradores, sin publicar.**
