@@ -47,3 +47,7 @@
 - [x] Publicado en Instagram, Facebook y TikTok (2026-12-21). YouTube: no, por decisión del dueño
 - [ ] Revisar en unos días si Facebook le puso reclamo por la canción
 - [ ] Sacar la mención a @franklafey de las descripciones ya publicadas (Instagram y Facebook se pueden editar; TikTok no permite editar la descripción)
+
+## Video Bomberos en las fiestas (2026-12-23)
+- [ ] Que el dueño lo apruebe, y publicarlo antes de Nochebuena
+- [ ] Sumar tomas reales del cuartel, si el dueño las manda por el chat
