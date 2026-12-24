@@ -25,3 +25,4 @@
 | 2026-12-21 | Clip "¿Cómo nació San Francisco?" | v5 | Instagram, Facebook y TikTok | Publicado |
 | 2026-12-24 | Saludo de fiestas de Bomberos Voluntarios de Yerba Buena (15 s) | v1 | `contenido/clips/2026-12-24-bomberos-felices-fiestas/` (MP4 fuera del repo) | En revisión |
 | 2026-12-24 | Saludo de fiestas de Bomberos Voluntarios de Yerba Buena, solo con el camión (15 s) | v2 | `contenido/clips/2026-12-24-bomberos-felices-fiestas/` (MP4 fuera del repo) | En revisión |
+| 2026-12-24 | Placa de felices fiestas de Bomberos para Instagram (1080×1350) | v1 | `contenido/clips/2026-12-24-bomberos-felices-fiestas/` (JPG fuera del repo) | En revisión |

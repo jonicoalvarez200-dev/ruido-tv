@@ -6,3 +6,4 @@
 - v2 (pedido del dueño): sin fotos ni tomas de bomberos, solo el camión.
 - Reales (Drive del dueño, 12/12): la autobomba en movimiento (dos tomas) y una foto del camión, recortada para que no aparezca nadie. De archivo (dice "Imágenes ilustrativas"): familia en Navidad y brindis. En el cierre, las luces del árbol van de fondo sin ese aviso.
 - `armado/`: programas. Los clips, fotos, voz y música no están en el repositorio.
+- Placa para el feed de Instagram (1080×1350), solo con el camión: se entrega por el chat (`armado/foto.html`). El camión es un cuadro del video de WhatsApp.

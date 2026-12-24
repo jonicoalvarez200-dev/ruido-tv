@@ -55,3 +55,4 @@
 - Video vertical de 15 s con el mismo formato de los informativos (voz, placas, subtítulos y música) y tomas reales del cuartel. Entregado por el chat, **sin publicar**.
 - Textos, créditos y armado: `contenido/clips/2026-12-24-bomberos-felices-fiestas/`.
 - v2: a pedido del dueño se sacaron las imágenes de bomberos y quedó solo el camión.
+- Placa de felices fiestas para el feed de Instagram (1080×1350), solo con el camión. Sin publicar.
