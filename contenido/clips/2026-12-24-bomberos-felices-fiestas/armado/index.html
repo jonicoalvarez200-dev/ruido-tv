@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><style>
+@font-face{font-family:IB;src:url(f/InterDisplay-Black.otf)}@font-face{font-family:I;font-weight:800;src:url(f/Inter-ExtraBold.ttf)}@font-face{font-family:I;font-weight:600;src:url(f/Inter-SemiBold.ttf)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#0A0A0A;font-family:I;font-weight:800;color:#fff}
+.full{position:absolute;inset:0;overflow:hidden}.abs{position:absolute}.T{font-family:IB;letter-spacing:-.01em;line-height:1}
+.pl{background:#D62828;border-radius:30px;padding:28px 44px 30px 56px;box-shadow:0 14px 34px rgba(0,0,0,.45);overflow:hidden}
+.pl:before{content:'';position:absolute;left:0;top:0;bottom:0;width:18px;background:#FFD60A}
+.pl small{display:block;font:800 38px I;color:#FFD60A;margin-bottom:10px}.pl b{display:block;font:400 84px/1 IB}
+.dark{background:linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,.08) 18%,rgba(0,0,0,.04) 48%,rgba(0,0,0,.62) 80%,rgba(0,0,0,.78))}
+.cap{position:absolute;left:50px;right:50px;top:1390px;text-wrap:balance;text-align:center;font:400 82px/1.16 IB;-webkit-text-stroke:18px #000;paint-order:stroke fill;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5))}
+.cap span{display:inline-block;margin:0 11px}.cap .on{color:#FFD60A}
+.day{width:216px;height:216px;border-radius:34px;background:#fff;color:#D62828;overflow:hidden;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.day i{display:block;background:#D62828;color:#fff;font:800 32px/54px I}.day b{font:400 126px/156px IB;color:#111}
+.row{left:60px;width:960px;height:136px;border-radius:28px;padding:16px 34px 0;box-shadow:0 10px 26px rgba(0,0,0,.45)}.row small{display:block;font:800 30px I}.row b{font:400 66px/1.1 IB;white-space:nowrap}
+</style><body>
+<div id="bgw" class="full"><img id="bg" class="abs" style="width:1080px;height:1920px;object-fit:cover"></div>
+<div id="mapw" class="full"><div id="map" class="abs" style="left:0;top:0;transform-origin:0 0"></div></div>
+<div id="red" class="full"></div><div class="full dark" id="dk"></div><div id="lay" class="full"></div><div id="cap" class="cap"></div><div id="hd" class="full"></div>
+<div id="ilu" class="abs" style="left:0;right:0;top:1322px;text-align:center;font:600 28px I;opacity:.9;text-shadow:0 1px 6px #000"></div>
+<div id="flash" class="full" style="background:#fff"></div><div id="bar" class="abs" style="left:0;top:0;height:12px;background:#D62828"></div>
+<script>
+const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ez=x=>1-(1-cl(x))**3,bk=x=>{x=cl(x);return 1+2.7*(x-1)**3+1.7*(x-1)**2};
+const DUR=15.4,FF=9.5;let W,L=[],CH=[];
+// [toma, inicio] — las que están en NF son video; el resto, fotos
+const BG=[['fam',0],['brin',1.42],['camion',3.66],['agua',4.86],['auto',5.6],['abrazo',7.05],['arbol',FF]];
+const NF={},POS={auto:'46% 40%',abrazo:'66% 50%'};
+function el(h,a,b,an,st,c=''){const d=document.createElement('div');d.className='abs '+c;d.style.cssText=st;d.innerHTML=h;$('lay').append(d);L.push({d,a,b,an})}
+const plate=(s,b,a,z,y,fs)=>el(`${s?`<small>${s}</small>`:''}<b style="font-size:${fs}px">${b}</b>`,a,z,'left',`left:60px;top:${y}px`,'pl');
+async function init(){W=await(await fetch('w.json')).json();Object.assign(NF,await(await fetch('nf.json')).json());for(const f of['80px IB','800 80px I','600 80px I'])await document.fonts.load(f);
+ plate('BOMBEROS VOLUNTARIOS','EN ESTAS FIESTAS',.1,3.66,1130,86);
+ plate('BOMBEROS VOLUNTARIOS','SEGUIMOS DE GUARDIA',3.72,7.05,1130,72);
+ plate('BOMBEROS VOLUNTARIOS','YERBA BUENA',7.12,FF,1100,118);
+ const c='left:0;right:0;text-align:center;';
+ el('<img src="bomberos.png" style="width:400px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.55))">',FF,99,'pop','left:340px;top:190px');
+ el('LES DESEA UNAS',FF+.1,99,'up',c+'top:790px;font-size:76px;color:#FFD60A;text-shadow:0 6px 24px #000','T');
+ el('¡FELICES<br>FIESTAS!',FF+.3,99,'pop',c+'top:890px;font-size:196px;text-shadow:0 12px 44px rgba(0,0,0,.85)','T');
+ el('BOMBEROS VOLUNTARIOS<br><span style="color:#FFD60A">DE YERBA BUENA</span>',FF+1.5,99,'up',c+'top:1330px;font-size:64px;line-height:1.15;text-shadow:0 6px 24px #000','T');
+ $('hd').innerHTML=`<img src="bomberos.png" class="abs" style="right:44px;top:30px;width:130px;filter:drop-shadow(0 7px 10px rgba(0,0,0,.5))"><div class="abs" style="left:60px;top:72px;font-size:32px;text-shadow:0 2px 10px #000;line-height:1.25">BOMBEROS VOLUNTARIOS<br><span style="color:#FFD60A">YERBA BUENA</span></div>`;
+ let g=[];W.forEach(w=>{const ln=g.reduce((a,x)=>a+x[0].length+1,0);if(g.length&&(g[0][3]!=w[3]||/^(con|Yerba|seguimos)$/.test(w[0])||g.length>=5||ln+w[0].length>21||/[,.]$/.test(g.at(-1)[0]))){CH.push(g);g=[]}g.push(w)});CH.push(g);
+ await Promise.all([...document.images].filter(i=>i.src).map(i=>i.decode()));document.title='ok'}
+let last='';async function setImg(u){if(u==last)return;last=u;$('bg').src=u;await $('bg').decode()}
+async function frame(t){let k=0;BG.forEach((b,i)=>{if(b[1]<=t+1e-6)k=i});const b=BG[k],end=BG[k+1]?.[1]??DUR,q=t-b[1],u=q/(end-b[1]),s=b[0],fin=s=='arbol',im=$('bg');
+ $('mapw').style.display='none';$('red').style.background=fin?'radial-gradient(circle at 50% 42%,rgba(120,10,10,.5),rgba(70,4,4,.72) 90%)':'none';
+ await setImg(NF[s]?`c/${s}/${String(Math.min(NF[s],Math.floor(q*30+1e-3)+1)).padStart(4,'0')}.jpg`:s+'.jpg');
+ im.style.objectPosition=POS[s]||'50% 50%';im.style.transformOrigin=fin?'100% 2%':s=='abrazo'?'50% 48%':'50% 40%';
+ const pun=k==0?0:.1*(1-ez(q/.35));
+ im.style.transform=`scale(${(fin?1.9+.12*u:s=='abrazo'?1.12+.12*u:1.01+.06*u)+pun})`;
+ $('flash').style.opacity=k==0?0:.45*(1-cl(q/.14));
+ for(const o of L){const v=t>=o.a&&t<o.b;o.d.style.visibility=v?'visible':'hidden';if(!v)continue;const x=(t-o.a)/.35;o.d.style.transform=o.an=='left'?`translateX(${-1000*(1-ez(x))}px)`:o.an=='up'?`translateY(${50*(1-ez(x))}px)`:`scale(${.6+.4*bk(x)})`;o.d.style.opacity=ez(x*1.4)}
+ const c=CH.findLast(g=>g[0][1]<=t+.04),n=CH[CH.indexOf(c)+1];let H='';if(c&&!fin&&t<Math.min(c.at(-1)[2]+.5,n?n[0][1]-.04:1e9)){let on=0;c.forEach((w,i)=>{if(w[1]<=t+.04)on=i});H=c.map((w,i)=>`<span class="${i==on?'on':''}">${w[0].toUpperCase()}</span>`).join('');$('cap').style.transform=`scale(${.86+.14*bk((t-c[0][1]+.04)/.16)})`}$('cap').innerHTML=H;
+ $('ilu').textContent=s=='fam'||s=='brin'?'Imágenes ilustrativas':'';$('ilu').style.top='1345px';$('hd').style.display=fin?'none':'';$('bar').style.width=1080*t/DUR+'px'}
+init().catch(e=>document.title='ERR '+e.stack);
+</script></body></html>
