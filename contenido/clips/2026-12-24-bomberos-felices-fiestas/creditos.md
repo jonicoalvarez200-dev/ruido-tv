@@ -5,4 +5,4 @@ No están en el video ni en las descripciones. La licencia CC BY **exige** nombr
 - Videos ilustrativos (Pexels, optativo): Anastasia Shuraeva (familia y árbol), cottonbro studio (brindis)
 - Foto y video del camión: del Drive del dueño
 - Locutor: voz artificial (Google Gemini)
-- Placa de Instagram: el fondo de luces es de Anastasia Shuraeva (Pexels, optativo). No lleva música, así que no necesita ese crédito.
+- Placa de Instagram v2: el fondo del pino con luces es de Uriel Mont (Pexels, optativo). No lleva música, así que no necesita ese crédito.
