@@ -52,6 +52,6 @@
 - Guía para publicar en redes desde cualquier chat: `redes/como-publicar.md` (enlazada desde `CLAUDE.md` y `docs/05-estado-actual.md`).
 
 ## 2026-12-25 — Video de alerta por tormentas para Bomberos Yerba Buena
-- Video vertical de 1:26 en dos versiones: noche del viernes 25 en naranja o en amarilla. **Sin publicar.**
+- Video vertical de 1:26 en una sola versión, con la noche del viernes 25 en amarilla (dato publicado). **Sin publicar.**
 - Textos y créditos: `contenido/clips/2026-12-25-alerta-bomberos-yerba-buena/`.
 - La nota de El Tucumano (18:59), que cita al SMN, da amarilla a la noche, roja a la madrugada y naranja a la mañana. No se pudo abrir el mapa del SMN para confirmarlo.

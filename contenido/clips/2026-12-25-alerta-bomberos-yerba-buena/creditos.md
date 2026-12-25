@@ -11,5 +11,5 @@
   - Cielo de tormenta: Edit Vibe73, https://www.pexels.com/video/37630172/
 - **Locución:** voz sintética (Azure, voz "Valeria"), generada con Speko.
 - **Niveles, horarios y milímetros:** El Tucumano, 25/12/2026 18:59, que cita el anuncio del SMN de las 18:04: https://www.eltucumano.com/noticia/actualidad/329863/tucuman-se-encuentra-en-alerta-rojo-por-tormentas-severas-para-las-primeras-horas-del-sabado
-  - Esa nota dice AMARILLA para la noche del viernes. El dueño indicó NARANJA. No se pudo abrir el mapa del SMN para confirmarlo.
+  - Esa nota dice AMARILLA para la noche del viernes. El dueño había indicado NARANJA; se usó la publicada. No se pudo abrir el mapa del SMN para confirmarlo.
 - **Teléfono 425-2670:** Defensa Civil de Tucumán, https://defensacivil.tucuman.gov.ar/Pi/index/89

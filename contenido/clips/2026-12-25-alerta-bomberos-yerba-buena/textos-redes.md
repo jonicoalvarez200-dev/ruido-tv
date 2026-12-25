@@ -1,11 +1,11 @@
 # Textos para publicar — Alerta por tormentas (Bomberos Yerba Buena)
 
-**Antes de publicar:** mirar smn.gob.ar/alertas y elegir la versión que coincida con esta noche (naranja o amarilla). Cambiar la palabra [NARANJA/AMARILLA] en los textos. El aviso vence el sábado 26/12 al mediodía.
+**Antes de publicar:** verificar en smn.gob.ar/alertas que los colores sigan igual. El aviso vence el sábado 26/12 al mediodía.
 
 ## Instagram y Facebook
 ⚠️ ALERTA POR TORMENTAS EN TUCUMÁN
 
-🔸 Esta noche, viernes 25: alerta [NARANJA/AMARILLA]
+🟡 Esta noche, viernes 25: alerta AMARILLA
 🔴 Madrugada del sábado 26: alerta ROJA. Se esperan entre 100 y 150 mm de lluvia
 🟠 Sábado 26 a la mañana: alerta NARANJA
 

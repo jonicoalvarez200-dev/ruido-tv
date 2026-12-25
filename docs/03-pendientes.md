@@ -49,4 +49,4 @@
 - [ ] Sacar la mención a @franklafey de las descripciones ya publicadas (Instagram y Facebook se pueden editar; TikTok no permite editar la descripción)
 
 ## Alerta por tormentas, Bomberos Yerba Buena (2026-12-25)
-- [ ] Confirmar en smn.gob.ar/alertas el color de esta noche, elegir la versión y publicar
+- [ ] Verificar los colores en smn.gob.ar/alertas y publicar
