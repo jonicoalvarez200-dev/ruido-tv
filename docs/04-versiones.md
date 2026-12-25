@@ -24,3 +24,4 @@
 | 2026-12-13 | Clip vertical "¿Cómo nació San Francisco?" con Kick en la placa final | v5 | `contenido/clips/2026-12-13-san-francisco/` (MP4 fuera del repo) | Final, falta subir a Drive y publicar |
 | 2026-12-21 | Clip "¿Cómo nació San Francisco?" | v5 | Instagram, Facebook y TikTok | Publicado |
 | 2026-12-25 | Video de alerta por tormentas, Bomberos Yerba Buena | v1 | Entregado por chat; textos en `contenido/clips/2026-12-25-alerta-bomberos-yerba-buena/` | Esperando aprobación |
+| 2026-12-25 | Video con todas las alertas, Bomberos Yerba Buena (locutor, música y alerta de viento) | v2 | Entregado por chat | Esperando aprobación |

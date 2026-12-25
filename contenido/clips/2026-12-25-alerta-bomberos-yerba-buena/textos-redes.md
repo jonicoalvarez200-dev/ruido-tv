@@ -3,11 +3,12 @@
 **Antes de publicar:** verificar en smn.gob.ar/alertas que los colores sigan igual. El aviso vence el sábado 26/12 al mediodía.
 
 ## Instagram y Facebook
-⚠️ ALERTA POR TORMENTAS EN TUCUMÁN
+⚠️ TODAS LAS ALERTAS PARA YERBA BUENA
 
 🟡 Esta noche, viernes 25: alerta AMARILLA
 🔴 Madrugada del sábado 26: alerta ROJA. Se esperan entre 100 y 150 mm de lluvia
-🟠 Sábado 26 a la mañana: alerta NARANJA
+🟡 Madrugada del sábado 26: alerta AMARILLA por viento. Las ráfagas pueden superar los 90 km/h
+🟠 Sábado 26 a la mañana: alerta NARANJA por tormentas
 
 Evitá salir, no cruces calles inundadas y asegurá lo que se pueda volar.
 
