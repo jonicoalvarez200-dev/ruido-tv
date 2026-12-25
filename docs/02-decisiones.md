@@ -29,3 +29,4 @@
 | 2026-12-21 | Ningún video, foto ni descripción lleva créditos ni etiquetas; se entregan aparte en `creditos.md` | Pedido del dueño: los agrega él a mano | Aprobada, en `CLAUDE.md` |
 | 2026-12-25 | En piezas de Bomberos no se usan fotos de las prácticas de los cadetes | Pedido del dueño | Aprobada |
 | 2026-12-25 | La alerta de Bomberos usa el locutor de los otros videos ("Charon") | Pedido del dueño | Aprobada |
+| 2026-12-25 | El video de alerta muestra sólo las tres de tormenta (noche amarilla, madrugada roja, mañana naranja), sin la de viento | Dos alertas para la misma madrugada confunden | Pedido del dueño |
