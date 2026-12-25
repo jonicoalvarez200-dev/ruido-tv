@@ -47,3 +47,6 @@
 - [x] Publicado en Instagram, Facebook y TikTok (2026-12-21). YouTube: no, por decisión del dueño
 - [ ] Revisar en unos días si Facebook le puso reclamo por la canción
 - [ ] Sacar la mención a @franklafey de las descripciones ya publicadas (Instagram y Facebook se pueden editar; TikTok no permite editar la descripción)
+
+## Alerta por tormentas, Bomberos Yerba Buena (2026-12-25)
+- [ ] Confirmar en smn.gob.ar/alertas el color de esta noche, elegir la versión y publicar
