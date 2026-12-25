@@ -57,3 +57,4 @@
 - La nota de El Tucumano (18:59), que cita al SMN, da amarilla a la noche, roja a la madrugada y naranja a la mañana. No se pudo abrir el mapa del SMN para confirmarlo.
 - v2 (1:39): todas las alertas juntas (se suma la amarilla por viento), locutor "Charon" y música. Reemplaza a la v1. **Sin publicar.**
 - v3: se saca la alerta de viento; quedan tres alertas, una por franja. Reemplaza a la v2. **Sin publicar.**
+- Historia de 20 s con mapa satelital, sólo de la alerta roja, para Bomberos Yerba Buena. **Sin publicar.**

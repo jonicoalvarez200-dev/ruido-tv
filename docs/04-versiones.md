@@ -26,3 +26,4 @@
 | 2026-12-25 | Video de alerta por tormentas, Bomberos Yerba Buena | v1 | Entregado por chat; textos en `contenido/clips/2026-12-25-alerta-bomberos-yerba-buena/` | Esperando aprobación |
 | 2026-12-25 | Video con todas las alertas, Bomberos Yerba Buena (locutor, música y alerta de viento) | v2 | Entregado por chat | Esperando aprobación |
 | 2026-12-25 | Video de alertas por tormentas, Bomberos Yerba Buena (sin la alerta de viento) | v3 | Entregado por chat | Esperando aprobación |
+| 2026-12-25 | Historia con mapa, alerta roja, Bomberos Yerba Buena | v1 | Entregado por chat | Esperando aprobación |

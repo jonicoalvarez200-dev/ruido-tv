@@ -44,3 +44,10 @@ Presidencia: Hernán Rodríguez Salazar
 ## WhatsApp
 ⚠️ *Alerta por tormentas en Tucumán.* Madrugada del sábado 26: *ALERTA ROJA*. Evitá salir. Emergencias: Bomberos Yerba Buena *425-2670*, 911, 100, 103, 107. Reenviá este aviso.
 Presidencia: Hernán Rodríguez Salazar
+
+## Historia con mapa (sólo alerta roja, 20 s)
+🔴 ALERTA ROJA por tormentas
+Madrugada del sábado 26 · Yerba Buena
+Emergencias: 425-2670 · 911 · 100 · 103 · 107
+Compartí 📲
+Presidencia: Hernán Rodríguez Salazar
