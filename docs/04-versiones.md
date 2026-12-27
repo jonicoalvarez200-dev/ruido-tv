@@ -24,3 +24,4 @@
 | 2026-12-13 | Clip vertical "¿Cómo nació San Francisco?" con Kick en la placa final | v5 | `contenido/clips/2026-12-13-san-francisco/` (MP4 fuera del repo) | Final, falta subir a Drive y publicar |
 | 2026-12-21 | Clip "¿Cómo nació San Francisco?" | v5 | Instagram, Facebook y TikTok | Publicado |
 | 2026-12-27 | Historia de Bomberos "5.114 seguidores" | v1 | `contenido/clips/2026-12-27-bomberos-5114-seguidores/` (MP4 fuera del repo) | En revisión |
+| 2026-12-27 | Historia de Bomberos "5.114 seguidores", con mensaje de prevención y teléfono de emergencias | v2 | `contenido/clips/2026-12-27-bomberos-5114-seguidores/` (MP4 fuera del repo) | En revisión |

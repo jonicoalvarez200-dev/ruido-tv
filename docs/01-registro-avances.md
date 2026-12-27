@@ -53,3 +53,4 @@
 
 ## 2026-12-27 — Bomberos Yerba Buena: historia de los 5.114 seguidores
 - Historia de 12 s con el escudo oficial, contador de 5.000 a 5.114 y agradecimiento, sin fotos. Música propia, sin créditos. **Borrador, sin publicar.** Está en `contenido/clips/2026-12-27-bomberos-5114-seguidores/`.
+- v2: suma el mensaje "Una comunidad conectada es una comunidad prevenida" y el teléfono de emergencias 425-2670. Sigue en 12 s.
