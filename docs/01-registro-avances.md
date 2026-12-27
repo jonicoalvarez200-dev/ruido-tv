@@ -50,3 +50,6 @@
 - Los textos usados son los de `contenido/clips/2026-12-13-san-francisco/textos-redes.md`.
 - Links: Instagram https://www.instagram.com/reel/DhMKfe8CUsb/ · Facebook https://www.facebook.com/reel/1221395873547510 · TikTok https://www.tiktok.com/@ruido_tv/video/7721543557609311508 (la cuenta de TikTok es @ruido_tv).
 - Guía para publicar en redes desde cualquier chat: `redes/como-publicar.md` (enlazada desde `CLAUDE.md` y `docs/05-estado-actual.md`).
+
+## 2026-12-27 — Bomberos Yerba Buena: historia de los 5.114 seguidores
+- Historia de 12 s con el escudo oficial, contador de 5.000 a 5.114 y agradecimiento, sin fotos. Música propia, sin créditos. **Borrador, sin publicar.** Está en `contenido/clips/2026-12-27-bomberos-5114-seguidores/`.
