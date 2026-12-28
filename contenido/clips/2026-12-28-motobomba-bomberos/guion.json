@@ -1,0 +1,17 @@
+[
+{"id":"gancho","paso":"","titulo":"CÓMO USAR LA MOTOBOMBA","voz":"Así se usa la motobomba. Y la regla número uno es esta: nunca la hagas andar en vacío, sin agua."},
+{"id":"vacio","paso":"REGLA N.º 1","titulo":"NUNCA EN VACÍO","voz":"Sin agua adentro, la bomba se recalienta y se rompe el sello. Por eso, antes de arrancar el motor, siempre se carga con agua."},
+{"id":"ubicar","paso":"PASO 1","titulo":"UBICAR Y REVISAR","voz":"Uno. Ubicala al aire libre, en terreno firme y lo más cerca posible del agua. Revisá la nafta y el aceite."},
+{"id":"mangueras","paso":"PASO 2","titulo":"CONECTAR MANGUERAS","voz":"Dos. Controlá que las mangueras de succión y de descarga estén bien conectadas, y las abrazaderas bien ajustadas."},
+{"id":"cebar","paso":"PASO 3 · EL MÁS IMPORTANTE","titulo":"CARGAR LA BOMBA CON AGUA","voz":"Tres, el paso más importante: cargá la bomba con agua. Sacá el tapón de arriba, llenala hasta el tope, y cerrá bien el tapón."},
+{"id":"llaves","paso":"PASO 4","titulo":"ABRIR LA LLAVE DE SUCCIÓN","voz":"Cuatro. Abrí la llave de la manguera que vas a usar. Manija cruzada, como en la foto, está cerrada. Manija en línea con el caño, está abierta. Si arrancás con las dos cerradas, la bomba trabaja en vacío."},
+{"id":"nafta","paso":"PASO 5","titulo":"ABRIR EL COMBUSTIBLE","voz":"Cinco. Abrí el combustible: es la palanca de abajo, hacia la derecha."},
+{"id":"cebador","paso":"PASO 6","titulo":"CEBADOR DEL MOTOR","voz":"Seis. Si el motor está frío, usá el cebador: es la palanca de arriba, hacia la izquierda. Si el motor está caliente, no hace falta."},
+{"id":"contacto","paso":"PASO 7","titulo":"ACELERADOR Y CONTACTO","voz":"Siete. Poné el acelerador a la mitad, y el contacto en encendido."},
+{"id":"cuerda","paso":"PASO 8","titulo":"TIRAR DE LA CUERDA","voz":"Ocho. Tirá suave de la cuerda hasta sentir resistencia, y ahí sí, con fuerza. Después acompañala para que vuelva despacio."},
+{"id":"regular","paso":"PASO 9","titulo":"SACAR EL CEBADOR","voz":"Nueve. Cuando arranca, volvé el cebador a la derecha, de a poco, y acelerá según el caudal que necesites."},
+{"id":"control","paso":"¡OJO!","titulo":"MIRÁ QUE SALGA AGUA","voz":"Controlá siempre que salga agua. Si no sale en un par de minutos, o si se corta el chorro, apagala enseguida."},
+{"id":"enfriar","paso":"SI ANDUVO SIN AGUA","titulo":"PARAR Y DEJAR ENFRIAR","voz":"Si llegó a andar sin agua, parala y dejala enfriar antes de volver a cargarla."},
+{"id":"apagar","paso":"PARA APAGAR","titulo":"EN ESTE ORDEN","voz":"Para apagarla: acelerador al mínimo durante un minuto. Contacto apagado. Cerrá el combustible. Y al final, vaciá el agua de la bomba."},
+{"id":"cierre","paso":"","titulo":"","voz":"Acordate: primero el agua, después el motor. Bomberos Voluntarios de Yerba Buena."}
+]

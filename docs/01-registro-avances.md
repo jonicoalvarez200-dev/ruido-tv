@@ -50,3 +50,7 @@
 - Los textos usados son los de `contenido/clips/2026-12-13-san-francisco/textos-redes.md`.
 - Links: Instagram https://www.instagram.com/reel/DhMKfe8CUsb/ · Facebook https://www.facebook.com/reel/1221395873547510 · TikTok https://www.tiktok.com/@ruido_tv/video/7721543557609311508 (la cuenta de TikTok es @ruido_tv).
 - Guía para publicar en redes desde cualquier chat: `redes/como-publicar.md` (enlazada desde `CLAUDE.md` y `docs/05-estado-actual.md`).
+
+## 2026-12-28 — Video "Cómo usar la motobomba" (Bomberos Voluntarios de Yerba Buena)
+- A pedido del dueño se armó la v1: vertical, con sus fotos y videos reales, el escudo de los bomberos y locución masculina argentina. Insiste en no hacerla andar en vacío.
+- Va sin marca de RUIDO TV. **No se publicó.** Guion, textos y scripts: `contenido/clips/2026-12-28-motobomba-bomberos/`.

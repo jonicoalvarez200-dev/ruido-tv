@@ -47,3 +47,8 @@
 - [x] Publicado en Instagram, Facebook y TikTok (2026-12-21). YouTube: no, por decisión del dueño
 - [ ] Revisar en unos días si Facebook le puso reclamo por la canción
 - [ ] Sacar la mención a @franklafey de las descripciones ya publicadas (Instagram y Facebook se pueden editar; TikTok no permite editar la descripción)
+
+## Clip "Cómo usar la motobomba" (bomberos)
+- [ ] Que el dueño o un instructor revise los pasos antes de difundirlo
+- [ ] Definir si se publica y en qué cuenta
+- [ ] Subir el MP4 final a Google Drive
