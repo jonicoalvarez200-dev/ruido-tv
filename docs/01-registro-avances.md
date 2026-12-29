@@ -54,3 +54,6 @@
 ## 2026-12-28 — Video "Cómo usar la motobomba" (Bomberos Voluntarios de Yerba Buena)
 - A pedido del dueño se armó la v1: vertical, con sus fotos y videos reales, el escudo de los bomberos y locución masculina argentina. Insiste en no hacerla andar en vacío.
 - Va sin marca de RUIDO TV. **No se publicó.** Guion, textos y scripts: `contenido/clips/2026-12-28-motobomba-bomberos/`.
+
+## 2026-12-29 — Video corto "Motobomba conectada al tanque" (bomberos)
+- A pedido del dueño: v1 de 1 minuto, solo con los pasos que él dictó, para motobombas alimentadas directo del tanque. **No se publicó.** Carpeta: `contenido/clips/2026-12-29-motobomba-conectada-al-tanque/`.

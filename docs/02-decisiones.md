@@ -28,3 +28,4 @@
 | 2026-12-21 | No etiquetar ni mencionar otras cuentas en textos ni videos | Pedido del dueño: las etiquetas las pone él | Aprobada, agregada a `CLAUDE.md` |
 | 2026-12-21 | Ningún video, foto ni descripción lleva créditos ni etiquetas; se entregan aparte en `creditos.md` | Pedido del dueño: los agrega él a mano | Aprobada, en `CLAUDE.md` |
 | 2026-12-28 | La locución de los clips se puede hacer con una voz sintética gratuita (es-AR Tomás) | Costo cero; los créditos de vidIQ no alcanzaban | Propuesta, a confirmar con el dueño |
+| 2026-12-29 | Video aparte para motobombas conectadas al tanque: se abre el agua primero y se cierra al final, sin carga a mano | Al abrir el paso de agua se cargan solas | Pedido del dueño |

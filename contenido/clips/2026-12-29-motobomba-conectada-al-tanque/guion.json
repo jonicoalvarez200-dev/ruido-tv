@@ -1,0 +1,10 @@
+[
+{"id":"gancho","paso":"","titulo":"MOTOBOMBA CONECTADA AL TANQUE","voz":"Así se usa la motobomba conectada directo al tanque. Primero el agua: nunca la hagas andar en vacío."},
+{"id":"p1","paso":"PASO 1","titulo":"ABRIR EL PASO DE AGUA","voz":"Paso uno: abrí el paso de agua. La manija tiene que quedar en línea con el caño. Así, la bomba se carga sola."},
+{"id":"p2","paso":"PASO 2 · SI ESTÁ FRÍO","titulo":"PONER EL CEBADOR","voz":"Paso dos: si el motor está frío, poné el cebador. Es la palanca de arriba, hacia la izquierda."},
+{"id":"p3","paso":"PASO 3","titulo":"DARLE ARRANQUE","voz":"Paso tres: dale arranque. Contacto en encendido, y tirá de la cuerda con fuerza."},
+{"id":"p4","paso":"PASO 4","titulo":"SACAR EL CEBADOR","voz":"Paso cuatro: cuando arrancó, sacá el cebador. La misma palanca, hacia la derecha."},
+{"id":"p5","paso":"PASO 5","titulo":"ACELERAR","voz":"Paso cinco: acelerá, según el caudal que necesites."},
+{"id":"apagar","paso":"PARA APAGAR","titulo":"EN ESTE ORDEN","voz":"Para apagarla: primero, desacelerá. Segundo, apagá el motor desde el contacto. Y por último, cerrá el paso de agua."},
+{"id":"cierre","paso":"","titulo":"","voz":"Acordate: el agua se abre primero, y se cierra al final. Bomberos Voluntarios de Yerba Buena."}
+]

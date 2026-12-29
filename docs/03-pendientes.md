@@ -52,3 +52,4 @@
 - [ ] Que el dueño o un instructor revise los pasos antes de difundirlo
 - [ ] Definir si se publica y en qué cuenta
 - [ ] Subir el MP4 final a Google Drive
+- [ ] Revisar y aprobar el video corto "Motobomba conectada al tanque" (v1), y subirlo a Google Drive

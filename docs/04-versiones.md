@@ -24,3 +24,4 @@
 | 2026-12-13 | Clip vertical "¿Cómo nació San Francisco?" con Kick en la placa final | v5 | `contenido/clips/2026-12-13-san-francisco/` (MP4 fuera del repo) | Final, falta subir a Drive y publicar |
 | 2026-12-21 | Clip "¿Cómo nació San Francisco?" | v5 | Instagram, Facebook y TikTok | Publicado |
 | 2026-12-28 | Video vertical "Cómo usar la motobomba" (Bomberos de Yerba Buena) | v1 | `contenido/clips/2026-12-28-motobomba-bomberos/` (MP4 fuera del repo) | En revisión |
+| 2026-12-29 | Video vertical "Motobomba conectada al tanque" (Bomberos de Yerba Buena) | v1 | `contenido/clips/2026-12-29-motobomba-conectada-al-tanque/` (MP4 fuera del repo) | En revisión |
