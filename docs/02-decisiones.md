@@ -28,3 +28,4 @@
 | 2026-12-21 | No etiquetar ni mencionar otras cuentas en textos ni videos | Pedido del dueño: las etiquetas las pone él | Aprobada, agregada a `CLAUDE.md` |
 | 2026-12-21 | Ningún video, foto ni descripción lleva créditos ni etiquetas; se entregan aparte en `creditos.md` | Pedido del dueño: los agrega él a mano | Aprobada, en `CLAUDE.md` |
 | 2026-12-30 | Hacer un juego de navegador sobre un cuartel de bomberos voluntarios, en una ciudad tucumana inventada | Idea del dueño; ciudad inventada para no atribuirle hechos falsos a un lugar real | Tema aprobado por el dueño; diseño v1 en revisión |
+| 2026-12-30 | En el juego, la plata va en dos bolsillos: fondo de equipamiento (subsidios) y caja diaria (socios, rifas, servicios) | Así funciona en la realidad, según el dueño, y genera mejores dilemas | Propuesta, en revisión |

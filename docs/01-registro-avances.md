@@ -54,3 +54,4 @@
 ## 2026-12-30 — Idea nueva: juego de bomberos voluntarios
 - El dueño quiere hacer un juego del estilo de munisim.com.ar. Se descartó repetir el tema del intendente (MuniSim ya tiene San Miguel de Tucumán) y el dueño propuso bomberos.
 - Se investigó cómo funciona un cuartel de voluntarios, qué se les critica a juegos parecidos y con qué tecnología hacerlo: `juegos/cuartel/investigacion-y-diseno-v1.md`. **No hay nada programado todavía.**
+- El dueño explicó cómo se financia un cuartel (subsidios solo para equipamiento, socios y rifas para el día a día, servicios pagos, nafta del municipio). Diseño corregido: `juegos/cuartel/investigacion-y-diseno-v2.md`.
