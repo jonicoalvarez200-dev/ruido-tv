@@ -2,7 +2,7 @@
 
 Fecha: 2026-12-30 · Estado: **propuesta, falta la aprobación del dueño.** Todavía no hay nada programado.
 
-Cambio respecto de la v1: la plata y la relación con el municipio se rehicieron con lo que explicó el dueño (sección 1 bis).
+Cambio respecto de la v1: la plata y la relación con el municipio se rehicieron con lo que explicó el dueño y con las leyes vigentes (sección 1 bis).
 
 Juego de navegador, para celular y compu: sos jefe de un cuartel de bomberos voluntarios en una ciudad tucumana inventada. Referencia de género: munisim.com.ar (gestión por turnos sobre un mapa). No se copia nombre, dibujos, textos ni código.
 
@@ -17,7 +17,7 @@ Cómo leerlo: lo que lleva link viene de una fuente. Lo marcado **[diseño]** es
 | Equipar a un bombero cuesta unos USD 7.500 y dura cerca de un año. El cuartel tenía 4 móviles operativos y 2 en reparación. De 100 ingresantes quedaron 50 | [ANBariloche, oct 2025](https://www.anbariloche.com.ar/noticias/2025/10/28/100677-24-horas-en-el-corazon-del-fuego-como-es-la-guardia-de-bomberos-en-el-cuartel-central) | Equipar es caro; los camiones se rompen; los aspirantes abandonan |
 | Formación básica: incendios, rescate vehicular, atención prehospitalaria y forestales | misma nota | Son las 4 habilidades de cada bombero |
 | La comisión directiva y la jefatura del cuerpo son cosas distintas. En un cuartel, ella presidía la comisión y el marido era jefe del cuerpo | [La Gaceta](https://www.lagaceta.com.ar/nota/541673/sociedad/une-familia-pasion-servir-otros.html) | La comisión es un personaje con el que se negocia; al final decide si seguís |
-| El subsidio nacional sale del 5 por mil de las primas de seguros (menos las de vida) y se debe pagar en el primer semestre | [Ley 25.054, arts. 11 y 12](https://biblioteca.afip.gob.ar/dcp/LEY_C_025054_1998_11_18) | Llega una vez al año y **solo sirve para equipamiento, móviles y similares** (ver 1 bis) |
+| El subsidio nacional sale del 5 por mil de las primas de seguros (menos las de vida) y se debe pagar en el primer semestre | [Ley 25.054, arts. 11 y 12](https://biblioteca.afip.gob.ar/dcp/LEY_C_025054_1998_11_18) | Llega una vez al año puede atrasarse, tiene topes por tipo de gasto y vence (ver 1 bis) |
 | Famaillá anunció que dejaba de atender emergencias: subsidios sin rendir, sin comisión activa desde 2021, sin ingresos ni seguro | [Contexto, abr 2026](https://www.contextotucuman.com/nota/379117/bomberos-voluntarios-de-famailla-dejaran-de-operar-por-falta-de-recursos.html) | Si no rendís los papeles, no cobrás. Así se puede perder |
 | 25 cuarteles tucumanos en alerta; dejaron de colaborar fuera de su jurisdicción | [Contexto, ago 2026](https://www.contextotucuman.com/nota/409080/25-cuarteles-de-bomberos-voluntarios-de-tucuman-vuelven-a-declararse-en-estado-de-alerta-que-reclaman.html) | Dilema: ¿ayudás al pueblo vecino o cuidás lo tuyo? |
 | "Sirenazo" frente a Casa de Gobierno y después $700 millones para 26 asociaciones y 2 federaciones | [Contexto, sep 2026](https://www.contextotucuman.com/nota/418701/el-gobierno-habilito-una-partida-de-700-millones-de-pesos-para-los-bomberos-voluntarios-de-tucuman.html) | Evento "sirenazo", con gobierno ficticio |
@@ -29,25 +29,37 @@ Cómo leerlo: lo que lleva link viene de una fuente. Lo marcado **[diseño]** es
 - **Proporciones de referencia:** en San Francisco (Córdoba), 2024: 455 intervenciones; 58 % incendios (más de la mitad, forestales) y 14 % rescates ([La Voz de San Justo](https://www.lavozdesanjusto.com.ar/bomberos-intervino-en-455-siniestros-en-2024)). Es un solo cuartel; no encontré la cifra nacional ni la de Tucumán.
 - **Las chiquitas, que dan humor:** en Yerba Buena sacan anillos trabados de 1 a 3 veces por mes, con vaselina, hilo y un torno, y tarda cerca de una hora ([La Gaceta](https://www.lagaceta.com.ar/nota/1019859/sociedad/que-urgencias-atienden-bomberos-cuando-no-apagan-incendios.html)). También [rescataron un gatito de una canaleta](https://www.contextotucuman.com/nota/423190/bomberos-de-yerba-buena-rescataron-a-un-gatito-atrapado-en-una-canaleta-las-fotos.html).
 
-## 1 bis. Cómo entra y se gasta la plata (según el dueño, 2026-12-30)
-Fuente: lo explicó el dueño del proyecto. El texto de la Ley provincial 9.039 no lo leímos todavía.
+## 1 bis. Cómo entra y se gasta la plata
+Dos fuentes: lo que explicó el dueño (2026-12-30) y las normas leídas ese mismo día.
 
-| Qué | Cómo es | En el juego |
-|---|---|---|
-| Subsidios nacionales y provinciales (Ley 25.054 y Ley provincial 9.039) | Solo para comprar equipamiento, móviles y cosas así | **Fondo de equipamiento**, separado de la caja |
-| Socios y rifas | Pagan muchas cosas del día a día | **Caja diaria** |
-| Seguros | Los paga Defensa Civil provincial | No se pagan de la caja |
-| Nafta | La suele donar el municipio | Depende de la relación con el municipio |
-| Emergencias | Son gratis | Nunca se cobran |
-| Servicios que dejan plata | Cubrir eventos (conciertos), llevar agua a piletas o tanques, sacar panales de abejas. Algunos cuestan más | Se eligen: suman a la caja, pero ocupan gente y camión |
-| Reparto de esos servicios | Una parte chica al bombero y al chofer, el resto al cuartel | Suma algo de ánimo y el resto va a la caja |
-| Pelea con el municipio | Si el cuartel o su presidente se llevan mal, puede reducir las prestaciones | Baja o se corta la nafta |
-| Manifestación | Siempre queda ese recurso | Puede destrabar la ayuda, con un costo |
+| Qué | Según el dueño | Según las normas y notas | En el juego |
+|---|---|---|---|
+| Subsidio nacional | Para equipamiento, móviles y cosas así | Desde marzo de 2026 rige la [Resolución 224/2026](https://aldiaargentina.microjuris.com/2026/03/13/legislacion-se-crea-el-registro-nacional-de-entidades-de-bomberos-voluntarios/), art. 26: equipos, móviles, reparaciones, obras y terreno, sin tope; gastos operativos (nafta, comida en salidas) hasta 50 %; administrativos (luz, agua, seguros, contador) hasta 30 % | **Fondo del subsidio**, con esos topes |
+| Subsidio provincial | Sí, por Ley 9.039 | [Ley 9.039](https://www.bomberosra.org.ar/descargas/leg-provincial/Ley%20%209.039%20BBVV%20Tucuman%20promulgada%20el%2027%20de%20Julio%20de%202017%20y%20publicada%20en%20el%20Boletin%20Oficial%20N%2029054%20el%2031.07.2017.pdf), art. 38: anual, lo reparte Defensa Civil | Segundo ingreso, incierto |
+| Día a día | Socios y rifas | Aportes de asociados (Ley 9.039, art. 13). Las rifas necesitan autorización previa de Defensa Civil ([Decreto 185/2020](http://rig.tucuman.gov.ar/leyes/scan/scan/decretos/2020/D-185-7-SES-03022020.pdf), art. 13) | **Caja diaria**; la rifa se pide antes y puede demorar |
+| Servicios que dejan plata | Cubrir eventos, llevar agua a piletas o tanques, sacar panales. Algunos cuestan más | Se admiten otras actividades autorizadas (art. 13). Un cuartel bonaerense cobró [45 litros de gasoil por hora y unidad](https://infozona.com.ar/bomberos-voluntarios-de-pellegrini-llenan-piletas/) | Se eligen: suman a la caja, ocupan gente y camión |
+| Reparto de los servicios | Una parte chica al bombero y al chofer, el resto al cuartel | No encontré norma ni nota | Algo de ánimo; el resto, a la caja |
+| Emergencias | Gratis | Ley 9.039, art. 4 | Nunca se cobran |
+| Seguros | Los paga Defensa Civil provincial | El ministro dijo que [ya tienen cobertura de personal y vehículos](https://www.contextotucuman.com/nota/400623/subsidios-seguros-y-equipamiento-el-ministro-de-seguridad-se-reunio-con-bomberos-voluntarios.html); no aclara quién la paga | No salen de la caja |
+| Nafta | La suele donar el municipio | No encontré un convenio tucumano; sí un [comunicado](https://www.eltucumano.com/noticia/actualidad/312698/basta-alarmante-el-comunicado-oficial-de-los-bomberos-voluntarios-en-tucuman) quejándose de no recibir "ni un litro" | Depende de la relación con el municipio |
+| Pelea con el municipio | Puede reducir las prestaciones | Sin fuente escrita | Baja o se corta la nafta |
+| Manifestación | Siempre queda ese recurso | Sirenazo convocado para el 27/7/2026, reunión con el ministro el 28/7 y [$700 millones](https://www.contextotucuman.com/nota/418701/el-gobierno-habilito-una-partida-de-700-millones-de-pesos-para-los-bomberos-voluntarios-de-tucuman.html) en agosto | Puede destrabar la ayuda, con un costo |
 
-**Los dilemas que salen de acá [diseño]:**
-- Hay plata para un camión nuevo y no para los gastos del mes, porque el subsidio no se puede usar para eso.
+### Reglas reales que el juego puede usar
+- **Llega tarde:** en enero de 2026 se asignaron [$94,9 millones por asociación](https://www.boletinoficial.gob.ar/detalleAviso/primera/337919/20260129); a fines de julio los tucumanos no lo habían cobrado (nota del ministro, arriba).
+- **Vence:** 270 días para gastarlo y 60 para rendirlo (Res. 224/2026, arts. 12 y 14).
+- **31 de marzo:** fecha límite anual para renovar el certificado de operatividad (Decreto 185/2020, art. 7).
+- **Autobomba: 6 personas** como plantel básico (Decreto 185/2020, art. 27).
+- **24 horas semanales** como mínimo por bombero, y sala de guardia las 24 horas (mismo decreto).
+- **Acudir a la alarma a cualquier hora** es obligación (Ley 9.039, art. 33). En la práctica, el trabajo pesa: ver sección 1.
+- **Fuera de la zona propia** se ayuda si lo pide la autoridad, sin descuidar la jurisdicción (art. 5).
+
+### Dilemas que salen de acá [diseño]
+- El subsidio está aprobado y no llega: ¿comprás fiado, esperás o hacés una rifa?
+- Llegó, y vence: ¿un camión, o trajes, reparaciones y nafta hasta el tope?
 - Un concierto deja buena plata, pero esa noche faltan el camión y tres bomberos si suena la sirena.
-- El presidente se peleó con el municipio y hay menos nafta: ¿negociás, pagás de la caja o salís a manifestarte?
+- Llegaron 4 y la autobomba pide 6: ¿salís igual?
+- El presidente se peleó con el municipio y hay menos nafta: ¿negociás, pagás o te manifestás?
 
 ## 2. Qué aprendimos de otros juegos
 
@@ -75,7 +87,7 @@ No encontré un juego argentino de gestión de un cuartel de voluntarios. Hay pa
 3. **Cierre:** qué dejó el mes y qué viene.
 
 ### Los medidores
-**Gente** (ánimo y cansancio) · **Equipo** (camiones y trajes) · **Caja diaria** · **Confianza** del pueblo (trae socios y vende rifas) · **Municipio** (trae la nafta). El **fondo de equipamiento** se ve aparte, solo al comprar. Los papeles al día no son un medidor: son una tarea que se puede olvidar, y se paga.
+**Gente** (ánimo y cansancio) · **Equipo** (camiones y trajes) · **Caja diaria** · **Confianza** del pueblo (trae socios y vende rifas) · **Municipio** (trae la nafta). El **fondo del subsidio** se ve aparte, con sus topes y su vencimiento. Los papeles no son un medidor: son dos fechas (31 de marzo y la rendición) que se pueden olvidar, y se pagan.
 
 ### Cómo termina
 A los 12 meses, asamblea: la comisión y los vecinos deciden si seguís, y se cuenta qué fue de cada bombero. Se pierde antes si el cuartel se queda sin gente o fuera de servicio, pero **antes de perder hay siempre un salvavidas** (una donación, una manifestación), una sola vez.
@@ -94,7 +106,7 @@ La propuesta anterior decía 12 tipos de emergencia. **Es poco:** una partida ti
 - El juego no enseña a actuar en una emergencia: aviso al inicio, "ante una emergencia real, llamá a los bomberos".
 
 ### Cuidado legal
-La Ley 25.054 (art. 7) reconoce los **símbolos, uniformes y nomenclaturas** del sistema bomberil voluntario como exclusivos. Hacemos escudo y uniforme propios, inventados, y no usamos emblemas de federaciones ni cuarteles. No es asesoramiento legal: antes de cobrar o de sumar un cuartel real, consultarlo.
+Las leyes 25.054 (art. 7) y 9.039 (art. 30) protegen los emblemas y uniformes. La primera reconoce los **símbolos, uniformes y nomenclaturas** del sistema bomberil voluntario como exclusivos. Hacemos escudo y uniforme propios, inventados, y no usamos emblemas de federaciones ni cuarteles. No es asesoramiento legal: antes de cobrar o de sumar un cuartel real, consultarlo.
 
 ## 4. Cómo hacerlo técnicamente **[diseño]**
 - **Página web común con dibujos vectoriales (SVG), sin motor de juegos.** Es un juego de leer, tocar y decidir. Phaser, el motor más conocido, suma unos 400 KB comprimidos (medido) y no aporta mucho acá.
@@ -114,7 +126,8 @@ La Ley 25.054 (art. 7) reconoce los **símbolos, uniformes y nomenclaturas** del
 ## 6. Lo que no se pudo confirmar
 - Tiempos reales de salida y cómo se convoca hoy en Tucumán (sirena, handy, WhatsApp).
 - Cantidad y tipo de salidas de un cuartel tucumano por año.
-- Texto de la Ley provincial 9.039, y qué gastos exactos admite cada subsidio (el decreto provincial de 2026 también nombra mantenimiento de autobombas y refacciones).
+- Quién paga hoy los seguros en Tucumán, y cómo se arregla la nafta con cada municipio.
+- Qué autorización piden en la práctica para los servicios pagos.
 - Cuánto se cobra cada servicio y qué parte va al bombero y al chofer.
 - Si el nombre "Cuartel" está libre (marca, dominio, tiendas).
 
