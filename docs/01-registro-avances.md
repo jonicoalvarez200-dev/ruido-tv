@@ -50,3 +50,7 @@
 - Los textos usados son los de `contenido/clips/2026-12-13-san-francisco/textos-redes.md`.
 - Links: Instagram https://www.instagram.com/reel/DhMKfe8CUsb/ · Facebook https://www.facebook.com/reel/1221395873547510 · TikTok https://www.tiktok.com/@ruido_tv/video/7721543557609311508 (la cuenta de TikTok es @ruido_tv).
 - Guía para publicar en redes desde cualquier chat: `redes/como-publicar.md` (enlazada desde `CLAUDE.md` y `docs/05-estado-actual.md`).
+
+## 2026-12-30 — Idea nueva: juego de bomberos voluntarios
+- El dueño quiere hacer un juego del estilo de munisim.com.ar. Se descartó repetir el tema del intendente (MuniSim ya tiene San Miguel de Tucumán) y el dueño propuso bomberos.
+- Se investigó cómo funciona un cuartel de voluntarios, qué se les critica a juegos parecidos y con qué tecnología hacerlo: `juegos/cuartel/investigacion-y-diseno-v1.md`. **No hay nada programado todavía.**

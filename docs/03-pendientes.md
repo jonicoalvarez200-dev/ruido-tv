@@ -47,3 +47,9 @@
 - [x] Publicado en Instagram, Facebook y TikTok (2026-12-21). YouTube: no, por decisión del dueño
 - [ ] Revisar en unos días si Facebook le puso reclamo por la canción
 - [ ] Sacar la mención a @franklafey de las descripciones ya publicadas (Instagram y Facebook se pueden editar; TikTok no permite editar la descripción)
+
+## Juego de bomberos "Cuartel" (nombre provisorio)
+- [ ] Aprobar el diseño v1 (`juegos/cuartel/investigacion-y-diseno-v1.md`)
+- [ ] Prueba corta jugable (3 meses de juego) y probarla con 3 a 5 personas
+- [ ] Hablar con un bombero voluntario (preguntas al final del documento)
+- [ ] Verificar si el nombre está libre

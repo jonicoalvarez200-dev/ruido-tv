@@ -23,3 +23,4 @@
 | 2026-12-13 | Clip vertical "¿Cómo nació San Francisco?" con la voz clara y la música de fondo baja | v4 | `contenido/clips/2026-12-13-san-francisco/` (MP4 fuera del repo) | En revisión: el dueño aprobó el resto del video |
 | 2026-12-13 | Clip vertical "¿Cómo nació San Francisco?" con Kick en la placa final | v5 | `contenido/clips/2026-12-13-san-francisco/` (MP4 fuera del repo) | Final, falta subir a Drive y publicar |
 | 2026-12-21 | Clip "¿Cómo nació San Francisco?" | v5 | Instagram, Facebook y TikTok | Publicado |
+| 2026-12-30 | Juego "Cuartel": investigación y diseño | v1 | `juegos/cuartel/investigacion-y-diseno-v1.md` | En revisión |
